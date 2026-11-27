@@ -1,12 +1,12 @@
 {
- "gerado_em": "2026-11-26T21:07:21-03:00",
+ "gerado_em": "2026-11-26T21:21:36-03:00",
  "regra": "Status calculado pelo robo a cada rodada. Ativa so com coleta registrada dentro do prazo.",
  "resumo": {
   "Ativa": 21,
   "Em teste": 0,
-  "Manual": 6,
+  "Manual": 7,
   "Bloqueada": 3,
-  "A confirmar": 3,
+  "A confirmar": 2,
   "Descartada": 2
  },
  "fontes": [
@@ -128,7 +128,7 @@
    "coletor": "sem coletor automatico",
    "limite": "Sem API direta",
    "status": "Manual",
-   "ultimo_teste": "2026-11-26T21:07:19-03:00",
+   "ultimo_teste": "2026-11-26T21:21:18-03:00",
    "resultado": "Pagina responde (HTTP 200). Sem coletor automatico, lancamento manual."
   },
   {
@@ -139,7 +139,7 @@
    "coletor": "sem coletor automatico",
    "limite": "Atualizacao mensal por competencia",
    "status": "A confirmar",
-   "ultimo_teste": "2026-11-26T21:07:20-03:00",
+   "ultimo_teste": "2026-11-26T21:21:34-03:00",
    "resultado": "Sem resposta no teste (robots.txt: URLError)."
   },
   {
@@ -183,7 +183,7 @@
    "coletor": "sem coletor automatico",
    "limite": "Endpoint por conjunto a confirmar",
    "status": "Manual",
-   "ultimo_teste": "2026-11-26T21:07:20-03:00",
+   "ultimo_teste": "2026-11-26T21:21:34-03:00",
    "resultado": "Pagina responde (HTTP 200). Sem coletor automatico, lancamento manual."
   },
   {
@@ -282,7 +282,7 @@
    "coletor": "sem coletor automatico",
    "limite": "",
    "status": "A confirmar",
-   "ultimo_teste": "2026-11-26T21:07:21-03:00",
+   "ultimo_teste": "2026-11-26T21:21:35-03:00",
    "resultado": "Sem resposta no teste (robots.txt: URLError)."
   },
   {
@@ -292,9 +292,9 @@
    "uso": "Licitacoes e contratos",
    "coletor": "sem coletor automatico",
    "limite": "Endpoint por consulta a confirmar",
-   "status": "A confirmar",
-   "ultimo_teste": "2026-11-26T21:07:21-03:00",
-   "resultado": "Sem resposta no teste (ConnectionResetError)."
+   "status": "Manual",
+   "ultimo_teste": "2026-11-26T21:21:35-03:00",
+   "resultado": "Pagina responde (HTTP 200). Sem coletor automatico, lancamento manual."
   },
   {
    "id": "ans",
