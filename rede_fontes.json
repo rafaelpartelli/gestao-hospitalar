@@ -1,12 +1,12 @@
 {
- "gerado_em": "2026-11-26T21:21:36-03:00",
+ "gerado_em": "2026-11-27T02:30:40-03:00",
  "regra": "Status calculado pelo robo a cada rodada. Ativa so com coleta registrada dentro do prazo.",
  "resumo": {
   "Ativa": 21,
   "Em teste": 0,
-  "Manual": 7,
+  "Manual": 6,
   "Bloqueada": 3,
-  "A confirmar": 2,
+  "A confirmar": 3,
   "Descartada": 2
  },
  "fontes": [
@@ -30,7 +30,7 @@
    "limite": "",
    "status": "Ativa",
    "ultimo_teste": "2026-11-23T23:06:11-03:00",
-   "resultado": "Coleta automatica de 23/11/2026, 2 dia(s) atras (prazo 45 dias)."
+   "resultado": "Coleta automatica de 23/11/2026, 3 dia(s) atras (prazo 45 dias)."
   },
   {
    "id": "ciha",
@@ -63,7 +63,7 @@
    "limite": "",
    "status": "Ativa",
    "ultimo_teste": "2026-11-18T22:14:20-03:00",
-   "resultado": "Coleta automatica de 18/11/2026, 7 dia(s) atras (prazo 45 dias)."
+   "resultado": "Coleta automatica de 18/11/2026, 8 dia(s) atras (prazo 45 dias)."
   },
   {
    "id": "cnes_rede",
@@ -74,7 +74,7 @@
    "limite": "",
    "status": "Ativa",
    "ultimo_teste": "2026-11-23T22:10:38-03:00",
-   "resultado": "Coleta automatica de 23/11/2026, 2 dia(s) atras (prazo 60 dias)."
+   "resultado": "Coleta automatica de 23/11/2026, 3 dia(s) atras (prazo 60 dias)."
   },
   {
    "id": "cnes_leitos",
@@ -85,7 +85,7 @@
    "limite": "",
    "status": "Ativa",
    "ultimo_teste": "2026-11-23T22:10:41-03:00",
-   "resultado": "Coleta automatica de 23/11/2026, 2 dia(s) atras (prazo 60 dias)."
+   "resultado": "Coleta automatica de 23/11/2026, 3 dia(s) atras (prazo 60 dias)."
   },
   {
    "id": "cnes_equipes",
@@ -107,7 +107,7 @@
    "limite": "",
    "status": "Ativa",
    "ultimo_teste": "2026-11-23T22:15:19-03:00",
-   "resultado": "Coleta automatica de 23/11/2026, 2 dia(s) atras (prazo 60 dias)."
+   "resultado": "Coleta automatica de 23/11/2026, 3 dia(s) atras (prazo 60 dias)."
   },
   {
    "id": "cnes_nomes",
@@ -128,7 +128,7 @@
    "coletor": "sem coletor automatico",
    "limite": "Sem API direta",
    "status": "Manual",
-   "ultimo_teste": "2026-11-26T21:21:18-03:00",
+   "ultimo_teste": "2026-11-27T02:30:34-03:00",
    "resultado": "Pagina responde (HTTP 200). Sem coletor automatico, lancamento manual."
   },
   {
@@ -139,7 +139,7 @@
    "coletor": "sem coletor automatico",
    "limite": "Atualizacao mensal por competencia",
    "status": "A confirmar",
-   "ultimo_teste": "2026-11-26T21:21:34-03:00",
+   "ultimo_teste": "2026-11-27T02:30:38-03:00",
    "resultado": "Sem resposta no teste (robots.txt: URLError)."
   },
   {
@@ -183,7 +183,7 @@
    "coletor": "sem coletor automatico",
    "limite": "Endpoint por conjunto a confirmar",
    "status": "Manual",
-   "ultimo_teste": "2026-11-26T21:21:34-03:00",
+   "ultimo_teste": "2026-11-27T02:30:39-03:00",
    "resultado": "Pagina responde (HTTP 200). Sem coletor automatico, lancamento manual."
   },
   {
@@ -282,7 +282,7 @@
    "coletor": "sem coletor automatico",
    "limite": "",
    "status": "A confirmar",
-   "ultimo_teste": "2026-11-26T21:21:35-03:00",
+   "ultimo_teste": "2026-11-27T02:30:40-03:00",
    "resultado": "Sem resposta no teste (robots.txt: URLError)."
   },
   {
@@ -292,9 +292,9 @@
    "uso": "Licitacoes e contratos",
    "coletor": "sem coletor automatico",
    "limite": "Endpoint por consulta a confirmar",
-   "status": "Manual",
-   "ultimo_teste": "2026-11-26T21:21:35-03:00",
-   "resultado": "Pagina responde (HTTP 200). Sem coletor automatico, lancamento manual."
+   "status": "A confirmar",
+   "ultimo_teste": "2026-11-27T02:30:40-03:00",
+   "resultado": "Sem resposta no teste (robots.txt: ConnectionResetError)."
   },
   {
    "id": "ans",

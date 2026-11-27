@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-26T19:11:44-03:00",
+ "gerado_em": "2026-11-26T21:50:29-03:00",
  "municipio": {
   "cod": "3203320",
   "nome": "Marataízes"
@@ -8,11 +8,13 @@
   "fonte": "SIH, SIA (aprovado), CIHA e CNES PF, agregados por CNES na base local",
   "total": 119,
   "truncado": false,
-  "obs": "Contagem de vinculos, nao de pessoas. Sem nome de profissional ou qualquer dado de identificacao.",
+  "obs": "Contagem de vinculos, nao de pessoas. Sem nome de profissional ou qualquer dado de identificacao. gestao_publica: natureza juridica do grupo 1 (administracao publica) no CNES; null quando o CNES nao informa.",
   "estabelecimentos": [
    {
     "cnes": "0057835",
     "tipo_unidade": "73",
+    "natureza_juridica": "1244",
+    "gestao_publica": true,
     "sih": [],
     "sia": {
      "por_mes": [
@@ -160,6 +162,8 @@
    {
     "cnes": "3468720",
     "tipo_unidade": "04",
+    "natureza_juridica": "1244",
+    "gestao_publica": true,
     "sih": [],
     "sia": {
      "por_mes": [
@@ -292,6 +296,8 @@
    {
     "cnes": "0428612",
     "tipo_unidade": "36",
+    "natureza_juridica": "1244",
+    "gestao_publica": true,
     "sih": [],
     "sia": {
      "por_mes": [
@@ -439,6 +445,8 @@
    {
     "cnes": "0057851",
     "tipo_unidade": "22",
+    "natureza_juridica": "2135",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -472,6 +480,8 @@
    {
     "cnes": "0132020",
     "tipo_unidade": "04",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -498,6 +508,8 @@
    {
     "cnes": "0283045",
     "tipo_unidade": "04",
+    "natureza_juridica": "3999",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -559,6 +571,8 @@
    {
     "cnes": "0299618",
     "tipo_unidade": "84",
+    "natureza_juridica": "1244",
+    "gestao_publica": true,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -599,6 +613,8 @@
    {
     "cnes": "0373974",
     "tipo_unidade": "22",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -625,6 +641,8 @@
    {
     "cnes": "0458015",
     "tipo_unidade": "22",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -651,6 +669,8 @@
    {
     "cnes": "0480371",
     "tipo_unidade": "04",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -705,6 +725,8 @@
    {
     "cnes": "0513113",
     "tipo_unidade": "39",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -745,6 +767,8 @@
    {
     "cnes": "0615552",
     "tipo_unidade": "22",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -771,6 +795,8 @@
    {
     "cnes": "0848174",
     "tipo_unidade": "22",
+    "natureza_juridica": "4000",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -797,6 +823,8 @@
    {
     "cnes": "0984388",
     "tipo_unidade": "39",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -837,6 +865,8 @@
    {
     "cnes": "0997536",
     "tipo_unidade": "42",
+    "natureza_juridica": "1210",
+    "gestao_publica": true,
     "sih": [],
     "sia": {
      "por_mes": [
@@ -904,6 +934,8 @@
    {
     "cnes": "2447673",
     "tipo_unidade": "02",
+    "natureza_juridica": "1244",
+    "gestao_publica": true,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -979,6 +1011,8 @@
    {
     "cnes": "2447681",
     "tipo_unidade": "02",
+    "natureza_juridica": "1244",
+    "gestao_publica": true,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -1054,6 +1088,8 @@
    {
     "cnes": "2447908",
     "tipo_unidade": "02",
+    "natureza_juridica": "1244",
+    "gestao_publica": true,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -1129,6 +1165,8 @@
    {
     "cnes": "2523019",
     "tipo_unidade": "04",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -1162,6 +1200,8 @@
    {
     "cnes": "2547384",
     "tipo_unidade": "02",
+    "natureza_juridica": "1244",
+    "gestao_publica": true,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -1237,6 +1277,8 @@
    {
     "cnes": "2547406",
     "tipo_unidade": "02",
+    "natureza_juridica": "1244",
+    "gestao_publica": true,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -1312,6 +1354,8 @@
    {
     "cnes": "2547414",
     "tipo_unidade": "68",
+    "natureza_juridica": "1244",
+    "gestao_publica": true,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -1387,6 +1431,8 @@
    {
     "cnes": "2547422",
     "tipo_unidade": "02",
+    "natureza_juridica": "1244",
+    "gestao_publica": true,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -1462,6 +1508,8 @@
    {
     "cnes": "2547430",
     "tipo_unidade": "02",
+    "natureza_juridica": "1244",
+    "gestao_publica": true,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -1537,6 +1585,8 @@
    {
     "cnes": "2650525",
     "tipo_unidade": "39",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -1570,6 +1620,8 @@
    {
     "cnes": "2654814",
     "tipo_unidade": "40",
+    "natureza_juridica": "1244",
+    "gestao_publica": true,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -1603,6 +1655,8 @@
    {
     "cnes": "2860805",
     "tipo_unidade": "39",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -1643,6 +1697,8 @@
    {
     "cnes": "2987333",
     "tipo_unidade": "39",
+    "natureza_juridica": "2135",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -1683,6 +1739,8 @@
    {
     "cnes": "3020592",
     "tipo_unidade": "02",
+    "natureza_juridica": "1244",
+    "gestao_publica": true,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -1758,6 +1816,8 @@
    {
     "cnes": "3022366",
     "tipo_unidade": "39",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -1791,6 +1851,8 @@
    {
     "cnes": "3074595",
     "tipo_unidade": "39",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -1831,6 +1893,8 @@
    {
     "cnes": "3182711",
     "tipo_unidade": "02",
+    "natureza_juridica": "1244",
+    "gestao_publica": true,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -1906,6 +1970,8 @@
    {
     "cnes": "3656926",
     "tipo_unidade": "22",
+    "natureza_juridica": "4000",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -1932,6 +1998,8 @@
    {
     "cnes": "4114531",
     "tipo_unidade": "39",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -1972,6 +2040,8 @@
    {
     "cnes": "4208390",
     "tipo_unidade": "36",
+    "natureza_juridica": "3999",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -2033,6 +2103,8 @@
    {
     "cnes": "4261968",
     "tipo_unidade": "36",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -2073,6 +2145,8 @@
    {
     "cnes": "4279603",
     "tipo_unidade": "36",
+    "natureza_juridica": "2135",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -2099,6 +2173,8 @@
    {
     "cnes": "4292642",
     "tipo_unidade": "36",
+    "natureza_juridica": "1244",
+    "gestao_publica": true,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -2139,6 +2215,8 @@
    {
     "cnes": "4456408",
     "tipo_unidade": "36",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -2179,6 +2257,8 @@
    {
     "cnes": "4468023",
     "tipo_unidade": "43",
+    "natureza_juridica": "2054",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -2205,6 +2285,8 @@
    {
     "cnes": "4478630",
     "tipo_unidade": "36",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -2252,6 +2334,8 @@
    {
     "cnes": "4519515",
     "tipo_unidade": "02",
+    "natureza_juridica": "1244",
+    "gestao_publica": true,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -2327,6 +2411,8 @@
    {
     "cnes": "4637925",
     "tipo_unidade": "22",
+    "natureza_juridica": "2143",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -2360,6 +2446,8 @@
    {
     "cnes": "4762606",
     "tipo_unidade": "39",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -2428,6 +2516,8 @@
    {
     "cnes": "5167213",
     "tipo_unidade": "22",
+    "natureza_juridica": "2135",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -2454,6 +2544,8 @@
    {
     "cnes": "5662524",
     "tipo_unidade": "02",
+    "natureza_juridica": "1244",
+    "gestao_publica": true,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -2529,6 +2621,8 @@
    {
     "cnes": "5976693",
     "tipo_unidade": "22",
+    "natureza_juridica": "4000",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -2555,6 +2649,8 @@
    {
     "cnes": "5976820",
     "tipo_unidade": "22",
+    "natureza_juridica": "4000",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -2581,6 +2677,8 @@
    {
     "cnes": "5976839",
     "tipo_unidade": "22",
+    "natureza_juridica": "4000",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -2621,6 +2719,8 @@
    {
     "cnes": "5976901",
     "tipo_unidade": "22",
+    "natureza_juridica": "4000",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -2647,6 +2747,8 @@
    {
     "cnes": "6132928",
     "tipo_unidade": "22",
+    "natureza_juridica": "4000",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -2694,6 +2796,8 @@
    {
     "cnes": "6352316",
     "tipo_unidade": "02",
+    "natureza_juridica": "1244",
+    "gestao_publica": true,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -2769,6 +2873,8 @@
    {
     "cnes": "6914888",
     "tipo_unidade": "39",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -2795,6 +2901,8 @@
    {
     "cnes": "7000839",
     "tipo_unidade": "39",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -2849,6 +2957,8 @@
    {
     "cnes": "7537166",
     "tipo_unidade": "36",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -2924,6 +3034,8 @@
    {
     "cnes": "7541058",
     "tipo_unidade": "22",
+    "natureza_juridica": "2135",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -2950,6 +3062,8 @@
    {
     "cnes": "7571747",
     "tipo_unidade": "22",
+    "natureza_juridica": "2305",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -2976,6 +3090,8 @@
    {
     "cnes": "7577737",
     "tipo_unidade": "04",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -3009,6 +3125,8 @@
    {
     "cnes": "7713142",
     "tipo_unidade": "02",
+    "natureza_juridica": "1244",
+    "gestao_publica": true,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -3084,6 +3202,8 @@
    {
     "cnes": "7732902",
     "tipo_unidade": "04",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -3131,6 +3251,8 @@
    {
     "cnes": "7733798",
     "tipo_unidade": "36",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -3185,6 +3307,8 @@
    {
     "cnes": "7829124",
     "tipo_unidade": "43",
+    "natureza_juridica": "2135",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -3211,6 +3335,8 @@
    {
     "cnes": "7949596",
     "tipo_unidade": "36",
+    "natureza_juridica": "3999",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -3237,6 +3363,8 @@
    {
     "cnes": "7951930",
     "tipo_unidade": "39",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -3263,6 +3391,8 @@
    {
     "cnes": "7953720",
     "tipo_unidade": "04",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -3303,6 +3433,8 @@
    {
     "cnes": "7974280",
     "tipo_unidade": "04",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -3357,6 +3489,8 @@
    {
     "cnes": "8026130",
     "tipo_unidade": "36",
+    "natureza_juridica": "3999",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -3390,6 +3524,8 @@
    {
     "cnes": "8026270",
     "tipo_unidade": "43",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -3416,6 +3552,8 @@
    {
     "cnes": "8138877",
     "tipo_unidade": "36",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -3477,6 +3615,8 @@
    {
     "cnes": "8205698",
     "tipo_unidade": "60",
+    "natureza_juridica": "2143",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -3510,6 +3650,8 @@
    {
     "cnes": "8259879",
     "tipo_unidade": "70",
+    "natureza_juridica": "1244",
+    "gestao_publica": true,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -3585,6 +3727,8 @@
    {
     "cnes": "8405786",
     "tipo_unidade": "43",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -3611,6 +3755,8 @@
    {
     "cnes": "8432228",
     "tipo_unidade": "39",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -3658,6 +3804,8 @@
    {
     "cnes": "8434743",
     "tipo_unidade": "43",
+    "natureza_juridica": "2046",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -3684,6 +3832,8 @@
    {
     "cnes": "8483183",
     "tipo_unidade": "22",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -3717,6 +3867,8 @@
    {
     "cnes": "8485534",
     "tipo_unidade": "43",
+    "natureza_juridica": "2054",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -3743,6 +3895,8 @@
    {
     "cnes": "8492689",
     "tipo_unidade": "71",
+    "natureza_juridica": "1244",
+    "gestao_publica": true,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -3769,6 +3923,8 @@
    {
     "cnes": "8492697",
     "tipo_unidade": "71",
+    "natureza_juridica": "1244",
+    "gestao_publica": true,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -3802,6 +3958,8 @@
    {
     "cnes": "8507554",
     "tipo_unidade": "36",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -3835,6 +3993,8 @@
    {
     "cnes": "8528098",
     "tipo_unidade": "43",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -3882,6 +4042,8 @@
    {
     "cnes": "8547319",
     "tipo_unidade": "22",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -3908,6 +4070,8 @@
    {
     "cnes": "9113819",
     "tipo_unidade": "39",
+    "natureza_juridica": "2135",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -3934,6 +4098,8 @@
    {
     "cnes": "9139745",
     "tipo_unidade": "39",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -3960,6 +4126,8 @@
    {
     "cnes": "9142436",
     "tipo_unidade": "36",
+    "natureza_juridica": "1244",
+    "gestao_publica": true,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -4014,6 +4182,8 @@
    {
     "cnes": "9259929",
     "tipo_unidade": "39",
+    "natureza_juridica": "2135",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -4047,6 +4217,8 @@
    {
     "cnes": "9259953",
     "tipo_unidade": "83",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -4122,6 +4294,8 @@
    {
     "cnes": "9363734",
     "tipo_unidade": "39",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -4148,6 +4322,8 @@
    {
     "cnes": "9363874",
     "tipo_unidade": "04",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -4188,6 +4364,8 @@
    {
     "cnes": "9363890",
     "tipo_unidade": "02",
+    "natureza_juridica": "1244",
+    "gestao_publica": true,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -4263,6 +4441,8 @@
    {
     "cnes": "9364234",
     "tipo_unidade": "83",
+    "natureza_juridica": "3999",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -4310,6 +4490,8 @@
    {
     "cnes": "9401415",
     "tipo_unidade": "36",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -4378,6 +4560,8 @@
    {
     "cnes": "9404155",
     "tipo_unidade": "04",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -4404,6 +4588,8 @@
    {
     "cnes": "9426558",
     "tipo_unidade": "39",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -4437,6 +4623,8 @@
    {
     "cnes": "9442928",
     "tipo_unidade": "81",
+    "natureza_juridica": "1244",
+    "gestao_publica": true,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -4470,6 +4658,8 @@
    {
     "cnes": "9480846",
     "tipo_unidade": "39",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -4496,6 +4686,8 @@
    {
     "cnes": "9502696",
     "tipo_unidade": "50",
+    "natureza_juridica": "1244",
+    "gestao_publica": true,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -4557,6 +4749,8 @@
    {
     "cnes": "9635114",
     "tipo_unidade": "04",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -4590,6 +4784,8 @@
    {
     "cnes": "9635130",
     "tipo_unidade": "22",
+    "natureza_juridica": "4000",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -4616,6 +4812,8 @@
    {
     "cnes": "9637583",
     "tipo_unidade": "04",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -4656,6 +4854,8 @@
    {
     "cnes": "9647449",
     "tipo_unidade": "43",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -4696,6 +4896,8 @@
    {
     "cnes": "9647457",
     "tipo_unidade": "43",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -4722,6 +4924,8 @@
    {
     "cnes": "9647465",
     "tipo_unidade": "22",
+    "natureza_juridica": "4000",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -4748,6 +4952,8 @@
    {
     "cnes": "9647473",
     "tipo_unidade": "43",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -4774,6 +4980,8 @@
    {
     "cnes": "9653546",
     "tipo_unidade": "22",
+    "natureza_juridica": "4000",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -4800,6 +5008,8 @@
    {
     "cnes": "9653554",
     "tipo_unidade": "43",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -4826,6 +5036,8 @@
    {
     "cnes": "9665382",
     "tipo_unidade": "04",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -4866,6 +5078,8 @@
    {
     "cnes": "9665390",
     "tipo_unidade": "43",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -4913,6 +5127,8 @@
    {
     "cnes": "9717730",
     "tipo_unidade": "43",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -4946,6 +5162,8 @@
    {
     "cnes": "9725520",
     "tipo_unidade": "43",
+    "natureza_juridica": "2135",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -4979,6 +5197,8 @@
    {
     "cnes": "9725768",
     "tipo_unidade": "43",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -5005,6 +5225,8 @@
    {
     "cnes": "9727256",
     "tipo_unidade": "43",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -5038,6 +5260,8 @@
    {
     "cnes": "9743189",
     "tipo_unidade": "43",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -5064,6 +5288,8 @@
    {
     "cnes": "9743197",
     "tipo_unidade": "43",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -5104,6 +5330,8 @@
    {
     "cnes": "9764178",
     "tipo_unidade": "43",
+    "natureza_juridica": "1244",
+    "gestao_publica": true,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -5158,6 +5386,8 @@
    {
     "cnes": "9795014",
     "tipo_unidade": "04",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -5198,6 +5428,8 @@
    {
     "cnes": "9849289",
     "tipo_unidade": "22",
+    "natureza_juridica": "2135",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -5224,6 +5456,8 @@
    {
     "cnes": "9902880",
     "tipo_unidade": "02",
+    "natureza_juridica": "1023",
+    "gestao_publica": true,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -5271,6 +5505,8 @@
    {
     "cnes": "9966323",
     "tipo_unidade": "43",
+    "natureza_juridica": "1244",
+    "gestao_publica": true,
     "sih": [],
     "sia": {
      "por_mes": [],
@@ -5297,6 +5533,8 @@
    {
     "cnes": "9999523",
     "tipo_unidade": "04",
+    "natureza_juridica": "2062",
+    "gestao_publica": false,
     "sih": [],
     "sia": {
      "por_mes": [],
