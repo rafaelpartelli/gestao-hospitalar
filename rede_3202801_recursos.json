@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-26T21:50:27-03:00",
+ "gerado_em": "2026-11-29T22:43:35-03:00",
  "municipio": {
   "cod": "3202801",
   "nome": "Itapemirim"
@@ -8,7 +8,7 @@
   "fns_investsus": {
    "fonte": "Radar de Recursos (partelli.pro), dados do InvestSUS/FNS",
    "coletado_em": "2026-11-26T04:22:16-03:00",
-   "defasagem_dias": 0,
+   "defasagem_dias": 3,
    "valores": {
     "fb": 14148399,
     "fl": 14127807,
@@ -73,7 +73,7 @@
   "transferencias_uniao_saude": {
    "fonte": "Portal da Transparência da União, transferências, função Saúde (código 10)",
    "coletado_em": "2026-11-26T08:43:37-03:00",
-   "defasagem_dias": 0,
+   "defasagem_dias": 3,
    "meses": [
     "202608",
     "202609",
@@ -91,7 +91,7 @@
    "ano_da_proposta": 2026,
    "extracao_investsus": "23/11/2026 20:07",
    "coletado_em": "2026-11-26T04:22:16-03:00",
-   "defasagem_dias": 0,
+   "defasagem_dias": 3,
    "propostas": 16,
    "proposto_rs": 5231351,
    "empenhado_rs": 5231351,

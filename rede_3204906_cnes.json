@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-26T21:50:34-03:00",
+ "gerado_em": "2026-11-29T22:43:46-03:00",
  "municipio": {
   "cod": "3204906",
   "nome": "São Mateus"
@@ -8,7 +8,7 @@
   "leitos": {
    "fonte": "CNES, Leitos SUS (Dados Abertos do SUS, Ministério da Saúde)",
    "coletado_em": "2026-11-23T22:10:41-03:00",
-   "defasagem_dias": 2,
+   "defasagem_dias": 6,
    "competencia": "202610",
    "valores": {
     "EST": 3,
@@ -24,7 +24,7 @@
   "equipes": {
    "fonte": "CNES, arquivos EP do FTP do DATASUS (Ministério da Saúde)",
    "coletado_em": "2026-11-23T22:10:52-03:00",
-   "defasagem_dias": 2,
+   "defasagem_dias": 6,
    "competencia": "2610",
    "valores": {
     "71": 15,
@@ -47,7 +47,7 @@
   "equipamentos": {
    "fonte": "CNES, arquivos EQ do FTP do DATASUS (Ministério da Saúde)",
    "coletado_em": "2026-11-09T10:55:50-03:00",
-   "defasagem_dias": 17,
+   "defasagem_dias": 20,
    "competencia": "2609",
    "valores": {
     "4": [
@@ -120,7 +120,7 @@
   "profissionais": {
    "fonte": "CNES, arquivos PF do FTP do DATASUS (Ministério da Saúde)",
    "coletado_em": "2026-11-23T22:15:19-03:00",
-   "defasagem_dias": 2,
+   "defasagem_dias": 6,
    "competencia": "2610",
    "valores": {
     "Farmacêuticos": [
@@ -214,7 +214,7 @@
   "rede": {
    "fonte": "CNES, Dados Abertos do SUS (Ministerio da Saude)",
    "coletado_em": "2026-11-23T22:10:38-03:00",
-   "defasagem_dias": 2,
+   "defasagem_dias": 6,
    "valores": {
     "total": 370,
     "ativos": 310,

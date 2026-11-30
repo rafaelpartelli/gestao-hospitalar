@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-26T21:50:32-03:00",
+ "gerado_em": "2026-11-29T22:43:43-03:00",
  "municipio": {
   "cod": "3203908",
   "nome": "Nova Venécia"
@@ -7,19 +7,19 @@
  "secao": {
   "fns_investsus": {
    "fonte": "Radar de Recursos (partelli.pro), dados do InvestSUS/FNS",
-   "coletado_em": "2026-11-26T04:22:16-03:00",
+   "coletado_em": "2026-11-29T03:12:08-03:00",
    "defasagem_dias": 0,
    "valores": {
-    "fb": 34088111,
-    "fl": 34053791,
-    "fe": 398751,
-    "fm": 33689360,
+    "fb": 34478976,
+    "fl": 34444656,
+    "fe": 753591,
+    "fm": 33725385,
     "s": 21052367,
     "comp": [
      [
       0,
       0,
-      366248
+      402273
      ],
      [
       1,
@@ -44,13 +44,13 @@
      [
       2,
       1,
-      398751
+      753591
      ]
     ],
     "em": [
      9153591,
      9153591,
-     7998751
+     8353591
     ],
     "eq": 18
    },
@@ -64,7 +64,7 @@
     "REESTRUTURAÇÃO DOS SERVIÇOS EM SAÚDE - FUNDO RIO DOCE"
    ],
    "meta": {
-    "extracao": "23/11/2026 20:07",
+    "extracao": "28/11/2026 16:04",
     "saldoData": "30/09/2026",
     "anoFaf": 2026,
     "anoEm": 2026
@@ -72,7 +72,7 @@
   },
   "transferencias_uniao_saude": {
    "fonte": "Portal da Transparência da União, transferências, função Saúde (código 10)",
-   "coletado_em": "2026-11-26T08:43:37-03:00",
+   "coletado_em": "2026-11-29T03:12:37-03:00",
    "defasagem_dias": 0,
    "meses": [
     "202608",
@@ -89,16 +89,16 @@
    "fonte": "Radar de Recursos (partelli.pro/fundo), a partir dos Paineis InvestSUS/FNS",
    "status_fonte": "Em teste",
    "ano_da_proposta": 2026,
-   "extracao_investsus": "23/11/2026 20:07",
-   "coletado_em": "2026-11-26T04:22:16-03:00",
+   "extracao_investsus": "28/11/2026 16:04",
+   "coletado_em": "2026-11-29T03:12:08-03:00",
    "defasagem_dias": 0,
    "propostas": 18,
    "proposto_rs": 9153591,
    "empenhado_rs": 9153591,
-   "pago_rs": 7998751,
+   "pago_rs": 8353591,
    "pct_empenhado_sobre_proposto": 100.0,
-   "pct_pago_sobre_empenhado": 87.4,
-   "saldo_a_pagar_rs": 1154840,
+   "pct_pago_sobre_empenhado": 91.3,
+   "saldo_a_pagar_rs": 800000,
    "obs": "Execucao financeira, nao meta. Dado por municipio do Radar (nao depende da localidade MULTIPLO do Portal da Transparencia). Somente o ano da proposta indicado; ganho estimado e prazos sao lancados pelo gestor."
   }
  }

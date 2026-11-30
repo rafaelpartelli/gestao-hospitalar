@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-26T21:50:34-03:00",
+ "gerado_em": "2026-11-29T22:43:46-03:00",
  "municipio": {
   "cod": "3204906",
   "nome": "São Mateus",
@@ -7,7 +7,7 @@
    "valor": 134423,
    "fonte": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/entes",
    "coletado_em": "2026-11-04T11:54:18-03:00",
-   "defasagem_dias": 22
+   "defasagem_dias": 25
   }
  },
  "pendencias": [
