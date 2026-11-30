@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-27T02:30:40-03:00",
+ "gerado_em": "2026-11-29T22:43:42-03:00",
  "regra": "Status calculado pelo robo a cada rodada. Ativa so com coleta registrada dentro do prazo.",
  "resumo": {
   "Ativa": 21,
@@ -19,7 +19,7 @@
    "limite": "",
    "status": "Ativa",
    "ultimo_teste": "2026-11-26T11:30:20-03:00",
-   "resultado": "Coleta automatica de 26/11/2026, 0 dia(s) atras (prazo 45 dias)."
+   "resultado": "Coleta automatica de 26/11/2026, 3 dia(s) atras (prazo 45 dias)."
   },
   {
    "id": "sia",
@@ -30,7 +30,7 @@
    "limite": "",
    "status": "Ativa",
    "ultimo_teste": "2026-11-23T23:06:11-03:00",
-   "resultado": "Coleta automatica de 23/11/2026, 3 dia(s) atras (prazo 45 dias)."
+   "resultado": "Coleta automatica de 23/11/2026, 5 dia(s) atras (prazo 45 dias)."
   },
   {
    "id": "ciha",
@@ -41,7 +41,7 @@
    "limite": "",
    "status": "Ativa",
    "ultimo_teste": "2026-11-26T09:42:05-03:00",
-   "resultado": "Coleta automatica de 26/11/2026, 0 dia(s) atras (prazo 60 dias)."
+   "resultado": "Coleta automatica de 26/11/2026, 3 dia(s) atras (prazo 60 dias)."
   },
   {
    "id": "cnes_cadastro",
@@ -52,7 +52,7 @@
    "limite": "",
    "status": "Ativa",
    "ultimo_teste": "2026-11-26T10:28:26-03:00",
-   "resultado": "Coleta automatica de 26/11/2026, 0 dia(s) atras (prazo 45 dias)."
+   "resultado": "Coleta automatica de 26/11/2026, 3 dia(s) atras (prazo 45 dias)."
   },
   {
    "id": "cnes_tabelas",
@@ -63,7 +63,7 @@
    "limite": "",
    "status": "Ativa",
    "ultimo_teste": "2026-11-18T22:14:20-03:00",
-   "resultado": "Coleta automatica de 18/11/2026, 8 dia(s) atras (prazo 45 dias)."
+   "resultado": "Coleta automatica de 18/11/2026, 11 dia(s) atras (prazo 45 dias)."
   },
   {
    "id": "cnes_rede",
@@ -74,7 +74,7 @@
    "limite": "",
    "status": "Ativa",
    "ultimo_teste": "2026-11-23T22:10:38-03:00",
-   "resultado": "Coleta automatica de 23/11/2026, 3 dia(s) atras (prazo 60 dias)."
+   "resultado": "Coleta automatica de 23/11/2026, 6 dia(s) atras (prazo 60 dias)."
   },
   {
    "id": "cnes_leitos",
@@ -85,7 +85,7 @@
    "limite": "",
    "status": "Ativa",
    "ultimo_teste": "2026-11-23T22:10:41-03:00",
-   "resultado": "Coleta automatica de 23/11/2026, 3 dia(s) atras (prazo 60 dias)."
+   "resultado": "Coleta automatica de 23/11/2026, 6 dia(s) atras (prazo 60 dias)."
   },
   {
    "id": "cnes_equipes",
@@ -96,7 +96,7 @@
    "limite": "",
    "status": "Ativa",
    "ultimo_teste": "2026-11-09T10:55:50-03:00",
-   "resultado": "Coleta automatica de 09/11/2026, 17 dia(s) atras (prazo 60 dias)."
+   "resultado": "Coleta automatica de 09/11/2026, 20 dia(s) atras (prazo 60 dias)."
   },
   {
    "id": "cnes_profissionais",
@@ -107,7 +107,7 @@
    "limite": "",
    "status": "Ativa",
    "ultimo_teste": "2026-11-23T22:15:19-03:00",
-   "resultado": "Coleta automatica de 23/11/2026, 3 dia(s) atras (prazo 60 dias)."
+   "resultado": "Coleta automatica de 23/11/2026, 6 dia(s) atras (prazo 60 dias)."
   },
   {
    "id": "cnes_nomes",
@@ -118,7 +118,7 @@
    "limite": "Endpoint conferido so na primeira rodada. Consultorio isolado e pessoa fisica ficam sem nome.",
    "status": "Ativa",
    "ultimo_teste": "2026-11-26T19:11:00-03:00",
-   "resultado": "Coleta automatica de 26/11/2026, 0 dia(s) atras (prazo 45 dias)."
+   "resultado": "Coleta automatica de 26/11/2026, 3 dia(s) atras (prazo 45 dias)."
   },
   {
    "id": "tabnet",
@@ -128,7 +128,7 @@
    "coletor": "sem coletor automatico",
    "limite": "Sem API direta",
    "status": "Manual",
-   "ultimo_teste": "2026-11-27T02:30:34-03:00",
+   "ultimo_teste": "2026-11-29T22:43:35-03:00",
    "resultado": "Pagina responde (HTTP 200). Sem coletor automatico, lancamento manual."
   },
   {
@@ -139,7 +139,7 @@
    "coletor": "sem coletor automatico",
    "limite": "Atualizacao mensal por competencia",
    "status": "A confirmar",
-   "ultimo_teste": "2026-11-27T02:30:38-03:00",
+   "ultimo_teste": "2026-11-29T22:43:36-03:00",
    "resultado": "Sem resposta no teste (robots.txt: URLError)."
   },
   {
@@ -151,7 +151,7 @@
    "limite": "",
    "status": "Ativa",
    "ultimo_teste": "2026-11-18T17:05:13-03:00",
-   "resultado": "Coleta automatica de 18/11/2026, 8 dia(s) atras (prazo 120 dias)."
+   "resultado": "Coleta automatica de 18/11/2026, 11 dia(s) atras (prazo 120 dias)."
   },
   {
    "id": "esus_pec",
@@ -183,7 +183,7 @@
    "coletor": "sem coletor automatico",
    "limite": "Endpoint por conjunto a confirmar",
    "status": "Manual",
-   "ultimo_teste": "2026-11-27T02:30:39-03:00",
+   "ultimo_teste": "2026-11-29T22:43:40-03:00",
    "resultado": "Pagina responde (HTTP 200). Sem coletor automatico, lancamento manual."
   },
   {
@@ -194,8 +194,8 @@
    "coletor": "coletar_dengue",
    "limite": "",
    "status": "Ativa",
-   "ultimo_teste": "2026-11-26T09:14:31-03:00",
-   "resultado": "Coleta automatica de 26/11/2026, 0 dia(s) atras (prazo 14 dias)."
+   "ultimo_teste": "2026-11-29T03:25:12-03:00",
+   "resultado": "Coleta automatica de 29/11/2026, 0 dia(s) atras (prazo 14 dias)."
   },
   {
    "id": "rnds",
@@ -217,7 +217,7 @@
    "limite": "",
    "status": "Ativa",
    "ultimo_teste": "2026-11-05T10:31:49-03:00",
-   "resultado": "Coleta automatica de 05/11/2026, 21 dia(s) atras (prazo 120 dias)."
+   "resultado": "Coleta automatica de 05/11/2026, 24 dia(s) atras (prazo 120 dias)."
   },
   {
    "id": "siconfi",
@@ -228,7 +228,7 @@
    "limite": "",
    "status": "Ativa",
    "ultimo_teste": "2026-11-05T09:27:40-03:00",
-   "resultado": "Coleta automatica de 05/11/2026, 21 dia(s) atras (prazo 120 dias)."
+   "resultado": "Coleta automatica de 05/11/2026, 24 dia(s) atras (prazo 120 dias)."
   },
   {
    "id": "cauc",
@@ -238,8 +238,8 @@
    "coletor": "coletar_cauc",
    "limite": "",
    "status": "Ativa",
-   "ultimo_teste": "2026-11-26T08:43:24-03:00",
-   "resultado": "Coleta automatica de 26/11/2026, 0 dia(s) atras (prazo 45 dias)."
+   "ultimo_teste": "2026-11-29T03:12:23-03:00",
+   "resultado": "Coleta automatica de 29/11/2026, 0 dia(s) atras (prazo 45 dias)."
   },
   {
    "id": "fns_investsus",
@@ -249,8 +249,8 @@
    "coletor": "coletar_recursos",
    "limite": "",
    "status": "Ativa",
-   "ultimo_teste": "2026-11-26T04:22:16-03:00",
-   "resultado": "Coleta automatica de 26/11/2026, 0 dia(s) atras (prazo 30 dias)."
+   "ultimo_teste": "2026-11-29T03:12:05-03:00",
+   "resultado": "Coleta automatica de 29/11/2026, 0 dia(s) atras (prazo 30 dias)."
   },
   {
    "id": "transferencias",
@@ -260,8 +260,8 @@
    "coletor": "coletar_transferencias",
    "limite": "Localidade MULTIPLO em cerca de 92% em 2025 e 94,5% em 2026 do valor pago em saude. Sem ranking por UF nesta fonte.",
    "status": "Ativa",
-   "ultimo_teste": "2026-11-26T08:43:37-03:00",
-   "resultado": "Coleta automatica de 26/11/2026, 0 dia(s) atras (prazo 45 dias)."
+   "ultimo_teste": "2026-11-29T03:12:37-03:00",
+   "resultado": "Coleta automatica de 29/11/2026, 0 dia(s) atras (prazo 45 dias)."
   },
   {
    "id": "emendas",
@@ -271,8 +271,8 @@
    "coletor": "coletar_emendas",
    "limite": "Exige PORTAL_TRANSPARENCIA_KEY no arquivo de ambiente do notebook",
    "status": "Ativa",
-   "ultimo_teste": "2026-11-26T04:21:53-03:00",
-   "resultado": "Coleta automatica de 26/11/2026, 0 dia(s) atras (prazo 45 dias)."
+   "ultimo_teste": "2026-11-29T03:11:53-03:00",
+   "resultado": "Coleta automatica de 29/11/2026, 0 dia(s) atras (prazo 45 dias)."
   },
   {
    "id": "transferegov",
@@ -282,7 +282,7 @@
    "coletor": "sem coletor automatico",
    "limite": "",
    "status": "A confirmar",
-   "ultimo_teste": "2026-11-27T02:30:40-03:00",
+   "ultimo_teste": "2026-11-29T22:43:41-03:00",
    "resultado": "Sem resposta no teste (robots.txt: URLError)."
   },
   {
@@ -293,7 +293,7 @@
    "coletor": "sem coletor automatico",
    "limite": "Endpoint por consulta a confirmar",
    "status": "A confirmar",
-   "ultimo_teste": "2026-11-27T02:30:40-03:00",
+   "ultimo_teste": "2026-11-29T22:43:41-03:00",
    "resultado": "Sem resposta no teste (robots.txt: ConnectionResetError)."
   },
   {
@@ -305,7 +305,7 @@
    "limite": "",
    "status": "Ativa",
    "ultimo_teste": "2026-11-18T17:05:19-03:00",
-   "resultado": "Coleta automatica de 18/11/2026, 8 dia(s) atras (prazo 90 dias)."
+   "resultado": "Coleta automatica de 18/11/2026, 11 dia(s) atras (prazo 90 dias)."
   },
   {
    "id": "ibge",
@@ -316,7 +316,7 @@
    "limite": "",
    "status": "Ativa",
    "ultimo_teste": "2026-11-04T11:54:18-03:00",
-   "resultado": "Coleta automatica de 04/11/2026, 22 dia(s) atras (prazo 400 dias)."
+   "resultado": "Coleta automatica de 04/11/2026, 25 dia(s) atras (prazo 400 dias)."
   },
   {
    "id": "notas",
@@ -326,8 +326,8 @@
    "coletor": "coletar_notas",
    "limite": "",
    "status": "Ativa",
-   "ultimo_teste": "2026-11-26T08:43:21-03:00",
-   "resultado": "Coleta automatica de 26/11/2026, 0 dia(s) atras (prazo 14 dias)."
+   "ultimo_teste": "2026-11-29T03:06:36-03:00",
+   "resultado": "Coleta automatica de 29/11/2026, 0 dia(s) atras (prazo 14 dias)."
   },
   {
    "id": "dou",
