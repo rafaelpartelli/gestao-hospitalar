@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-30T21:50:46-03:00",
+ "gerado_em": "2026-12-01T11:15:41-03:00",
  "municipio": {
   "cod": "3204906",
   "nome": "São Mateus",
@@ -24,6 +24,6 @@
   "hospitais.itens[1].plano_avanco.pendencia_ganho: [PREENCHER: ganho estimado em R$ de 5 acao(oes), lancado pelo gestor]",
   "hospitais.itens[2].checklist_habilitacao.bases_do_cadastro.atividades.situacao: [PREENCHER: atividades do estabelecimento nao coletadas nesta versao]",
   "hospitais.itens[2].plano_avanco.pendencia_ganho: [PREENCHER: ganho estimado em R$ de 1 acao(oes), lancado pelo gestor]",
-  "cnes.profissionais_cadastro.descricao_cbo: [PREENCHER: descricao das ocupacoes (tabela CBO nao carregada)]"
+  "cnes.profissionais_cadastro.descricao_cbo: [PREENCHER: descricao das ocupacoes (tabela CBO nao carregada em tabelas_cnes.json, chave cbo)]"
  ]
 }

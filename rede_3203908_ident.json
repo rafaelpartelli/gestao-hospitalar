@@ -1,0 +1,17 @@
+{
+ "gerado_em": "2026-12-01T11:15:39-03:00",
+ "municipio": {
+  "cod": "3203908",
+  "nome": "Nova Venécia"
+ },
+ "secao": {
+  "fonte": "Wikipedia em portugues (nao oficial)",
+  "status_fonte": "Em teste",
+  "coletado_em": "2026-12-01T11:12:59-03:00",
+  "titulo": "Nova Venécia",
+  "link": "https://pt.wikipedia.org/wiki/Nova_Ven%C3%A9cia",
+  "licenca": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br)",
+  "texto": "Nova Venécia é um município brasileiro no estado do Espírito Santo, Região Sudeste do país. Localiza-se na região noroeste do estado, estando situado a cerca de 250 km da capital estadual. Ocupa uma área de aproximadamente 1 440 km², sendo que 11 km² estão em área urbana, e sua população foi estimada em 52 324 habitantes em 2025. A cidade recebeu esse nome por conta da sua formação por imigrantes italianos, muitos deles oriundos da região de Veneza, na Itália.",
+  "aviso": "Texto da Wikipedia, de edicao aberta. Conferir com o IBGE antes de usar em documento oficial. Citar a fonte e a licenca."
+ }
+}

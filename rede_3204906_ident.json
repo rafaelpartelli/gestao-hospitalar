@@ -1,0 +1,17 @@
+{
+ "gerado_em": "2026-12-01T11:15:41-03:00",
+ "municipio": {
+  "cod": "3204906",
+  "nome": "São Mateus"
+ },
+ "secao": {
+  "fonte": "Wikipedia em portugues (nao oficial)",
+  "status_fonte": "Em teste",
+  "coletado_em": "2026-12-01T11:13:13-03:00",
+  "titulo": "São Mateus (Espírito Santo)",
+  "link": "https://pt.wikipedia.org/wiki/S%C3%A3o_Mateus_(Esp%C3%ADrito_Santo)",
+  "licenca": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br)",
+  "texto": "São Mateus é um município brasileiro no litoral norte do estado do Espírito Santo, Região Sudeste do país. Localiza-se a nordeste da capital estadual, distando desta cerca de 220 km. Ocupa uma área de aproximadamente 2 350 km², sendo que 32 km² estão em área urbana, e sua população foi estimada em 134 423 habitantes em 2025, sendo então o oitavo mais populoso do estado. Foi fundado em 21 de setembro de 1544, recebendo autonomia municipal apenas em 1764. Originalmente, chamava-se Povoado do Cricaré, sendo rebatizado no ano de 1566 pelo padre José de Anchieta para o nome de São Mateus. É considerado um marco na colonização do solo do Espírito Santo, além de ser o município com a maior população afrodescendente do estado. Tal fato se dá, pois, até a segunda metade do século XIX, o Porto de São Mateus era uma das principais portas de entrada de africanos escravizados no Brasil.",
+  "aviso": "Texto da Wikipedia, de edicao aberta. Conferir com o IBGE antes de usar em documento oficial. Citar a fonte e a licenca."
+ }
+}

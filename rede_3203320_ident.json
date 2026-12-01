@@ -1,0 +1,17 @@
+{
+ "gerado_em": "2026-12-01T11:15:36-03:00",
+ "municipio": {
+  "cod": "3203320",
+  "nome": "Marataízes"
+ },
+ "secao": {
+  "fonte": "Wikipedia em portugues (nao oficial)",
+  "status_fonte": "Em teste",
+  "coletado_em": "2026-12-01T11:12:27-03:00",
+  "titulo": "Marataízes",
+  "link": "https://pt.wikipedia.org/wiki/Marata%C3%ADzes",
+  "licenca": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br)",
+  "texto": "Marataízes é um município brasileiro no litoral sul do estado do Espírito Santo, Região Sudeste do país. Localiza-se a sul da capital estadual, distando desta cerca de 110 km. Ocupa uma área de aproximadamente 130 km², sendo que 10 km² estão em área urbana, e sua população foi estimada em 45 953 habitantes em 2025.",
+  "aviso": "Texto da Wikipedia, de edicao aberta. Conferir com o IBGE antes de usar em documento oficial. Citar a fonte e a licenca."
+ }
+}

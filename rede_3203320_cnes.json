@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-30T21:50:41-03:00",
+ "gerado_em": "2026-12-01T11:15:36-03:00",
  "municipio": {
   "cod": "3203320",
   "nome": "Marataízes"
@@ -8,14 +8,14 @@
   "leitos": {
    "fonte": "CNES, Leitos SUS (Dados Abertos do SUS, Ministério da Saúde)",
    "coletado_em": "2026-11-30T04:11:33-03:00",
-   "defasagem_dias": 0,
+   "defasagem_dias": 1,
    "competencia": "202610",
    "valores": "[PREENCHER: municipio sem registro em leitos.json]"
   },
   "equipes": {
    "fonte": "CNES, arquivos EP do FTP do DATASUS (Ministério da Saúde)",
    "coletado_em": "2026-11-30T04:12:46-03:00",
-   "defasagem_dias": 0,
+   "defasagem_dias": 1,
    "competencia": "2610",
    "valores": {
     "70": 18,
@@ -33,7 +33,7 @@
   "equipamentos": {
    "fonte": "CNES, arquivos EQ do FTP do DATASUS (Ministério da Saúde)",
    "coletado_em": "2026-11-30T04:14:11-03:00",
-   "defasagem_dias": 0,
+   "defasagem_dias": 1,
    "competencia": "2610",
    "valores": {
     "7": [
@@ -96,7 +96,7 @@
   "profissionais": {
    "fonte": "CNES, arquivos PF do FTP do DATASUS (Ministério da Saúde)",
    "coletado_em": "2026-11-30T04:18:36-03:00",
-   "defasagem_dias": 0,
+   "defasagem_dias": 1,
    "competencia": "2610",
    "valores": {
     "Técnicos e auxiliares de enfermagem": [
@@ -190,7 +190,7 @@
   "rede": {
    "fonte": "CNES, Dados Abertos do SUS (Ministerio da Saude)",
    "coletado_em": "2026-11-30T04:11:31-03:00",
-   "defasagem_dias": 0,
+   "defasagem_dias": 1,
    "valores": {
     "total": 133,
     "ativos": 119,
@@ -828,8 +828,2715 @@
      "vinculos": 24
     }
    ],
+   "cbo_todos": [
+    {
+     "cbo": "422105",
+     "vinculos": 92
+    },
+    {
+     "cbo": "322205",
+     "vinculos": 85
+    },
+    {
+     "cbo": "223505",
+     "vinculos": 61
+    },
+    {
+     "cbo": "322255",
+     "vinculos": 57
+    },
+    {
+     "cbo": "223605",
+     "vinculos": 46
+    },
+    {
+     "cbo": "251510",
+     "vinculos": 46
+    },
+    {
+     "cbo": "223405",
+     "vinculos": 45
+    },
+    {
+     "cbo": "225125",
+     "vinculos": 44
+    },
+    {
+     "cbo": "322245",
+     "vinculos": 40
+    },
+    {
+     "cbo": "411010",
+     "vinculos": 38
+    },
+    {
+     "cbo": "514320",
+     "vinculos": 38
+    },
+    {
+     "cbo": "515140",
+     "vinculos": 32
+    },
+    {
+     "cbo": "223710",
+     "vinculos": 30
+    },
+    {
+     "cbo": "123105",
+     "vinculos": 29
+    },
+    {
+     "cbo": "223208",
+     "vinculos": 28
+    },
+    {
+     "cbo": "521130",
+     "vinculos": 25
+    },
+    {
+     "cbo": "225124",
+     "vinculos": 21
+    },
+    {
+     "cbo": "223565",
+     "vinculos": 20
+    },
+    {
+     "cbo": "225142",
+     "vinculos": 19
+    },
+    {
+     "cbo": "223293",
+     "vinculos": 18
+    },
+    {
+     "cbo": "225170",
+     "vinculos": 16
+    },
+    {
+     "cbo": "322430",
+     "vinculos": 15
+    },
+    {
+     "cbo": "782320",
+     "vinculos": 14
+    },
+    {
+     "cbo": "225250",
+     "vinculos": 12
+    },
+    {
+     "cbo": "251605",
+     "vinculos": 12
+    },
+    {
+     "cbo": "517310",
+     "vinculos": 11
+    },
+    {
+     "cbo": "223810",
+     "vinculos": 10
+    },
+    {
+     "cbo": "322230",
+     "vinculos": 10
+    },
+    {
+     "cbo": "221205",
+     "vinculos": 9
+    },
+    {
+     "cbo": "515215",
+     "vinculos": 8
+    },
+    {
+     "cbo": "142105",
+     "vinculos": 7
+    },
+    {
+     "cbo": "223415",
+     "vinculos": 7
+    },
+    {
+     "cbo": "225120",
+     "vinculos": 6
+    },
+    {
+     "cbo": "225320",
+     "vinculos": 6
+    },
+    {
+     "cbo": "324115",
+     "vinculos": 6
+    },
+    {
+     "cbo": "521110",
+     "vinculos": 6
+    },
+    {
+     "cbo": "225135",
+     "vinculos": 5
+    },
+    {
+     "cbo": "225270",
+     "vinculos": 5
+    },
+    {
+     "cbo": "239425",
+     "vinculos": 5
+    },
+    {
+     "cbo": "515120",
+     "vinculos": 5
+    },
+    {
+     "cbo": "515135",
+     "vinculos": 5
+    },
+    {
+     "cbo": "225140",
+     "vinculos": 4
+    },
+    {
+     "cbo": "322415",
+     "vinculos": 4
+    },
+    {
+     "cbo": "324120",
+     "vinculos": 4
+    },
+    {
+     "cbo": "513205",
+     "vinculos": 4
+    },
+    {
+     "cbo": "515105",
+     "vinculos": 4
+    },
+    {
+     "cbo": "223905",
+     "vinculos": 3
+    },
+    {
+     "cbo": "224140",
+     "vinculos": 3
+    },
+    {
+     "cbo": "225133",
+     "vinculos": 3
+    },
+    {
+     "cbo": "225265",
+     "vinculos": 3
+    },
+    {
+     "cbo": "225285",
+     "vinculos": 3
+    },
+    {
+     "cbo": "322250",
+     "vinculos": 3
+    },
+    {
+     "cbo": "421125",
+     "vinculos": 3
+    },
+    {
+     "cbo": "221105",
+     "vinculos": 2
+    },
+    {
+     "cbo": "223256",
+     "vinculos": 2
+    },
+    {
+     "cbo": "223260",
+     "vinculos": 2
+    },
+    {
+     "cbo": "225155",
+     "vinculos": 2
+    },
+    {
+     "cbo": "225165",
+     "vinculos": 2
+    },
+    {
+     "cbo": "225180",
+     "vinculos": 2
+    },
+    {
+     "cbo": "225275",
+     "vinculos": 2
+    },
+    {
+     "cbo": "252105",
+     "vinculos": 2
+    },
+    {
+     "cbo": "322605",
+     "vinculos": 2
+    },
+    {
+     "cbo": "324205",
+     "vinculos": 2
+    },
+    {
+     "cbo": "412110",
+     "vinculos": 2
+    },
+    {
+     "cbo": "515315",
+     "vinculos": 2
+    },
+    {
+     "cbo": "782305",
+     "vinculos": 2
+    },
+    {
+     "cbo": "131205",
+     "vinculos": 1
+    },
+    {
+     "cbo": "214915",
+     "vinculos": 1
+    },
+    {
+     "cbo": "223240",
+     "vinculos": 1
+    },
+    {
+     "cbo": "223248",
+     "vinculos": 1
+    },
+    {
+     "cbo": "223305",
+     "vinculos": 1
+    },
+    {
+     "cbo": "223655",
+     "vinculos": 1
+    },
+    {
+     "cbo": "223915",
+     "vinculos": 1
+    },
+    {
+     "cbo": "224120",
+     "vinculos": 1
+    },
+    {
+     "cbo": "225112",
+     "vinculos": 1
+    },
+    {
+     "cbo": "225127",
+     "vinculos": 1
+    },
+    {
+     "cbo": "225225",
+     "vinculos": 1
+    },
+    {
+     "cbo": "225280",
+     "vinculos": 1
+    },
+    {
+     "cbo": "225310",
+     "vinculos": 1
+    },
+    {
+     "cbo": "251545",
+     "vinculos": 1
+    },
+    {
+     "cbo": "251550",
+     "vinculos": 1
+    },
+    {
+     "cbo": "252210",
+     "vinculos": 1
+    },
+    {
+     "cbo": "263105",
+     "vinculos": 1
+    },
+    {
+     "cbo": "263115",
+     "vinculos": 1
+    },
+    {
+     "cbo": "322130",
+     "vinculos": 1
+    },
+    {
+     "cbo": "322215",
+     "vinculos": 1
+    },
+    {
+     "cbo": "411005",
+     "vinculos": 1
+    },
+    {
+     "cbo": "512115",
+     "vinculos": 1
+    },
+    {
+     "cbo": "513220",
+     "vinculos": 1
+    },
+    {
+     "cbo": "513505",
+     "vinculos": 1
+    },
+    {
+     "cbo": "514310",
+     "vinculos": 1
+    },
+    {
+     "cbo": "791115",
+     "vinculos": 1
+    }
+   ],
+   "soma_cbo_todos": 1087,
+   "cbo_por_cnes": {
+    "0057835": [
+     {
+      "cbo": "322205",
+      "vinculos": 42
+     },
+     {
+      "cbo": "223505",
+      "vinculos": 36
+     },
+     {
+      "cbo": "225125",
+      "vinculos": 24
+     },
+     {
+      "cbo": "422105",
+      "vinculos": 16
+     },
+     {
+      "cbo": "514320",
+      "vinculos": 13
+     },
+     {
+      "cbo": "782320",
+      "vinculos": 13
+     },
+     {
+      "cbo": "223208",
+      "vinculos": 8
+     },
+     {
+      "cbo": "322230",
+      "vinculos": 8
+     },
+     {
+      "cbo": "223405",
+      "vinculos": 7
+     },
+     {
+      "cbo": "225124",
+      "vinculos": 7
+     },
+     {
+      "cbo": "324115",
+      "vinculos": 4
+     },
+     {
+      "cbo": "324120",
+      "vinculos": 4
+     },
+     {
+      "cbo": "411010",
+      "vinculos": 3
+     },
+     {
+      "cbo": "225270",
+      "vinculos": 2
+     },
+     {
+      "cbo": "251605",
+      "vinculos": 2
+     },
+     {
+      "cbo": "322605",
+      "vinculos": 2
+     },
+     {
+      "cbo": "123105",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223605",
+      "vinculos": 1
+     },
+     {
+      "cbo": "512115",
+      "vinculos": 1
+     }
+    ],
+    "0057851": [
+     {
+      "cbo": "223208",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223605",
+      "vinculos": 1
+     }
+    ],
+    "0132020": [
+     {
+      "cbo": "225275",
+      "vinculos": 1
+     }
+    ],
+    "0283045": [
+     {
+      "cbo": "252105",
+      "vinculos": 2
+     },
+     {
+      "cbo": "223605",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223710",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225124",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225140",
+      "vinculos": 1
+     },
+     {
+      "cbo": "251510",
+      "vinculos": 1
+     }
+    ],
+    "0299618": [
+     {
+      "cbo": "223405",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223505",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322205",
+      "vinculos": 1
+     }
+    ],
+    "0373974": [
+     {
+      "cbo": "223605",
+      "vinculos": 1
+     }
+    ],
+    "0428612": [
+     {
+      "cbo": "225250",
+      "vinculos": 4
+     },
+     {
+      "cbo": "322205",
+      "vinculos": 4
+     },
+     {
+      "cbo": "422105",
+      "vinculos": 3
+     },
+     {
+      "cbo": "223208",
+      "vinculos": 2
+     },
+     {
+      "cbo": "225170",
+      "vinculos": 2
+     },
+     {
+      "cbo": "251510",
+      "vinculos": 2
+     },
+     {
+      "cbo": "123105",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223605",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223710",
+      "vinculos": 1
+     },
+     {
+      "cbo": "251605",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322415",
+      "vinculos": 1
+     },
+     {
+      "cbo": "411010",
+      "vinculos": 1
+     },
+     {
+      "cbo": "514320",
+      "vinculos": 1
+     }
+    ],
+    "0458015": [
+     {
+      "cbo": "251510",
+      "vinculos": 1
+     }
+    ],
+    "0480371": [
+     {
+      "cbo": "225120",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225135",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225155",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225180",
+      "vinculos": 1
+     },
+     {
+      "cbo": "251510",
+      "vinculos": 1
+     }
+    ],
+    "0513113": [
+     {
+      "cbo": "422105",
+      "vinculos": 2
+     },
+     {
+      "cbo": "142105",
+      "vinculos": 1
+     },
+     {
+      "cbo": "221205",
+      "vinculos": 1
+     }
+    ],
+    "0615552": [
+     {
+      "cbo": "251510",
+      "vinculos": 1
+     }
+    ],
+    "0848174": [
+     {
+      "cbo": "223208",
+      "vinculos": 1
+     }
+    ],
+    "0984388": [
+     {
+      "cbo": "123105",
+      "vinculos": 1
+     },
+     {
+      "cbo": "221205",
+      "vinculos": 1
+     },
+     {
+      "cbo": "515215",
+      "vinculos": 1
+     }
+    ],
+    "0997536": [
+     {
+      "cbo": "322205",
+      "vinculos": 5
+     },
+     {
+      "cbo": "515135",
+      "vinculos": 5
+     },
+     {
+      "cbo": "782320",
+      "vinculos": 1
+     }
+    ],
+    "2447673": [
+     {
+      "cbo": "422105",
+      "vinculos": 4
+     },
+     {
+      "cbo": "322255",
+      "vinculos": 3
+     },
+     {
+      "cbo": "225142",
+      "vinculos": 2
+     },
+     {
+      "cbo": "322245",
+      "vinculos": 2
+     },
+     {
+      "cbo": "515105",
+      "vinculos": 2
+     },
+     {
+      "cbo": "223293",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223565",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223710",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225170",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225250",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322415",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322430",
+      "vinculos": 1
+     },
+     {
+      "cbo": "514320",
+      "vinculos": 1
+     }
+    ],
+    "2447681": [
+     {
+      "cbo": "322255",
+      "vinculos": 3
+     },
+     {
+      "cbo": "422105",
+      "vinculos": 3
+     },
+     {
+      "cbo": "225125",
+      "vinculos": 2
+     },
+     {
+      "cbo": "322245",
+      "vinculos": 2
+     },
+     {
+      "cbo": "223293",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223565",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223710",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225124",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225142",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225170",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322205",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322430",
+      "vinculos": 1
+     },
+     {
+      "cbo": "514320",
+      "vinculos": 1
+     },
+     {
+      "cbo": "515105",
+      "vinculos": 1
+     }
+    ],
+    "2447908": [
+     {
+      "cbo": "322255",
+      "vinculos": 3
+     },
+     {
+      "cbo": "422105",
+      "vinculos": 2
+     },
+     {
+      "cbo": "223208",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223293",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223565",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223710",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225142",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225170",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322245",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322430",
+      "vinculos": 1
+     }
+    ],
+    "2523019": [
+     {
+      "cbo": "225225",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225310",
+      "vinculos": 1
+     }
+    ],
+    "2547384": [
+     {
+      "cbo": "422105",
+      "vinculos": 4
+     },
+     {
+      "cbo": "223293",
+      "vinculos": 3
+     },
+     {
+      "cbo": "322245",
+      "vinculos": 3
+     },
+     {
+      "cbo": "322255",
+      "vinculos": 2
+     },
+     {
+      "cbo": "223565",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223710",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225124",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225125",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225142",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322430",
+      "vinculos": 1
+     },
+     {
+      "cbo": "514320",
+      "vinculos": 1
+     }
+    ],
+    "2547406": [
+     {
+      "cbo": "322245",
+      "vinculos": 2
+     },
+     {
+      "cbo": "422105",
+      "vinculos": 2
+     },
+     {
+      "cbo": "223293",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223565",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223710",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225124",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225142",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225250",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322430",
+      "vinculos": 1
+     },
+     {
+      "cbo": "411010",
+      "vinculos": 1
+     },
+     {
+      "cbo": "514320",
+      "vinculos": 1
+     },
+     {
+      "cbo": "515105",
+      "vinculos": 1
+     }
+    ],
+    "2547414": [
+     {
+      "cbo": "515140",
+      "vinculos": 32
+     },
+     {
+      "cbo": "411010",
+      "vinculos": 16
+     },
+     {
+      "cbo": "123105",
+      "vinculos": 12
+     },
+     {
+      "cbo": "223505",
+      "vinculos": 7
+     },
+     {
+      "cbo": "515120",
+      "vinculos": 5
+     },
+     {
+      "cbo": "422105",
+      "vinculos": 3
+     },
+     {
+      "cbo": "223208",
+      "vinculos": 2
+     },
+     {
+      "cbo": "223710",
+      "vinculos": 2
+     },
+     {
+      "cbo": "251605",
+      "vinculos": 2
+     },
+     {
+      "cbo": "412110",
+      "vinculos": 2
+     },
+     {
+      "cbo": "131205",
+      "vinculos": 1
+     },
+     {
+      "cbo": "142105",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223305",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225125",
+      "vinculos": 1
+     },
+     {
+      "cbo": "251510",
+      "vinculos": 1
+     },
+     {
+      "cbo": "252210",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322205",
+      "vinculos": 1
+     },
+     {
+      "cbo": "514320",
+      "vinculos": 1
+     },
+     {
+      "cbo": "782305",
+      "vinculos": 1
+     }
+    ],
+    "2547422": [
+     {
+      "cbo": "322255",
+      "vinculos": 4
+     },
+     {
+      "cbo": "322245",
+      "vinculos": 3
+     },
+     {
+      "cbo": "422105",
+      "vinculos": 2
+     },
+     {
+      "cbo": "223293",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223565",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223710",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225124",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225142",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225250",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322415",
+      "vinculos": 1
+     },
+     {
+      "cbo": "514320",
+      "vinculos": 1
+     }
+    ],
+    "2547430": [
+     {
+      "cbo": "322245",
+      "vinculos": 3
+     },
+     {
+      "cbo": "322255",
+      "vinculos": 3
+     },
+     {
+      "cbo": "223293",
+      "vinculos": 2
+     },
+     {
+      "cbo": "411010",
+      "vinculos": 2
+     },
+     {
+      "cbo": "422105",
+      "vinculos": 2
+     },
+     {
+      "cbo": "223565",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223710",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225142",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225250",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322430",
+      "vinculos": 1
+     },
+     {
+      "cbo": "514320",
+      "vinculos": 1
+     }
+    ],
+    "2650525": [
+     {
+      "cbo": "223415",
+      "vinculos": 1
+     },
+     {
+      "cbo": "324205",
+      "vinculos": 1
+     }
+    ],
+    "2654814": [
+     {
+      "cbo": "223208",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322415",
+      "vinculos": 1
+     }
+    ],
+    "2860805": [
+     {
+      "cbo": "225320",
+      "vinculos": 2
+     },
+     {
+      "cbo": "221205",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322205",
+      "vinculos": 1
+     }
+    ],
+    "2987333": [
+     {
+      "cbo": "123105",
+      "vinculos": 1
+     },
+     {
+      "cbo": "221105",
+      "vinculos": 1
+     },
+     {
+      "cbo": "422105",
+      "vinculos": 1
+     }
+    ],
+    "3020592": [
+     {
+      "cbo": "322255",
+      "vinculos": 4
+     },
+     {
+      "cbo": "322245",
+      "vinculos": 2
+     },
+     {
+      "cbo": "422105",
+      "vinculos": 2
+     },
+     {
+      "cbo": "223293",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223565",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223710",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225124",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225142",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225250",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322230",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322430",
+      "vinculos": 1
+     },
+     {
+      "cbo": "411010",
+      "vinculos": 1
+     },
+     {
+      "cbo": "514320",
+      "vinculos": 1
+     }
+    ],
+    "3022366": [
+     {
+      "cbo": "515215",
+      "vinculos": 2
+     },
+     {
+      "cbo": "223415",
+      "vinculos": 1
+     }
+    ],
+    "3074595": [
+     {
+      "cbo": "515215",
+      "vinculos": 3
+     },
+     {
+      "cbo": "123105",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223415",
+      "vinculos": 1
+     }
+    ],
+    "3182711": [
+     {
+      "cbo": "322255",
+      "vinculos": 9
+     },
+     {
+      "cbo": "322245",
+      "vinculos": 6
+     },
+     {
+      "cbo": "422105",
+      "vinculos": 4
+     },
+     {
+      "cbo": "223565",
+      "vinculos": 3
+     },
+     {
+      "cbo": "223293",
+      "vinculos": 2
+     },
+     {
+      "cbo": "225142",
+      "vinculos": 2
+     },
+     {
+      "cbo": "322250",
+      "vinculos": 2
+     },
+     {
+      "cbo": "322430",
+      "vinculos": 2
+     },
+     {
+      "cbo": "514320",
+      "vinculos": 2
+     },
+     {
+      "cbo": "223710",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225124",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225170",
+      "vinculos": 1
+     }
+    ],
+    "3468720": [
+     {
+      "cbo": "422105",
+      "vinculos": 8
+     },
+     {
+      "cbo": "225170",
+      "vinculos": 5
+     },
+     {
+      "cbo": "251510",
+      "vinculos": 5
+     },
+     {
+      "cbo": "322205",
+      "vinculos": 5
+     },
+     {
+      "cbo": "223710",
+      "vinculos": 3
+     },
+     {
+      "cbo": "223810",
+      "vinculos": 3
+     },
+     {
+      "cbo": "225120",
+      "vinculos": 3
+     },
+     {
+      "cbo": "225165",
+      "vinculos": 2
+     },
+     {
+      "cbo": "225112",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225127",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225133",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225135",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225180",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225265",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225270",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225275",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225280",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225285",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322230",
+      "vinculos": 1
+     }
+    ],
+    "3656926": [
+     {
+      "cbo": "223208",
+      "vinculos": 1
+     }
+    ],
+    "4114531": [
+     {
+      "cbo": "123105",
+      "vinculos": 1
+     },
+     {
+      "cbo": "221205",
+      "vinculos": 1
+     },
+     {
+      "cbo": "422105",
+      "vinculos": 1
+     }
+    ],
+    "4208390": [
+     {
+      "cbo": "223605",
+      "vinculos": 3
+     },
+     {
+      "cbo": "123105",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223505",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223710",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225125",
+      "vinculos": 1
+     },
+     {
+      "cbo": "251510",
+      "vinculos": 1
+     }
+    ],
+    "4261968": [
+     {
+      "cbo": "223208",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223810",
+      "vinculos": 1
+     },
+     {
+      "cbo": "251510",
+      "vinculos": 1
+     }
+    ],
+    "4279603": [
+     {
+      "cbo": "223605",
+      "vinculos": 1
+     }
+    ],
+    "4292642": [
+     {
+      "cbo": "223405",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223505",
+      "vinculos": 1
+     },
+     {
+      "cbo": "251605",
+      "vinculos": 1
+     }
+    ],
+    "4456408": [
+     {
+      "cbo": "223505",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225124",
+      "vinculos": 1
+     },
+     {
+      "cbo": "411010",
+      "vinculos": 1
+     }
+    ],
+    "4468023": [
+     {
+      "cbo": "223405",
+      "vinculos": 3
+     }
+    ],
+    "4478630": [
+     {
+      "cbo": "223810",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223905",
+      "vinculos": 1
+     },
+     {
+      "cbo": "239425",
+      "vinculos": 1
+     },
+     {
+      "cbo": "251545",
+      "vinculos": 1
+     }
+    ],
+    "4519515": [
+     {
+      "cbo": "322255",
+      "vinculos": 5
+     },
+     {
+      "cbo": "322245",
+      "vinculos": 3
+     },
+     {
+      "cbo": "422105",
+      "vinculos": 2
+     },
+     {
+      "cbo": "223293",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223565",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225124",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225142",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225250",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322430",
+      "vinculos": 1
+     },
+     {
+      "cbo": "514320",
+      "vinculos": 1
+     }
+    ],
+    "4637925": [
+     {
+      "cbo": "225142",
+      "vinculos": 1
+     },
+     {
+      "cbo": "411010",
+      "vinculos": 1
+     }
+    ],
+    "4762606": [
+     {
+      "cbo": "225125",
+      "vinculos": 3
+     },
+     {
+      "cbo": "142105",
+      "vinculos": 1
+     },
+     {
+      "cbo": "221205",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223655",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225250",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225320",
+      "vinculos": 1
+     },
+     {
+      "cbo": "251510",
+      "vinculos": 1
+     }
+    ],
+    "5167213": [
+     {
+      "cbo": "223605",
+      "vinculos": 1
+     }
+    ],
+    "5662524": [
+     {
+      "cbo": "322255",
+      "vinculos": 9
+     },
+     {
+      "cbo": "322245",
+      "vinculos": 3
+     },
+     {
+      "cbo": "223565",
+      "vinculos": 2
+     },
+     {
+      "cbo": "225142",
+      "vinculos": 2
+     },
+     {
+      "cbo": "411010",
+      "vinculos": 2
+     },
+     {
+      "cbo": "422105",
+      "vinculos": 2
+     },
+     {
+      "cbo": "514320",
+      "vinculos": 2
+     },
+     {
+      "cbo": "223293",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223710",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225124",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225125",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225170",
+      "vinculos": 1
+     },
+     {
+      "cbo": "251510",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322430",
+      "vinculos": 1
+     }
+    ],
+    "5976693": [
+     {
+      "cbo": "223208",
+      "vinculos": 1
+     }
+    ],
+    "5976820": [
+     {
+      "cbo": "223208",
+      "vinculos": 1
+     }
+    ],
+    "5976839": [
+     {
+      "cbo": "223248",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223256",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223260",
+      "vinculos": 1
+     }
+    ],
+    "5976901": [
+     {
+      "cbo": "223208",
+      "vinculos": 1
+     }
+    ],
+    "6132928": [
+     {
+      "cbo": "223208",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223240",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223256",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223260",
+      "vinculos": 1
+     }
+    ],
+    "6352316": [
+     {
+      "cbo": "322255",
+      "vinculos": 9
+     },
+     {
+      "cbo": "322245",
+      "vinculos": 7
+     },
+     {
+      "cbo": "422105",
+      "vinculos": 5
+     },
+     {
+      "cbo": "223565",
+      "vinculos": 4
+     },
+     {
+      "cbo": "223293",
+      "vinculos": 2
+     },
+     {
+      "cbo": "225142",
+      "vinculos": 2
+     },
+     {
+      "cbo": "322430",
+      "vinculos": 2
+     },
+     {
+      "cbo": "514320",
+      "vinculos": 2
+     },
+     {
+      "cbo": "223710",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225124",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225125",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225170",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322205",
+      "vinculos": 1
+     },
+     {
+      "cbo": "411010",
+      "vinculos": 1
+     }
+    ],
+    "6914888": [
+     {
+      "cbo": "223415",
+      "vinculos": 1
+     }
+    ],
+    "7000839": [
+     {
+      "cbo": "225320",
+      "vinculos": 2
+     },
+     {
+      "cbo": "324115",
+      "vinculos": 2
+     },
+     {
+      "cbo": "225120",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225270",
+      "vinculos": 1
+     },
+     {
+      "cbo": "251510",
+      "vinculos": 1
+     }
+    ],
+    "7537166": [
+     {
+      "cbo": "322205",
+      "vinculos": 8
+     },
+     {
+      "cbo": "517310",
+      "vinculos": 6
+     },
+     {
+      "cbo": "223505",
+      "vinculos": 5
+     },
+     {
+      "cbo": "225125",
+      "vinculos": 3
+     },
+     {
+      "cbo": "514320",
+      "vinculos": 2
+     },
+     {
+      "cbo": "223405",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223710",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223905",
+      "vinculos": 1
+     },
+     {
+      "cbo": "224120",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225133",
+      "vinculos": 1
+     },
+     {
+      "cbo": "251510",
+      "vinculos": 1
+     },
+     {
+      "cbo": "251605",
+      "vinculos": 1
+     },
+     {
+      "cbo": "263115",
+      "vinculos": 1
+     },
+     {
+      "cbo": "422105",
+      "vinculos": 1
+     },
+     {
+      "cbo": "513205",
+      "vinculos": 1
+     },
+     {
+      "cbo": "513220",
+      "vinculos": 1
+     },
+     {
+      "cbo": "513505",
+      "vinculos": 1
+     },
+     {
+      "cbo": "515315",
+      "vinculos": 1
+     },
+     {
+      "cbo": "791115",
+      "vinculos": 1
+     }
+    ],
+    "7541058": [
+     {
+      "cbo": "225250",
+      "vinculos": 1
+     }
+    ],
+    "7571747": [
+     {
+      "cbo": "223605",
+      "vinculos": 2
+     }
+    ],
+    "7577737": [
+     {
+      "cbo": "223208",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223605",
+      "vinculos": 1
+     }
+    ],
+    "7713142": [
+     {
+      "cbo": "223208",
+      "vinculos": 2
+     },
+     {
+      "cbo": "322245",
+      "vinculos": 2
+     },
+     {
+      "cbo": "422105",
+      "vinculos": 2
+     },
+     {
+      "cbo": "223565",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223710",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225124",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225142",
+      "vinculos": 1
+     },
+     {
+      "cbo": "251510",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322430",
+      "vinculos": 1
+     },
+     {
+      "cbo": "514320",
+      "vinculos": 1
+     }
+    ],
+    "7732902": [
+     {
+      "cbo": "223605",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223710",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223810",
+      "vinculos": 1
+     },
+     {
+      "cbo": "251510",
+      "vinculos": 1
+     }
+    ],
+    "7733798": [
+     {
+      "cbo": "251510",
+      "vinculos": 5
+     },
+     {
+      "cbo": "223710",
+      "vinculos": 3
+     },
+     {
+      "cbo": "223605",
+      "vinculos": 2
+     },
+     {
+      "cbo": "239425",
+      "vinculos": 2
+     },
+     {
+      "cbo": "223810",
+      "vinculos": 1
+     }
+    ],
+    "7829124": [
+     {
+      "cbo": "223405",
+      "vinculos": 1
+     }
+    ],
+    "7949596": [
+     {
+      "cbo": "251510",
+      "vinculos": 1
+     }
+    ],
+    "7951930": [
+     {
+      "cbo": "223415",
+      "vinculos": 1
+     }
+    ],
+    "7953720": [
+     {
+      "cbo": "223810",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225140",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322215",
+      "vinculos": 1
+     }
+    ],
+    "7974280": [
+     {
+      "cbo": "223710",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225135",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225140",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225155",
+      "vinculos": 1
+     },
+     {
+      "cbo": "251510",
+      "vinculos": 1
+     }
+    ],
+    "8026130": [
+     {
+      "cbo": "251510",
+      "vinculos": 1
+     },
+     {
+      "cbo": "251550",
+      "vinculos": 1
+     }
+    ],
+    "8026270": [
+     {
+      "cbo": "521130",
+      "vinculos": 9
+     }
+    ],
+    "8138877": [
+     {
+      "cbo": "251510",
+      "vinculos": 4
+     },
+     {
+      "cbo": "223605",
+      "vinculos": 2
+     },
+     {
+      "cbo": "224140",
+      "vinculos": 2
+     },
+     {
+      "cbo": "223810",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223905",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223915",
+      "vinculos": 1
+     }
+    ],
+    "8205698": [
+     {
+      "cbo": "123105",
+      "vinculos": 1
+     },
+     {
+      "cbo": "142105",
+      "vinculos": 1
+     }
+    ],
+    "8259879": [
+     {
+      "cbo": "251510",
+      "vinculos": 4
+     },
+     {
+      "cbo": "422105",
+      "vinculos": 4
+     },
+     {
+      "cbo": "223405",
+      "vinculos": 2
+     },
+     {
+      "cbo": "251605",
+      "vinculos": 2
+     },
+     {
+      "cbo": "223505",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223710",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225170",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322205",
+      "vinculos": 1
+     },
+     {
+      "cbo": "411010",
+      "vinculos": 1
+     },
+     {
+      "cbo": "514320",
+      "vinculos": 1
+     }
+    ],
+    "8405786": [
+     {
+      "cbo": "223405",
+      "vinculos": 2
+     }
+    ],
+    "8432228": [
+     {
+      "cbo": "142105",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223415",
+      "vinculos": 1
+     },
+     {
+      "cbo": "324205",
+      "vinculos": 1
+     },
+     {
+      "cbo": "422105",
+      "vinculos": 1
+     }
+    ],
+    "8434743": [
+     {
+      "cbo": "223405",
+      "vinculos": 3
+     }
+    ],
+    "8483183": [
+     {
+      "cbo": "225135",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225285",
+      "vinculos": 1
+     }
+    ],
+    "8485534": [
+     {
+      "cbo": "223405",
+      "vinculos": 3
+     }
+    ],
+    "8492689": [
+     {
+      "cbo": "225170",
+      "vinculos": 1
+     }
+    ],
+    "8492697": [
+     {
+      "cbo": "225170",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322205",
+      "vinculos": 1
+     }
+    ],
+    "8507554": [
+     {
+      "cbo": "239425",
+      "vinculos": 2
+     },
+     {
+      "cbo": "223810",
+      "vinculos": 1
+     }
+    ],
+    "8528098": [
+     {
+      "cbo": "521110",
+      "vinculos": 6
+     },
+     {
+      "cbo": "223405",
+      "vinculos": 2
+     },
+     {
+      "cbo": "514320",
+      "vinculos": 1
+     },
+     {
+      "cbo": "521130",
+      "vinculos": 1
+     }
+    ],
+    "8547319": [
+     {
+      "cbo": "225320",
+      "vinculos": 1
+     }
+    ],
+    "9113819": [
+     {
+      "cbo": "221205",
+      "vinculos": 2
+     }
+    ],
+    "9139745": [
+     {
+      "cbo": "221205",
+      "vinculos": 1
+     }
+    ],
+    "9142436": [
+     {
+      "cbo": "223605",
+      "vinculos": 26
+     },
+     {
+      "cbo": "422105",
+      "vinculos": 4
+     },
+     {
+      "cbo": "322205",
+      "vinculos": 1
+     },
+     {
+      "cbo": "411010",
+      "vinculos": 1
+     },
+     {
+      "cbo": "514320",
+      "vinculos": 1
+     }
+    ],
+    "9259929": [
+     {
+      "cbo": "223415",
+      "vinculos": 1
+     },
+     {
+      "cbo": "515215",
+      "vinculos": 1
+     }
+    ],
+    "9259953": [
+     {
+      "cbo": "517310",
+      "vinculos": 5
+     },
+     {
+      "cbo": "513205",
+      "vinculos": 3
+     },
+     {
+      "cbo": "223505",
+      "vinculos": 2
+     },
+     {
+      "cbo": "251510",
+      "vinculos": 2
+     },
+     {
+      "cbo": "422105",
+      "vinculos": 2
+     },
+     {
+      "cbo": "123105",
+      "vinculos": 1
+     },
+     {
+      "cbo": "142105",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223710",
+      "vinculos": 1
+     },
+     {
+      "cbo": "224140",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225133",
+      "vinculos": 1
+     },
+     {
+      "cbo": "263105",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322205",
+      "vinculos": 1
+     },
+     {
+      "cbo": "411010",
+      "vinculos": 1
+     },
+     {
+      "cbo": "514310",
+      "vinculos": 1
+     },
+     {
+      "cbo": "515315",
+      "vinculos": 1
+     }
+    ],
+    "9363734": [
+     {
+      "cbo": "322205",
+      "vinculos": 1
+     }
+    ],
+    "9363874": [
+     {
+      "cbo": "322205",
+      "vinculos": 2
+     },
+     {
+      "cbo": "214915",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225140",
+      "vinculos": 1
+     }
+    ],
+    "9363890": [
+     {
+      "cbo": "322255",
+      "vinculos": 3
+     },
+     {
+      "cbo": "422105",
+      "vinculos": 2
+     },
+     {
+      "cbo": "123105",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223293",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223565",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223710",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225124",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225142",
+      "vinculos": 1
+     },
+     {
+      "cbo": "251510",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322245",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322430",
+      "vinculos": 1
+     },
+     {
+      "cbo": "514320",
+      "vinculos": 1
+     }
+    ],
+    "9364234": [
+     {
+      "cbo": "123105",
+      "vinculos": 1
+     },
+     {
+      "cbo": "251510",
+      "vinculos": 1
+     },
+     {
+      "cbo": "251605",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322205",
+      "vinculos": 1
+     }
+    ],
+    "9401415": [
+     {
+      "cbo": "322205",
+      "vinculos": 5
+     },
+     {
+      "cbo": "223505",
+      "vinculos": 4
+     },
+     {
+      "cbo": "123105",
+      "vinculos": 2
+     },
+     {
+      "cbo": "225125",
+      "vinculos": 2
+     },
+     {
+      "cbo": "223710",
+      "vinculos": 1
+     },
+     {
+      "cbo": "251510",
+      "vinculos": 1
+     },
+     {
+      "cbo": "251605",
+      "vinculos": 1
+     }
+    ],
+    "9404155": [
+     {
+      "cbo": "225285",
+      "vinculos": 1
+     }
+    ],
+    "9426558": [
+     {
+      "cbo": "221205",
+      "vinculos": 1
+     },
+     {
+      "cbo": "422105",
+      "vinculos": 1
+     }
+    ],
+    "9442928": [
+     {
+      "cbo": "123105",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225125",
+      "vinculos": 1
+     }
+    ],
+    "9480846": [
+     {
+      "cbo": "223405",
+      "vinculos": 1
+     }
+    ],
+    "9502696": [
+     {
+      "cbo": "411010",
+      "vinculos": 2
+     },
+     {
+      "cbo": "221105",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223505",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322205",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322250",
+      "vinculos": 1
+     },
+     {
+      "cbo": "782305",
+      "vinculos": 1
+     }
+    ],
+    "9635114": [
+     {
+      "cbo": "411010",
+      "vinculos": 2
+     },
+     {
+      "cbo": "225124",
+      "vinculos": 1
+     }
+    ],
+    "9635130": [
+     {
+      "cbo": "223605",
+      "vinculos": 1
+     }
+    ],
+    "9637583": [
+     {
+      "cbo": "251510",
+      "vinculos": 3
+     },
+     {
+      "cbo": "225125",
+      "vinculos": 2
+     },
+     {
+      "cbo": "422105",
+      "vinculos": 1
+     }
+    ],
+    "9647449": [
+     {
+      "cbo": "142105",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223405",
+      "vinculos": 1
+     },
+     {
+      "cbo": "521130",
+      "vinculos": 1
+     }
+    ],
+    "9647457": [
+     {
+      "cbo": "223405",
+      "vinculos": 1
+     }
+    ],
+    "9647465": [
+     {
+      "cbo": "223208",
+      "vinculos": 1
+     }
+    ],
+    "9647473": [
+     {
+      "cbo": "223405",
+      "vinculos": 2
+     }
+    ],
+    "9653546": [
+     {
+      "cbo": "223208",
+      "vinculos": 1
+     }
+    ],
+    "9653554": [
+     {
+      "cbo": "223405",
+      "vinculos": 1
+     }
+    ],
+    "9665382": [
+     {
+      "cbo": "251510",
+      "vinculos": 2
+     },
+     {
+      "cbo": "225265",
+      "vinculos": 1
+     },
+     {
+      "cbo": "411010",
+      "vinculos": 1
+     }
+    ],
+    "9665390": [
+     {
+      "cbo": "123105",
+      "vinculos": 1
+     },
+     {
+      "cbo": "223405",
+      "vinculos": 1
+     },
+     {
+      "cbo": "421125",
+      "vinculos": 1
+     },
+     {
+      "cbo": "521130",
+      "vinculos": 1
+     }
+    ],
+    "9717730": [
+     {
+      "cbo": "521130",
+      "vinculos": 2
+     },
+     {
+      "cbo": "223405",
+      "vinculos": 1
+     }
+    ],
+    "9725520": [
+     {
+      "cbo": "521130",
+      "vinculos": 2
+     },
+     {
+      "cbo": "223405",
+      "vinculos": 1
+     }
+    ],
+    "9725768": [
+     {
+      "cbo": "223405",
+      "vinculos": 1
+     }
+    ],
+    "9727256": [
+     {
+      "cbo": "521130",
+      "vinculos": 5
+     },
+     {
+      "cbo": "223405",
+      "vinculos": 2
+     }
+    ],
+    "9743189": [
+     {
+      "cbo": "223405",
+      "vinculos": 1
+     }
+    ],
+    "9743197": [
+     {
+      "cbo": "521130",
+      "vinculos": 4
+     },
+     {
+      "cbo": "223405",
+      "vinculos": 2
+     },
+     {
+      "cbo": "421125",
+      "vinculos": 2
+     }
+    ],
+    "9764178": [
+     {
+      "cbo": "223405",
+      "vinculos": 3
+     },
+     {
+      "cbo": "422105",
+      "vinculos": 3
+     },
+     {
+      "cbo": "123105",
+      "vinculos": 1
+     },
+     {
+      "cbo": "411010",
+      "vinculos": 1
+     },
+     {
+      "cbo": "514320",
+      "vinculos": 1
+     }
+    ],
+    "9795014": [
+     {
+      "cbo": "225125",
+      "vinculos": 2
+     },
+     {
+      "cbo": "223208",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322130",
+      "vinculos": 1
+     }
+    ],
+    "9849289": [
+     {
+      "cbo": "223605",
+      "vinculos": 1
+     }
+    ],
+    "9902880": [
+     {
+      "cbo": "223505",
+      "vinculos": 1
+     },
+     {
+      "cbo": "251605",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322205",
+      "vinculos": 1
+     },
+     {
+      "cbo": "411005",
+      "vinculos": 1
+     }
+    ],
+    "9966323": [
+     {
+      "cbo": "223405",
+      "vinculos": 1
+     }
+    ],
+    "9999523": [
+     {
+      "cbo": "422105",
+      "vinculos": 3
+     },
+     {
+      "cbo": "123105",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225120",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225135",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225265",
+      "vinculos": 1
+     },
+     {
+      "cbo": "225270",
+      "vinculos": 1
+     },
+     {
+      "cbo": "322205",
+      "vinculos": 1
+     },
+     {
+      "cbo": "514320",
+      "vinculos": 1
+     },
+     {
+      "cbo": "515215",
+      "vinculos": 1
+     }
+    ]
+   },
    "obs": "Contagem de vinculos, nao de pessoas. Sem qualquer dado de identificacao dos profissionais.",
-   "descricao_cbo": "[PREENCHER: descricao das ocupacoes (tabela CBO nao carregada)]"
+   "descricao_cbo": "[PREENCHER: descricao das ocupacoes (tabela CBO nao carregada em tabelas_cnes.json, chave cbo)]"
   },
   "servicos_especializados": {
    "fonte": "CNES, arquivo SR (FTP DATASUS), agregado na base local",
@@ -1223,6 +3930,960 @@
     {
      "tipo_unidade": "40",
      "estabelecimentos": 1
+    }
+   ],
+   "lista_estabelecimentos": [
+    {
+     "cnes": "0057835",
+     "tipo_unidade": "73",
+     "natureza": "",
+     "natureza_juridica": "1244",
+     "esfera": "M",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "0057851",
+     "tipo_unidade": "22",
+     "natureza": "",
+     "natureza_juridica": "2135",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "0132020",
+     "tipo_unidade": "04",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "0283045",
+     "tipo_unidade": "04",
+     "natureza": "",
+     "natureza_juridica": "3999",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "0299618",
+     "tipo_unidade": "84",
+     "natureza": "",
+     "natureza_juridica": "1244",
+     "esfera": "M",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "0373974",
+     "tipo_unidade": "22",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "0428612",
+     "tipo_unidade": "36",
+     "natureza": "",
+     "natureza_juridica": "1244",
+     "esfera": "M",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "0458015",
+     "tipo_unidade": "22",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "0480371",
+     "tipo_unidade": "04",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "0513113",
+     "tipo_unidade": "39",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "0615552",
+     "tipo_unidade": "22",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "0848174",
+     "tipo_unidade": "22",
+     "natureza": "",
+     "natureza_juridica": "4000",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "0984388",
+     "tipo_unidade": "39",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "0997536",
+     "tipo_unidade": "42",
+     "natureza": "",
+     "natureza_juridica": "1210",
+     "esfera": "M",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "2447673",
+     "tipo_unidade": "02",
+     "natureza": "",
+     "natureza_juridica": "1244",
+     "esfera": "M",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "2447681",
+     "tipo_unidade": "02",
+     "natureza": "",
+     "natureza_juridica": "1244",
+     "esfera": "M",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "2447908",
+     "tipo_unidade": "02",
+     "natureza": "",
+     "natureza_juridica": "1244",
+     "esfera": "M",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "2523019",
+     "tipo_unidade": "04",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "2547384",
+     "tipo_unidade": "02",
+     "natureza": "",
+     "natureza_juridica": "1244",
+     "esfera": "M",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "2547406",
+     "tipo_unidade": "02",
+     "natureza": "",
+     "natureza_juridica": "1244",
+     "esfera": "M",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "2547414",
+     "tipo_unidade": "68",
+     "natureza": "",
+     "natureza_juridica": "1244",
+     "esfera": "M",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "2547422",
+     "tipo_unidade": "02",
+     "natureza": "",
+     "natureza_juridica": "1244",
+     "esfera": "M",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "2547430",
+     "tipo_unidade": "02",
+     "natureza": "",
+     "natureza_juridica": "1244",
+     "esfera": "M",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "2650525",
+     "tipo_unidade": "39",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "2654814",
+     "tipo_unidade": "40",
+     "natureza": "",
+     "natureza_juridica": "1244",
+     "esfera": "M",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "2860805",
+     "tipo_unidade": "39",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "2987333",
+     "tipo_unidade": "39",
+     "natureza": "",
+     "natureza_juridica": "2135",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "3020592",
+     "tipo_unidade": "02",
+     "natureza": "",
+     "natureza_juridica": "1244",
+     "esfera": "M",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "3022366",
+     "tipo_unidade": "39",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "3074595",
+     "tipo_unidade": "39",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "3182711",
+     "tipo_unidade": "02",
+     "natureza": "",
+     "natureza_juridica": "1244",
+     "esfera": "M",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "3468720",
+     "tipo_unidade": "04",
+     "natureza": "",
+     "natureza_juridica": "1244",
+     "esfera": "M",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "3656926",
+     "tipo_unidade": "22",
+     "natureza": "",
+     "natureza_juridica": "4000",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "4114531",
+     "tipo_unidade": "39",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "4208390",
+     "tipo_unidade": "36",
+     "natureza": "",
+     "natureza_juridica": "3999",
+     "esfera": "M",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "4261968",
+     "tipo_unidade": "36",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "4279603",
+     "tipo_unidade": "36",
+     "natureza": "",
+     "natureza_juridica": "2135",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "4292642",
+     "tipo_unidade": "36",
+     "natureza": "",
+     "natureza_juridica": "1244",
+     "esfera": "M",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "4456408",
+     "tipo_unidade": "36",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "4468023",
+     "tipo_unidade": "43",
+     "natureza": "",
+     "natureza_juridica": "2054",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "4478630",
+     "tipo_unidade": "36",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "4519515",
+     "tipo_unidade": "02",
+     "natureza": "",
+     "natureza_juridica": "1244",
+     "esfera": "M",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "4637925",
+     "tipo_unidade": "22",
+     "natureza": "",
+     "natureza_juridica": "2143",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "4762606",
+     "tipo_unidade": "39",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "5167213",
+     "tipo_unidade": "22",
+     "natureza": "",
+     "natureza_juridica": "2135",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "5662524",
+     "tipo_unidade": "02",
+     "natureza": "",
+     "natureza_juridica": "1244",
+     "esfera": "M",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "5976693",
+     "tipo_unidade": "22",
+     "natureza": "",
+     "natureza_juridica": "4000",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "5976820",
+     "tipo_unidade": "22",
+     "natureza": "",
+     "natureza_juridica": "4000",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "5976839",
+     "tipo_unidade": "22",
+     "natureza": "",
+     "natureza_juridica": "4000",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "5976901",
+     "tipo_unidade": "22",
+     "natureza": "",
+     "natureza_juridica": "4000",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "6132928",
+     "tipo_unidade": "22",
+     "natureza": "",
+     "natureza_juridica": "4000",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "6352316",
+     "tipo_unidade": "02",
+     "natureza": "",
+     "natureza_juridica": "1244",
+     "esfera": "M",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "6914888",
+     "tipo_unidade": "39",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "7000839",
+     "tipo_unidade": "39",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "7537166",
+     "tipo_unidade": "36",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "E",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "7541058",
+     "tipo_unidade": "22",
+     "natureza": "",
+     "natureza_juridica": "2135",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "7571747",
+     "tipo_unidade": "22",
+     "natureza": "",
+     "natureza_juridica": "2305",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "7577737",
+     "tipo_unidade": "04",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "7713142",
+     "tipo_unidade": "02",
+     "natureza": "",
+     "natureza_juridica": "1244",
+     "esfera": "M",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "7732902",
+     "tipo_unidade": "04",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "7733798",
+     "tipo_unidade": "36",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "7829124",
+     "tipo_unidade": "43",
+     "natureza": "",
+     "natureza_juridica": "2135",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "7949596",
+     "tipo_unidade": "36",
+     "natureza": "",
+     "natureza_juridica": "3999",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "7951930",
+     "tipo_unidade": "39",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "7953720",
+     "tipo_unidade": "04",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "7974280",
+     "tipo_unidade": "04",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "8026130",
+     "tipo_unidade": "36",
+     "natureza": "",
+     "natureza_juridica": "3999",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "8026270",
+     "tipo_unidade": "43",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "8138877",
+     "tipo_unidade": "36",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "8205698",
+     "tipo_unidade": "60",
+     "natureza": "",
+     "natureza_juridica": "2143",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "8259879",
+     "tipo_unidade": "70",
+     "natureza": "",
+     "natureza_juridica": "1244",
+     "esfera": "M",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "8405786",
+     "tipo_unidade": "43",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "8432228",
+     "tipo_unidade": "39",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "8434743",
+     "tipo_unidade": "43",
+     "natureza": "",
+     "natureza_juridica": "2046",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "8483183",
+     "tipo_unidade": "22",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "8485534",
+     "tipo_unidade": "43",
+     "natureza": "",
+     "natureza_juridica": "2054",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "8492689",
+     "tipo_unidade": "71",
+     "natureza": "",
+     "natureza_juridica": "1244",
+     "esfera": "M",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "8492697",
+     "tipo_unidade": "71",
+     "natureza": "",
+     "natureza_juridica": "1244",
+     "esfera": "M",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "8507554",
+     "tipo_unidade": "36",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "8528098",
+     "tipo_unidade": "43",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "8547319",
+     "tipo_unidade": "22",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "9113819",
+     "tipo_unidade": "39",
+     "natureza": "",
+     "natureza_juridica": "2135",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "9139745",
+     "tipo_unidade": "39",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "9142436",
+     "tipo_unidade": "36",
+     "natureza": "",
+     "natureza_juridica": "1244",
+     "esfera": "M",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "9259929",
+     "tipo_unidade": "39",
+     "natureza": "",
+     "natureza_juridica": "2135",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "9259953",
+     "tipo_unidade": "83",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "9363734",
+     "tipo_unidade": "39",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "9363874",
+     "tipo_unidade": "04",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "9363890",
+     "tipo_unidade": "02",
+     "natureza": "",
+     "natureza_juridica": "1244",
+     "esfera": "M",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "9364234",
+     "tipo_unidade": "83",
+     "natureza": "",
+     "natureza_juridica": "3999",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "9401415",
+     "tipo_unidade": "36",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "9404155",
+     "tipo_unidade": "04",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "9426558",
+     "tipo_unidade": "39",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "9442928",
+     "tipo_unidade": "81",
+     "natureza": "",
+     "natureza_juridica": "1244",
+     "esfera": "M",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "9480846",
+     "tipo_unidade": "39",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "9502696",
+     "tipo_unidade": "50",
+     "natureza": "",
+     "natureza_juridica": "1244",
+     "esfera": "M",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "9635114",
+     "tipo_unidade": "04",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "9635130",
+     "tipo_unidade": "22",
+     "natureza": "",
+     "natureza_juridica": "4000",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "9637583",
+     "tipo_unidade": "04",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "9647449",
+     "tipo_unidade": "43",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "9647457",
+     "tipo_unidade": "43",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "9647465",
+     "tipo_unidade": "22",
+     "natureza": "",
+     "natureza_juridica": "4000",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "9647473",
+     "tipo_unidade": "43",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "9653546",
+     "tipo_unidade": "22",
+     "natureza": "",
+     "natureza_juridica": "4000",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "9653554",
+     "tipo_unidade": "43",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "9665382",
+     "tipo_unidade": "04",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "9665390",
+     "tipo_unidade": "43",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "9717730",
+     "tipo_unidade": "43",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "9725520",
+     "tipo_unidade": "43",
+     "natureza": "",
+     "natureza_juridica": "2135",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "9725768",
+     "tipo_unidade": "43",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "9727256",
+     "tipo_unidade": "43",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "9743189",
+     "tipo_unidade": "43",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "9743197",
+     "tipo_unidade": "43",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "9764178",
+     "tipo_unidade": "43",
+     "natureza": "",
+     "natureza_juridica": "1244",
+     "esfera": "M",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "9795014",
+     "tipo_unidade": "04",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "9849289",
+     "tipo_unidade": "22",
+     "natureza": "",
+     "natureza_juridica": "2135",
+     "esfera": "M",
+     "vinculo_sus": "0"
+    },
+    {
+     "cnes": "9902880",
+     "tipo_unidade": "02",
+     "natureza": "",
+     "natureza_juridica": "1023",
+     "esfera": "E",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "9966323",
+     "tipo_unidade": "43",
+     "natureza": "",
+     "natureza_juridica": "1244",
+     "esfera": "M",
+     "vinculo_sus": "1"
+    },
+    {
+     "cnes": "9999523",
+     "tipo_unidade": "04",
+     "natureza": "",
+     "natureza_juridica": "2062",
+     "esfera": "M",
+     "vinculo_sus": "0"
     }
    ],
    "vinculo_sus_codigos": {

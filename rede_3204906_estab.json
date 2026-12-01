@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-30T21:50:46-03:00",
+ "gerado_em": "2026-12-01T11:15:41-03:00",
  "municipio": {
   "cod": "3204906",
   "nome": "São Mateus"
@@ -226,6 +226,228 @@
        "horas_hospitalares": 196,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "322205",
+       "vinculos": 401
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 99
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 56
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 53
+      },
+      {
+       "cbo": "223605",
+       "vinculos": 33
+      },
+      {
+       "cbo": "225270",
+       "vinculos": 18
+      },
+      {
+       "cbo": "225124",
+       "vinculos": 17
+      },
+      {
+       "cbo": "225225",
+       "vinculos": 16
+      },
+      {
+       "cbo": "225203",
+       "vinculos": 16
+      },
+      {
+       "cbo": "322230",
+       "vinculos": 15
+      },
+      {
+       "cbo": "251605",
+       "vinculos": 15
+      },
+      {
+       "cbo": "322605",
+       "vinculos": 12
+      },
+      {
+       "cbo": "782320",
+       "vinculos": 9
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 8
+      },
+      {
+       "cbo": "322210",
+       "vinculos": 8
+      },
+      {
+       "cbo": "411005",
+       "vinculos": 7
+      },
+      {
+       "cbo": "223405",
+       "vinculos": 7
+      },
+      {
+       "cbo": "324205",
+       "vinculos": 6
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 6
+      },
+      {
+       "cbo": "225151",
+       "vinculos": 5
+      },
+      {
+       "cbo": "717020",
+       "vinculos": 4
+      },
+      {
+       "cbo": "517420",
+       "vinculos": 4
+      },
+      {
+       "cbo": "515110",
+       "vinculos": 4
+      },
+      {
+       "cbo": "225260",
+       "vinculos": 4
+      },
+      {
+       "cbo": "225120",
+       "vinculos": 4
+      },
+      {
+       "cbo": "223810",
+       "vinculos": 4
+      },
+      {
+       "cbo": "223710",
+       "vinculos": 3
+      },
+      {
+       "cbo": "223268",
+       "vinculos": 3
+      },
+      {
+       "cbo": "131205",
+       "vinculos": 3
+      },
+      {
+       "cbo": "225320",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225285",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225280",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225275",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225165",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225150",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225109",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223208",
+       "vinculos": 2
+      },
+      {
+       "cbo": "131210",
+       "vinculos": 2
+      },
+      {
+       "cbo": "771105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "763015",
+       "vinculos": 1
+      },
+      {
+       "cbo": "716405",
+       "vinculos": 1
+      },
+      {
+       "cbo": "715210",
+       "vinculos": 1
+      },
+      {
+       "cbo": "515135",
+       "vinculos": 1
+      },
+      {
+       "cbo": "414105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "412110",
+       "vinculos": 1
+      },
+      {
+       "cbo": "351605",
+       "vinculos": 1
+      },
+      {
+       "cbo": "325210",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225310",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225185",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225140",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225127",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225112",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225103",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223415",
+       "vinculos": 1
+      },
+      {
+       "cbo": "123105",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -375,6 +597,88 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "322205",
+       "vinculos": 6
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 3
+      },
+      {
+       "cbo": "225270",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225120",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225109",
+       "vinculos": 2
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "252105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251605",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225285",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225250",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225180",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225165",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225151",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225136",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225127",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225112",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225110",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223810",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -523,6 +827,40 @@
        "horas_ambulatoriais": 0,
        "horas_hospitalares": 0,
        "horas_outras": 44
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "322205",
+       "vinculos": 38
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 4
+      },
+      {
+       "cbo": "225109",
+       "vinculos": 3
+      },
+      {
+       "cbo": "251605",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223710",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223535",
+       "vinculos": 1
+      },
+      {
+       "cbo": "123105",
+       "vinculos": 1
       }
      ]
     }
@@ -749,6 +1087,180 @@
        "horas_hospitalares": 0,
        "horas_outras": 188
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "322205",
+       "vinculos": 53
+      },
+      {
+       "cbo": "225250",
+       "vinculos": 18
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 17
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 16
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 14
+      },
+      {
+       "cbo": "225124",
+       "vinculos": 9
+      },
+      {
+       "cbo": "410105",
+       "vinculos": 6
+      },
+      {
+       "cbo": "521130",
+       "vinculos": 5
+      },
+      {
+       "cbo": "225151",
+       "vinculos": 5
+      },
+      {
+       "cbo": "514310",
+       "vinculos": 4
+      },
+      {
+       "cbo": "422110",
+       "vinculos": 4
+      },
+      {
+       "cbo": "411005",
+       "vinculos": 4
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 3
+      },
+      {
+       "cbo": "413115",
+       "vinculos": 3
+      },
+      {
+       "cbo": "516345",
+       "vinculos": 2
+      },
+      {
+       "cbo": "513505",
+       "vinculos": 2
+      },
+      {
+       "cbo": "513205",
+       "vinculos": 2
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 2
+      },
+      {
+       "cbo": "324115",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225285",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225265",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223810",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223545",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223405",
+       "vinculos": 2
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 2
+      },
+      {
+       "cbo": "841408",
+       "vinculos": 1
+      },
+      {
+       "cbo": "763210",
+       "vinculos": 1
+      },
+      {
+       "cbo": "513220",
+       "vinculos": 1
+      },
+      {
+       "cbo": "512115",
+       "vinculos": 1
+      },
+      {
+       "cbo": "415105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322230",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251605",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225270",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225225",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225150",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225120",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225115",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225103",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223710",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223415",
+       "vinculos": 1
+      },
+      {
+       "cbo": "131205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "123105",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -862,6 +1374,20 @@
        "horas_ambulatoriais": 40,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223405",
+       "vinculos": 11
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 3
+      },
+      {
+       "cbo": "515110",
+       "vinculos": 1
       }
      ]
     }
@@ -994,6 +1520,36 @@
        "horas_ambulatoriais": 0,
        "horas_hospitalares": 0,
        "horas_outras": 40
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "411010",
+       "vinculos": 14
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 3
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 3
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 2
+      },
+      {
+       "cbo": "515140",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225265",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
       }
      ]
     }
@@ -1133,6 +1689,60 @@
        "horas_ambulatoriais": 180,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225125",
+       "vinculos": 72
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 32
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 20
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 17
+      },
+      {
+       "cbo": "225124",
+       "vinculos": 12
+      },
+      {
+       "cbo": "251605",
+       "vinculos": 9
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 7
+      },
+      {
+       "cbo": "223405",
+       "vinculos": 7
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 6
+      },
+      {
+       "cbo": "512105",
+       "vinculos": 2
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223415",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
       }
      ]
     }
@@ -1278,6 +1888,120 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "322205",
+       "vinculos": 10
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 7
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 6
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 6
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 4
+      },
+      {
+       "cbo": "225124",
+       "vinculos": 4
+      },
+      {
+       "cbo": "225112",
+       "vinculos": 4
+      },
+      {
+       "cbo": "225120",
+       "vinculos": 3
+      },
+      {
+       "cbo": "223810",
+       "vinculos": 3
+      },
+      {
+       "cbo": "223710",
+       "vinculos": 3
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 3
+      },
+      {
+       "cbo": "251605",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225320",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225285",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225270",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225250",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225135",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223905",
+       "vinculos": 2
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225275",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225265",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225225",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225203",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225155",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225133",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225115",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223605",
+       "vinculos": 1
+      },
+      {
+       "cbo": "131210",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -1412,6 +2136,60 @@
        "horas_hospitalares": 0,
        "horas_outras": 40
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "251510",
+       "vinculos": 5
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 3
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 3
+      },
+      {
+       "cbo": "225133",
+       "vinculos": 3
+      },
+      {
+       "cbo": "251605",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223405",
+       "vinculos": 2
+      },
+      {
+       "cbo": "791115",
+       "vinculos": 1
+      },
+      {
+       "cbo": "517215",
+       "vinculos": 1
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -1527,6 +2305,24 @@
        "horas_ambulatoriais": 0,
        "horas_hospitalares": 0,
        "horas_outras": 10
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223605",
+       "vinculos": 13
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
       }
      ]
     }
@@ -1672,6 +2468,48 @@
        "horas_hospitalares": 0,
        "horas_outras": 30
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "251510",
+       "vinculos": 7
+      },
+      {
+       "cbo": "225133",
+       "vinculos": 4
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 3
+      },
+      {
+       "cbo": "223405",
+       "vinculos": 2
+      },
+      {
+       "cbo": "517330",
+       "vinculos": 1
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "411030",
+       "vinculos": 1
+      },
+      {
+       "cbo": "411005",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -1816,6 +2654,52 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223505",
+       "vinculos": 3
+      },
+      {
+       "cbo": "512105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322230",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251605",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225124",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223415",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -1945,6 +2829,68 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515105",
+       "vinculos": 6
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 6
+      },
+      {
+       "cbo": "322245",
+       "vinculos": 6
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 5
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 3
+      },
+      {
+       "cbo": "225142",
+       "vinculos": 3
+      },
+      {
+       "cbo": "223565",
+       "vinculos": 3
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223605",
+       "vinculos": 2
+      },
+      {
+       "cbo": "512105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251605",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223710",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223405",
+       "vinculos": 1
+      },
+      {
+       "cbo": "131210",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -2073,6 +3019,84 @@
        "horas_ambulatoriais": 208,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "322205",
+       "vinculos": 16
+      },
+      {
+       "cbo": "515105",
+       "vinculos": 11
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 8
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 8
+      },
+      {
+       "cbo": "322245",
+       "vinculos": 7
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 7
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 5
+      },
+      {
+       "cbo": "225142",
+       "vinculos": 5
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 4
+      },
+      {
+       "cbo": "223565",
+       "vinculos": 3
+      },
+      {
+       "cbo": "322430",
+       "vinculos": 2
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251605",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223710",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223605",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223405",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223293",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223208",
+       "vinculos": 1
+      },
+      {
+       "cbo": "131210",
+       "vinculos": 1
       }
      ]
     }
@@ -2218,6 +3242,44 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225250",
+       "vinculos": 5
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 3
+      },
+      {
+       "cbo": "251605",
+       "vinculos": 2
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 2
+      },
+      {
+       "cbo": "422205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225124",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -2341,6 +3403,60 @@
        "horas_ambulatoriais": 40,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515105",
+       "vinculos": 5
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 3
+      },
+      {
+       "cbo": "322245",
+       "vinculos": 2
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 2
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322430",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251605",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225142",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223565",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223293",
+       "vinculos": 1
       }
      ]
     }
@@ -2475,6 +3591,64 @@
        "horas_ambulatoriais": 0,
        "horas_hospitalares": 0,
        "horas_outras": 40
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515105",
+       "vinculos": 5
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 3
+      },
+      {
+       "cbo": "322430",
+       "vinculos": 2
+      },
+      {
+       "cbo": "322245",
+       "vinculos": 2
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225142",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223565",
+       "vinculos": 2
+      },
+      {
+       "cbo": "521130",
+       "vinculos": 1
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223293",
+       "vinculos": 1
       }
      ]
     }
@@ -2620,6 +3794,40 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "514320",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 2
+      },
+      {
+       "cbo": "517215",
+       "vinculos": 1
+      },
+      {
+       "cbo": "324205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322230",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251605",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223415",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -2748,6 +3956,48 @@
        "horas_ambulatoriais": 20,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223505",
+       "vinculos": 5
+      },
+      {
+       "cbo": "515105",
+       "vinculos": 3
+      },
+      {
+       "cbo": "322245",
+       "vinculos": 3
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 2
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225142",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223710",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223565",
+       "vinculos": 1
+      },
+      {
+       "cbo": "131210",
+       "vinculos": 1
       }
      ]
     }
@@ -2888,6 +4138,72 @@
        "horas_hospitalares": 0,
        "horas_outras": 40
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515105",
+       "vinculos": 4
+      },
+      {
+       "cbo": "251605",
+       "vinculos": 3
+      },
+      {
+       "cbo": "223565",
+       "vinculos": 3
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 2
+      },
+      {
+       "cbo": "322430",
+       "vinculos": 2
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 2
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 2
+      },
+      {
+       "cbo": "521130",
+       "vinculos": 1
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322245",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225142",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223710",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223293",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223208",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -3012,6 +4328,56 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515105",
+       "vinculos": 2
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 2
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 2
+      },
+      {
+       "cbo": "322245",
+       "vinculos": 2
+      },
+      {
+       "cbo": "521130",
+       "vinculos": 1
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "512105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225142",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223565",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223208",
+       "vinculos": 1
+      },
+      {
+       "cbo": "131210",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -3123,6 +4489,36 @@
        "horas_ambulatoriais": 40,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515105",
+       "vinculos": 7
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 2
+      },
+      {
+       "cbo": "322245",
+       "vinculos": 2
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225142",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223565",
+       "vinculos": 1
       }
      ]
     }
@@ -3237,6 +4633,56 @@
        "horas_ambulatoriais": 40,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515105",
+       "vinculos": 7
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 2
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225142",
+       "vinculos": 2
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322430",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322245",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223565",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223293",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
       }
      ]
     }
@@ -3357,6 +4803,48 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515105",
+       "vinculos": 4
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 3
+      },
+      {
+       "cbo": "322245",
+       "vinculos": 2
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322415",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225142",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223565",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223293",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -3465,6 +4953,72 @@
        "horas_ambulatoriais": 6,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "422105",
+       "vinculos": 6
+      },
+      {
+       "cbo": "515105",
+       "vinculos": 3
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 3
+      },
+      {
+       "cbo": "322245",
+       "vinculos": 3
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 2
+      },
+      {
+       "cbo": "512105",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223565",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 2
+      },
+      {
+       "cbo": "521130",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322430",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225142",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223293",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "123105",
+       "vinculos": 1
       }
      ]
     }
@@ -3600,6 +5154,88 @@
        "horas_hospitalares": 0,
        "horas_outras": 80
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515105",
+       "vinculos": 12
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 4
+      },
+      {
+       "cbo": "322245",
+       "vinculos": 4
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 4
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 3
+      },
+      {
+       "cbo": "225142",
+       "vinculos": 3
+      },
+      {
+       "cbo": "223565",
+       "vinculos": 3
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 2
+      },
+      {
+       "cbo": "322430",
+       "vinculos": 2
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223710",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223605",
+       "vinculos": 2
+      },
+      {
+       "cbo": "521130",
+       "vinculos": 1
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251605",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223405",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223293",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223208",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -3718,6 +5354,44 @@
        "horas_ambulatoriais": 40,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515105",
+       "vinculos": 5
+      },
+      {
+       "cbo": "322245",
+       "vinculos": 2
+      },
+      {
+       "cbo": "512105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225142",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223565",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 1
       }
      ]
     }
@@ -3848,6 +5522,64 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515105",
+       "vinculos": 6
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 3
+      },
+      {
+       "cbo": "322245",
+       "vinculos": 3
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322430",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225142",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223565",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223293",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223208",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -3976,6 +5708,60 @@
        "horas_ambulatoriais": 4,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515105",
+       "vinculos": 6
+      },
+      {
+       "cbo": "322245",
+       "vinculos": 4
+      },
+      {
+       "cbo": "225142",
+       "vinculos": 3
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 2
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 2
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223565",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 2
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322430",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223293",
+       "vinculos": 1
       }
      ]
     }
@@ -4116,6 +5902,76 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515105",
+       "vinculos": 8
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 6
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 3
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 3
+      },
+      {
+       "cbo": "131210",
+       "vinculos": 3
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 2
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 2
+      },
+      {
+       "cbo": "251605",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225142",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223565",
+       "vinculos": 2
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "512105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322430",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322245",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223710",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223405",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223293",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -4249,6 +6105,52 @@
        "horas_ambulatoriais": 0,
        "horas_hospitalares": 0,
        "horas_outras": 40
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515105",
+       "vinculos": 4
+      },
+      {
+       "cbo": "322245",
+       "vinculos": 3
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 3
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 2
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225142",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223565",
+       "vinculos": 2
+      },
+      {
+       "cbo": "521130",
+       "vinculos": 1
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
       }
      ]
     }
@@ -4387,6 +6289,36 @@
        "horas_hospitalares": 0,
        "horas_outras": 40
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223505",
+       "vinculos": 2
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 1
+      },
+      {
+       "cbo": "351605",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322215",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      },
+      {
+       "cbo": "222110",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -4496,6 +6428,44 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "322205",
+       "vinculos": 5
+      },
+      {
+       "cbo": "251605",
+       "vinculos": 3
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 3
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223605",
+       "vinculos": 2
+      },
+      {
+       "cbo": "515310",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223810",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223710",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -4604,6 +6574,40 @@
        "horas_ambulatoriais": 40,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515105",
+       "vinculos": 4
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 3
+      },
+      {
+       "cbo": "322245",
+       "vinculos": 2
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 2
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225142",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223565",
+       "vinculos": 1
       }
      ]
     }
@@ -4718,6 +6722,76 @@
        "horas_ambulatoriais": 10,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515105",
+       "vinculos": 4
+      },
+      {
+       "cbo": "322245",
+       "vinculos": 3
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 3
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225142",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223605",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223565",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 2
+      },
+      {
+       "cbo": "521130",
+       "vinculos": 1
+      },
+      {
+       "cbo": "512105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322430",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322415",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251605",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223710",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223293",
+       "vinculos": 1
+      },
+      {
+       "cbo": "131210",
+       "vinculos": 1
       }
      ]
     }
@@ -4843,6 +6917,76 @@
        "horas_hospitalares": 0,
        "horas_outras": 40
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515105",
+       "vinculos": 6
+      },
+      {
+       "cbo": "322245",
+       "vinculos": 3
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 2
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 2
+      },
+      {
+       "cbo": "322430",
+       "vinculos": 2
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 2
+      },
+      {
+       "cbo": "517420",
+       "vinculos": 1
+      },
+      {
+       "cbo": "512105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251605",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225142",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223565",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223293",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -4962,6 +7106,52 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515105",
+       "vinculos": 4
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 3
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 3
+      },
+      {
+       "cbo": "322245",
+       "vinculos": 2
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225142",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223565",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -4989,6 +7179,12 @@
        "horas_ambulatoriais": 4,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225112",
+       "vinculos": 1
       }
      ]
     }
@@ -5032,6 +7228,20 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "322205",
+       "vinculos": 6
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -5059,6 +7269,12 @@
        "horas_ambulatoriais": 88,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223405",
+       "vinculos": 2
       }
      ]
     }
@@ -5088,6 +7304,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223240",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -5115,6 +7337,12 @@
        "horas_ambulatoriais": 394,
        "horas_hospitalares": 0,
        "horas_outras": 40
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223405",
+       "vinculos": 12
       }
      ]
     }
@@ -5144,6 +7372,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223208",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -5171,6 +7405,12 @@
        "horas_ambulatoriais": 10,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225203",
+       "vinculos": 1
       }
      ]
     }
@@ -5235,6 +7475,32 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223605",
+       "vinculos": 3
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225225",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225220",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -5263,6 +7529,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "251510",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -5290,6 +7562,12 @@
        "horas_ambulatoriais": 4,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225124",
+       "vinculos": 2
       }
      ]
     }
@@ -5332,6 +7610,20 @@
        "horas_ambulatoriais": 0,
        "horas_hospitalares": 0,
        "horas_outras": 10
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "322205",
+       "vinculos": 9
+      },
+      {
+       "cbo": "782320",
+       "vinculos": 5
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
       }
      ]
     }
@@ -5389,6 +7681,28 @@
        "horas_hospitalares": 0,
        "horas_outras": 10
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223505",
+       "vinculos": 7
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 3
+      },
+      {
+       "cbo": "782320",
+       "vinculos": 2
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -5423,6 +7737,16 @@
        "horas_ambulatoriais": 0,
        "horas_hospitalares": 0,
        "horas_outras": 40
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223405",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
       }
      ]
     }
@@ -5473,6 +7797,24 @@
        "horas_hospitalares": 0,
        "horas_outras": 40
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "322205",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223810",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -5500,6 +7842,12 @@
        "horas_ambulatoriais": 40,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "224140",
+       "vinculos": 1
       }
      ]
     }
@@ -5536,6 +7884,16 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "521130",
+       "vinculos": 3
+      },
+      {
+       "cbo": "223405",
+       "vinculos": 3
+      }
      ]
     }
    },
@@ -5563,6 +7921,12 @@
        "horas_ambulatoriais": 0,
        "horas_hospitalares": 0,
        "horas_outras": 10
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "123105",
+       "vinculos": 1
       }
      ]
     }
@@ -5599,6 +7963,16 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225120",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -5633,6 +8007,16 @@
        "horas_ambulatoriais": 0,
        "horas_hospitalares": 0,
        "horas_outras": 40
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223415",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
       }
      ]
     }
@@ -5682,6 +8066,24 @@
        "horas_ambulatoriais": 44,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223415",
+       "vinculos": 5
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 2
+      },
+      {
+       "cbo": "515215",
+       "vinculos": 1
+      },
+      {
+       "cbo": "221205",
+       "vinculos": 1
       }
      ]
     }
@@ -5760,6 +8162,64 @@
        "horas_hospitalares": 0,
        "horas_outras": 40
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223505",
+       "vinculos": 5
+      },
+      {
+       "cbo": "515105",
+       "vinculos": 3
+      },
+      {
+       "cbo": "322245",
+       "vinculos": 3
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225142",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223565",
+       "vinculos": 2
+      },
+      {
+       "cbo": "521130",
+       "vinculos": 1
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322430",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223293",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -5808,6 +8268,24 @@
        "horas_ambulatoriais": 4,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "422105",
+       "vinculos": 2
+      },
+      {
+       "cbo": "324115",
+       "vinculos": 1
+      },
+      {
+       "cbo": "252105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225320",
+       "vinculos": 1
       }
      ]
     }
@@ -5886,6 +8364,52 @@
        "horas_hospitalares": 0,
        "horas_outras": 44
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "411005",
+       "vinculos": 8
+      },
+      {
+       "cbo": "225320",
+       "vinculos": 4
+      },
+      {
+       "cbo": "324115",
+       "vinculos": 3
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 2
+      },
+      {
+       "cbo": "422110",
+       "vinculos": 2
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 2
+      },
+      {
+       "cbo": "420125",
+       "vinculos": 1
+      },
+      {
+       "cbo": "413115",
+       "vinculos": 1
+      },
+      {
+       "cbo": "410105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "252105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225250",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -5962,6 +8486,40 @@
        "horas_ambulatoriais": 0,
        "horas_hospitalares": 0,
        "horas_outras": 40
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "324205",
+       "vinculos": 2
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 2
+      },
+      {
+       "cbo": "251605",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223415",
+       "vinculos": 1
+      },
+      {
+       "cbo": "221205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "123105",
+       "vinculos": 1
       }
      ]
     }
@@ -6040,6 +8598,48 @@
        "horas_hospitalares": 0,
        "horas_outras": 40
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "422105",
+       "vinculos": 5
+      },
+      {
+       "cbo": "322245",
+       "vinculos": 4
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 4
+      },
+      {
+       "cbo": "225142",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223565",
+       "vinculos": 2
+      },
+      {
+       "cbo": "517420",
+       "vinculos": 1
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -6082,6 +8682,20 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "411010",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225310",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225165",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -6109,6 +8723,12 @@
        "horas_ambulatoriais": 10,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225320",
+       "vinculos": 1
       }
      ]
     }
@@ -6152,6 +8772,20 @@
        "horas_hospitalares": 0,
        "horas_outras": 40
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "252105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -6179,6 +8813,12 @@
        "horas_ambulatoriais": 0,
        "horas_hospitalares": 0,
        "horas_outras": 40
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "251510",
+       "vinculos": 1
       }
      ]
     }
@@ -6208,6 +8848,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "251510",
+       "vinculos": 3
+      }
      ]
     }
    },
@@ -6236,6 +8882,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223240",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -6263,6 +8915,12 @@
        "horas_ambulatoriais": 8,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225235",
+       "vinculos": 1
       }
      ]
     }
@@ -6306,6 +8964,20 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "252305",
+       "vinculos": 1
+      },
+      {
+       "cbo": "252105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225135",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -6334,6 +9006,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225124",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -6361,6 +9039,12 @@
        "horas_ambulatoriais": 10,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225270",
+       "vinculos": 1
       }
      ]
     }
@@ -6396,6 +9080,16 @@
        "horas_ambulatoriais": 12,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "422105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223605",
+       "vinculos": 1
       }
      ]
     }
@@ -6439,6 +9133,20 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225250",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225140",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -6466,6 +9174,12 @@
        "horas_ambulatoriais": 8,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225124",
+       "vinculos": 1
       }
      ]
     }
@@ -6495,6 +9209,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -6522,6 +9242,12 @@
        "horas_ambulatoriais": 8,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225135",
+       "vinculos": 1
       }
      ]
     }
@@ -6551,6 +9277,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225265",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -6579,6 +9311,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223212",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -6606,6 +9344,12 @@
        "horas_ambulatoriais": 12,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223208",
+       "vinculos": 1
       }
      ]
     }
@@ -6642,6 +9386,16 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "411010",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225105",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -6669,6 +9423,12 @@
        "horas_ambulatoriais": 32,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225250",
+       "vinculos": 1
       }
      ]
     }
@@ -6698,6 +9458,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223208",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -6725,6 +9491,12 @@
        "horas_ambulatoriais": 12,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223208",
+       "vinculos": 1
       }
      ]
     }
@@ -6754,6 +9526,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223256",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -6781,6 +9559,12 @@
        "horas_ambulatoriais": 10,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223810",
+       "vinculos": 1
       }
      ]
     }
@@ -6810,6 +9594,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225265",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -6837,6 +9627,12 @@
        "horas_ambulatoriais": 20,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223240",
+       "vinculos": 2
       }
      ]
     }
@@ -6866,6 +9662,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223212",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -6893,6 +9695,12 @@
        "horas_ambulatoriais": 12,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225265",
+       "vinculos": 1
       }
      ]
     }
@@ -6922,6 +9730,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225275",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -6949,6 +9763,12 @@
        "horas_ambulatoriais": 20,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225285",
+       "vinculos": 4
       }
      ]
     }
@@ -6978,6 +9798,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223208",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -7005,6 +9831,12 @@
        "horas_ambulatoriais": 10,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223208",
+       "vinculos": 1
       }
      ]
     }
@@ -7048,6 +9880,20 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225280",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225225",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225165",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -7075,6 +9921,12 @@
        "horas_ambulatoriais": 40,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225265",
+       "vinculos": 1
       }
      ]
     }
@@ -7111,6 +9963,16 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223810",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223605",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -7146,6 +10008,16 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "324115",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225320",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -7174,6 +10046,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225225",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -7201,6 +10079,12 @@
        "horas_ambulatoriais": 10,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225250",
+       "vinculos": 1
       }
      ]
     }
@@ -7258,6 +10142,28 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225140",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225270",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225225",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225120",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -7285,6 +10191,12 @@
        "horas_ambulatoriais": 20,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225124",
+       "vinculos": 1
       }
      ]
     }
@@ -7314,6 +10226,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225120",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -7341,6 +10259,12 @@
        "horas_ambulatoriais": 32,
        "horas_hospitalares": 0,
        "horas_outras": 8
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225250",
+       "vinculos": 1
       }
      ]
     }
@@ -7370,6 +10294,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225250",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -7397,6 +10327,12 @@
        "horas_ambulatoriais": 12,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225120",
+       "vinculos": 1
       }
      ]
     }
@@ -7426,6 +10362,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225250",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -7454,6 +10396,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -7481,6 +10429,12 @@
        "horas_ambulatoriais": 12,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223208",
+       "vinculos": 1
       }
      ]
     }
@@ -7516,6 +10470,16 @@
        "horas_ambulatoriais": 40,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "252105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223820",
+       "vinculos": 1
       }
      ]
     }
@@ -7608,6 +10572,24 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "322215",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251605",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223530",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -7635,6 +10617,12 @@
        "horas_ambulatoriais": 40,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223208",
+       "vinculos": 1
       }
      ]
     }
@@ -7671,6 +10659,16 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225280",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225203",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -7698,6 +10696,12 @@
        "horas_ambulatoriais": 10,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223260",
+       "vinculos": 1
       }
      ]
     }
@@ -7734,6 +10738,16 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225140",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223530",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -7769,6 +10783,16 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225120",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -7796,6 +10820,12 @@
        "horas_ambulatoriais": 4,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225270",
+       "vinculos": 1
       }
      ]
     }
@@ -7831,6 +10861,16 @@
        "horas_ambulatoriais": 2,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515215",
+       "vinculos": 3
+      },
+      {
+       "cbo": "223415",
+       "vinculos": 1
       }
      ]
     }
@@ -7874,6 +10914,20 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "422110",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225220",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225124",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -7901,6 +10955,12 @@
        "horas_ambulatoriais": 40,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "251510",
+       "vinculos": 1
       }
      ]
     }
@@ -7937,6 +10997,16 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "351605",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225140",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -7964,6 +11034,12 @@
        "horas_ambulatoriais": 2,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225285",
+       "vinculos": 1
       }
      ]
     }
@@ -8000,6 +11076,16 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225110",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -8027,6 +11113,12 @@
        "horas_ambulatoriais": 6,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223256",
+       "vinculos": 1
       }
      ]
     }
@@ -8056,6 +11148,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223405",
+       "vinculos": 3
+      }
      ]
     }
    },
@@ -8083,6 +11181,12 @@
        "horas_ambulatoriais": 168,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223405",
+       "vinculos": 4
       }
      ]
     }
@@ -8112,6 +11216,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223810",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -8139,6 +11249,12 @@
        "horas_ambulatoriais": 10,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225250",
+       "vinculos": 1
       }
      ]
     }
@@ -8175,6 +11291,16 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223415",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223405",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -8202,6 +11328,12 @@
        "horas_ambulatoriais": 6,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223415",
+       "vinculos": 1
       }
      ]
     }
@@ -8266,6 +11398,32 @@
        "horas_hospitalares": 0,
        "horas_outras": 40
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223280",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223256",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223248",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223212",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223208",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -8315,6 +11473,24 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "251510",
+       "vinculos": 3
+      },
+      {
+       "cbo": "251605",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223710",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223605",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -8343,6 +11519,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 132
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223405",
+       "vinculos": 3
+      }
      ]
     }
    },
@@ -8370,6 +11552,12 @@
        "horas_ambulatoriais": 44,
        "horas_hospitalares": 0,
        "horas_outras": 40
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223405",
+       "vinculos": 2
       }
      ]
     }
@@ -8406,6 +11594,16 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223415",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223405",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -8433,6 +11631,12 @@
        "horas_ambulatoriais": 0,
        "horas_hospitalares": 0,
        "horas_outras": 40
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "322410",
+       "vinculos": 1
       }
      ]
     }
@@ -8469,6 +11673,16 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223415",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223405",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -8497,6 +11711,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225250",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -8524,6 +11744,12 @@
        "horas_ambulatoriais": 44,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223208",
+       "vinculos": 1
       }
      ]
     }
@@ -8602,6 +11828,56 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "422105",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225265",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225112",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223810",
+       "vinculos": 2
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225250",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225155",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225135",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225120",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225115",
+       "vinculos": 1
+      },
+      {
+       "cbo": "131210",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -8629,6 +11905,12 @@
        "horas_ambulatoriais": 40,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223208",
+       "vinculos": 1
       }
      ]
     }
@@ -8665,6 +11947,16 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "221205",
+       "vinculos": 2
+      },
+      {
+       "cbo": "515215",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -8692,6 +11984,12 @@
        "horas_ambulatoriais": 2,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225115",
+       "vinculos": 1
       }
      ]
     }
@@ -8735,6 +12033,20 @@
        "horas_hospitalares": 0,
        "horas_outras": 10
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223605",
+       "vinculos": 4
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 2
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -8762,6 +12074,12 @@
        "horas_ambulatoriais": 8,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225125",
+       "vinculos": 1
       }
      ]
     }
@@ -8791,6 +12109,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223208",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -8818,6 +12142,12 @@
        "horas_ambulatoriais": 6,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225250",
+       "vinculos": 1
       }
      ]
     }
@@ -8889,6 +12219,36 @@
        "horas_hospitalares": 0,
        "horas_outras": 40
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515215",
+       "vinculos": 15
+      },
+      {
+       "cbo": "223415",
+       "vinculos": 4
+      },
+      {
+       "cbo": "324205",
+       "vinculos": 2
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223405",
+       "vinculos": 1
+      },
+      {
+       "cbo": "221205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -8917,6 +12277,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225124",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -8944,6 +12310,12 @@
        "horas_ambulatoriais": 20,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225155",
+       "vinculos": 1
       }
      ]
     }
@@ -9022,6 +12394,52 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "422105",
+       "vinculos": 5
+      },
+      {
+       "cbo": "515105",
+       "vinculos": 4
+      },
+      {
+       "cbo": "322245",
+       "vinculos": 3
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 2
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225142",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223565",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223208",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -9056,6 +12474,16 @@
        "horas_ambulatoriais": 8,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223810",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223605",
+       "vinculos": 1
       }
      ]
     }
@@ -9106,6 +12534,24 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515215",
+       "vinculos": 17
+      },
+      {
+       "cbo": "223415",
+       "vinculos": 3
+      },
+      {
+       "cbo": "519930",
+       "vinculos": 1
+      },
+      {
+       "cbo": "221205",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -9148,6 +12594,20 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225140",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225124",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223810",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -9176,6 +12636,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223208",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -9203,6 +12669,12 @@
        "horas_ambulatoriais": 48,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225112",
+       "vinculos": 2
       }
      ]
     }
@@ -9238,6 +12710,16 @@
        "horas_ambulatoriais": 8,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225235",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225135",
+       "vinculos": 1
       }
      ]
     }
@@ -9316,6 +12798,88 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223605",
+       "vinculos": 6
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 4
+      },
+      {
+       "cbo": "233215",
+       "vinculos": 4
+      },
+      {
+       "cbo": "234415",
+       "vinculos": 3
+      },
+      {
+       "cbo": "322415",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223248",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223224",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223212",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223208",
+       "vinculos": 2
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 2
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 1
+      },
+      {
+       "cbo": "411005",
+       "vinculos": 1
+      },
+      {
+       "cbo": "301105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "234760",
+       "vinculos": 1
+      },
+      {
+       "cbo": "234425",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223280",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223268",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223260",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223256",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223236",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -9344,6 +12908,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225120",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -9371,6 +12941,12 @@
        "horas_ambulatoriais": 3,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225135",
+       "vinculos": 1
       }
      ]
     }
@@ -9435,6 +13011,32 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "422105",
+       "vinculos": 2
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225260",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225135",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223635",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -9462,6 +13064,12 @@
        "horas_ambulatoriais": 58,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223605",
+       "vinculos": 2
       }
      ]
     }
@@ -9540,6 +13148,68 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223208",
+       "vinculos": 11
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 7
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 4
+      },
+      {
+       "cbo": "223280",
+       "vinculos": 4
+      },
+      {
+       "cbo": "223256",
+       "vinculos": 3
+      },
+      {
+       "cbo": "223710",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223228",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223224",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223212",
+       "vinculos": 2
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225265",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223240",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223236",
+       "vinculos": 1
+      },
+      {
+       "cbo": "221205",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -9575,6 +13245,16 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515215",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223415",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -9602,6 +13282,12 @@
        "horas_ambulatoriais": 3,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225320",
+       "vinculos": 1
       }
      ]
     }
@@ -9666,6 +13352,32 @@
        "horas_hospitalares": 0,
        "horas_outras": 30
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "516220",
+       "vinculos": 29
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 3
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 2
+      },
+      {
+       "cbo": "411005",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251540",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -9693,6 +13405,12 @@
        "horas_ambulatoriais": 10,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225120",
+       "vinculos": 1
       }
      ]
     }
@@ -9722,6 +13440,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225133",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -9749,6 +13473,12 @@
        "horas_ambulatoriais": 8,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225120",
+       "vinculos": 1
       }
      ]
     }
@@ -9785,6 +13515,16 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "422105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223405",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -9812,6 +13552,12 @@
        "horas_ambulatoriais": 8,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223208",
+       "vinculos": 1
       }
      ]
     }
@@ -9862,6 +13608,24 @@
        "horas_hospitalares": 0,
        "horas_outras": 20
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "422105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251605",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -9910,6 +13674,24 @@
        "horas_ambulatoriais": 0,
        "horas_hospitalares": 0,
        "horas_outras": 20
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223505",
+       "vinculos": 2
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225133",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
       }
      ]
     }
@@ -9966,6 +13748,28 @@
        "horas_ambulatoriais": 0,
        "horas_hospitalares": 0,
        "horas_outras": 20
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "251510",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225133",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
       }
      ]
     }
@@ -10044,6 +13848,44 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515105",
+       "vinculos": 4
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 3
+      },
+      {
+       "cbo": "322245",
+       "vinculos": 2
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225142",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223565",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -10079,6 +13921,16 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223810",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223710",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -10113,6 +13965,16 @@
        "horas_ambulatoriais": 20,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515215",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223415",
+       "vinculos": 1
       }
      ]
     }
@@ -10156,6 +14018,20 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515215",
+       "vinculos": 1
+      },
+      {
+       "cbo": "324205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223415",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -10183,6 +14059,12 @@
        "horas_ambulatoriais": 40,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223208",
+       "vinculos": 1
       }
      ]
     }
@@ -10240,6 +14122,28 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "322130",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322125",
+       "vinculos": 1
+      },
+      {
+       "cbo": "252305",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223605",
+       "vinculos": 1
+      },
+      {
+       "cbo": "221205",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -10267,6 +14171,12 @@
        "horas_ambulatoriais": 20,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "251510",
+       "vinculos": 1
       }
      ]
     }
@@ -10302,6 +14212,16 @@
        "horas_ambulatoriais": 10,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "422105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223405",
+       "vinculos": 1
       }
      ]
     }
@@ -10366,6 +14286,32 @@
        "horas_hospitalares": 0,
        "horas_outras": 20
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "422105",
+       "vinculos": 3
+      },
+      {
+       "cbo": "322245",
+       "vinculos": 3
+      },
+      {
+       "cbo": "515105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225142",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223565",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -10421,6 +14367,28 @@
        "horas_ambulatoriais": 44,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515215",
+       "vinculos": 1
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "413115",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223415",
+       "vinculos": 1
+      },
+      {
+       "cbo": "221205",
+       "vinculos": 1
       }
      ]
     }
@@ -10485,6 +14453,32 @@
        "horas_hospitalares": 0,
        "horas_outras": 10
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "422105",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225136",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225127",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225124",
+       "vinculos": 1
+      },
+      {
+       "cbo": "123105",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -10512,6 +14506,12 @@
        "horas_ambulatoriais": 2,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225320",
+       "vinculos": 1
       }
      ]
     }
@@ -10541,6 +14541,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223605",
+       "vinculos": 2
+      }
      ]
     }
    },
@@ -10569,6 +14575,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223208",
+       "vinculos": 2
+      }
      ]
     }
    },
@@ -10596,6 +14608,12 @@
        "horas_ambulatoriais": 8,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225270",
+       "vinculos": 1
       }
      ]
     }
@@ -10674,6 +14692,48 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "251510",
+       "vinculos": 4
+      },
+      {
+       "cbo": "223905",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223810",
+       "vinculos": 2
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251605",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225133",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225112",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223605",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -10701,6 +14761,12 @@
        "horas_ambulatoriais": 40,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223208",
+       "vinculos": 1
       }
      ]
     }
@@ -10730,6 +14796,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223208",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -10757,6 +14829,12 @@
        "horas_ambulatoriais": 84,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225265",
+       "vinculos": 3
       }
      ]
     }
@@ -10786,6 +14864,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223208",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -10813,6 +14897,12 @@
        "horas_ambulatoriais": 40,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223208",
+       "vinculos": 1
       }
      ]
     }
@@ -10849,6 +14939,16 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223256",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223208",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -10876,6 +14976,12 @@
        "horas_ambulatoriais": 20,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223208",
+       "vinculos": 1
       }
      ]
     }
@@ -10905,6 +15011,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223212",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -10932,6 +15044,12 @@
        "horas_ambulatoriais": 20,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225235",
+       "vinculos": 1
       }
      ]
     }
@@ -10968,6 +15086,16 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225275",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225120",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -10995,6 +15123,12 @@
        "horas_ambulatoriais": 8,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225120",
+       "vinculos": 1
       }
      ]
     }
@@ -11045,6 +15179,24 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515215",
+       "vinculos": 3
+      },
+      {
+       "cbo": "422110",
+       "vinculos": 1
+      },
+      {
+       "cbo": "252105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223415",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -11079,6 +15231,16 @@
        "horas_ambulatoriais": 10,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515215",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223415",
+       "vinculos": 1
       }
      ]
     }
@@ -11229,6 +15391,120 @@
        "horas_hospitalares": 0,
        "horas_outras": 80
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223505",
+       "vinculos": 12
+      },
+      {
+       "cbo": "411005",
+       "vinculos": 6
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 6
+      },
+      {
+       "cbo": "782305",
+       "vinculos": 5
+      },
+      {
+       "cbo": "251605",
+       "vinculos": 4
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 3
+      },
+      {
+       "cbo": "221105",
+       "vinculos": 3
+      },
+      {
+       "cbo": "515140",
+       "vinculos": 2
+      },
+      {
+       "cbo": "252105",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223415",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223405",
+       "vinculos": 2
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "413115",
+       "vinculos": 1
+      },
+      {
+       "cbo": "412110",
+       "vinculos": 1
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 1
+      },
+      {
+       "cbo": "410105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322230",
+       "vinculos": 1
+      },
+      {
+       "cbo": "252210",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251540",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225270",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225250",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225120",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225110",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225109",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223305",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223208",
+       "vinculos": 1
+      },
+      {
+       "cbo": "222205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "214305",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -11278,6 +15554,24 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225203",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225115",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -11305,6 +15599,12 @@
        "horas_ambulatoriais": 10,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223208",
+       "vinculos": 1
       }
      ]
     }
@@ -11369,6 +15669,32 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "322205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "252105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225270",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225203",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -11396,6 +15722,12 @@
        "horas_ambulatoriais": 6,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225135",
+       "vinculos": 1
       }
      ]
     }
@@ -11425,6 +15757,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "251510",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -11453,6 +15791,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223415",
+       "vinculos": 2
+      }
      ]
     }
    },
@@ -11480,6 +15824,12 @@
        "horas_ambulatoriais": 8,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225140",
+       "vinculos": 2
       }
      ]
     }
@@ -11523,6 +15873,20 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225145",
+       "vinculos": 3
+      },
+      {
+       "cbo": "251535",
+       "vinculos": 1
+      },
+      {
+       "cbo": "131205",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -11551,6 +15915,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223710",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -11578,6 +15948,12 @@
        "horas_ambulatoriais": 20,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "251510",
+       "vinculos": 1
       }
      ]
     }
@@ -11628,6 +16004,24 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "322205",
+       "vinculos": 2
+      },
+      {
+       "cbo": "322230",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225195",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225124",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -11663,6 +16057,16 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223256",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223208",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -11690,6 +16094,12 @@
        "horas_ambulatoriais": 40,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223208",
+       "vinculos": 1
       }
      ]
     }
@@ -11726,6 +16136,16 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225120",
+       "vinculos": 4
+      },
+      {
+       "cbo": "223605",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -11753,6 +16173,12 @@
        "horas_ambulatoriais": 8,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225148",
+       "vinculos": 1
       }
      ]
     }
@@ -11788,6 +16214,16 @@
        "horas_ambulatoriais": 20,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225320",
+       "vinculos": 2
+      },
+      {
+       "cbo": "324115",
+       "vinculos": 1
       }
      ]
     }
@@ -11866,6 +16302,40 @@
        "horas_hospitalares": 0,
        "horas_outras": 40
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "251510",
+       "vinculos": 7
+      },
+      {
+       "cbo": "251605",
+       "vinculos": 4
+      },
+      {
+       "cbo": "225133",
+       "vinculos": 4
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 2
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -11894,6 +16364,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225320",
+       "vinculos": 2
+      }
      ]
     }
    },
@@ -11921,6 +16397,12 @@
        "horas_ambulatoriais": 12,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225120",
+       "vinculos": 1
       }
      ]
     }
@@ -11971,6 +16453,24 @@
        "horas_hospitalares": 0,
        "horas_outras": 40
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225270",
+       "vinculos": 10
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 2
+      },
+      {
+       "cbo": "420125",
+       "vinculos": 2
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -11999,6 +16499,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225310",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -12026,6 +16532,12 @@
        "horas_ambulatoriais": 10,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223208",
+       "vinculos": 1
       }
      ]
     }
@@ -12068,6 +16580,20 @@
        "horas_ambulatoriais": 40,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223208",
+       "vinculos": 3
+      },
+      {
+       "cbo": "322415",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223240",
+       "vinculos": 1
       }
      ]
     }
@@ -12125,6 +16651,28 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225125",
+       "vinculos": 4
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 2
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251605",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -12159,6 +16707,16 @@
        "horas_ambulatoriais": 20,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225250",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 1
       }
      ]
     }
@@ -12195,6 +16753,16 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515215",
+       "vinculos": 3
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -12229,6 +16797,16 @@
        "horas_ambulatoriais": 20,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225265",
+       "vinculos": 1
+      },
+      {
+       "cbo": "221205",
+       "vinculos": 1
       }
      ]
     }
@@ -12293,6 +16871,32 @@
        "horas_hospitalares": 0,
        "horas_outras": 20
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225265",
+       "vinculos": 4
+      },
+      {
+       "cbo": "225320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225270",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225120",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225112",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -12320,6 +16924,12 @@
        "horas_ambulatoriais": 12,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223710",
+       "vinculos": 1
       }
      ]
     }
@@ -12349,6 +16959,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223710",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -12376,6 +16992,12 @@
        "horas_ambulatoriais": 12,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225120",
+       "vinculos": 1
       }
      ]
     }
@@ -12412,6 +17034,16 @@
        "horas_hospitalares": 0,
        "horas_outras": 1
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225265",
+       "vinculos": 3
+      },
+      {
+       "cbo": "131205",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -12439,6 +17071,12 @@
        "horas_ambulatoriais": 20,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223208",
+       "vinculos": 1
       }
      ]
     }
@@ -12481,6 +17119,20 @@
        "horas_ambulatoriais": 20,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "422105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223224",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223208",
+       "vinculos": 1
       }
      ]
     }
@@ -12552,6 +17204,36 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225125",
+       "vinculos": 3
+      },
+      {
+       "cbo": "225250",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225225",
+       "vinculos": 2
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225220",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225165",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225151",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -12579,6 +17261,12 @@
        "horas_ambulatoriais": 12,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225250",
+       "vinculos": 1
       }
      ]
     }
@@ -12657,6 +17345,140 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "422105",
+       "vinculos": 17
+      },
+      {
+       "cbo": "223208",
+       "vinculos": 12
+      },
+      {
+       "cbo": "420125",
+       "vinculos": 5
+      },
+      {
+       "cbo": "225250",
+       "vinculos": 3
+      },
+      {
+       "cbo": "225133",
+       "vinculos": 3
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 3
+      },
+      {
+       "cbo": "225124",
+       "vinculos": 3
+      },
+      {
+       "cbo": "223280",
+       "vinculos": 3
+      },
+      {
+       "cbo": "223256",
+       "vinculos": 3
+      },
+      {
+       "cbo": "223240",
+       "vinculos": 3
+      },
+      {
+       "cbo": "515215",
+       "vinculos": 2
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 2
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 2
+      },
+      {
+       "cbo": "322415",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225270",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225135",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223710",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223236",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223224",
+       "vinculos": 2
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 2
+      },
+      {
+       "cbo": "413115",
+       "vinculos": 1
+      },
+      {
+       "cbo": "410105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "252105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251510",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225275",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225265",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225155",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225120",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223605",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223212",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142320",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -12692,6 +17514,16 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -12719,6 +17551,12 @@
        "horas_ambulatoriais": 12,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225275",
+       "vinculos": 1
       }
      ]
     }
@@ -12797,6 +17635,164 @@
        "horas_hospitalares": 32,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "322205",
+       "vinculos": 58
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 26
+      },
+      {
+       "cbo": "223605",
+       "vinculos": 24
+      },
+      {
+       "cbo": "322210",
+       "vinculos": 9
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 8
+      },
+      {
+       "cbo": "225270",
+       "vinculos": 7
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 7
+      },
+      {
+       "cbo": "225151",
+       "vinculos": 6
+      },
+      {
+       "cbo": "223405",
+       "vinculos": 6
+      },
+      {
+       "cbo": "324115",
+       "vinculos": 5
+      },
+      {
+       "cbo": "225250",
+       "vinculos": 3
+      },
+      {
+       "cbo": "225225",
+       "vinculos": 3
+      },
+      {
+       "cbo": "223710",
+       "vinculos": 3
+      },
+      {
+       "cbo": "223415",
+       "vinculos": 3
+      },
+      {
+       "cbo": "225320",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225285",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225275",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225165",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225124",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225121",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225120",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225109",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223268",
+       "vinculos": 2
+      },
+      {
+       "cbo": "131205",
+       "vinculos": 2
+      },
+      {
+       "cbo": "234420",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225260",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225235",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225220",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225210",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225203",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225185",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225140",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225118",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225112",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225103",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223545",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223525",
+       "vinculos": 1
+      },
+      {
+       "cbo": "221205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "121010",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -12824,6 +17820,12 @@
        "horas_ambulatoriais": 6,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225120",
+       "vinculos": 1
       }
      ]
     }
@@ -12867,6 +17869,20 @@
        "horas_hospitalares": 0,
        "horas_outras": 40
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "251535",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225145",
+       "vinculos": 2
+      },
+      {
+       "cbo": "422110",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -12902,6 +17918,16 @@
        "horas_hospitalares": 0,
        "horas_outras": 44
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225270",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -12936,6 +17962,16 @@
        "horas_ambulatoriais": 0,
        "horas_hospitalares": 0,
        "horas_outras": 44
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223405",
+       "vinculos": 3
+      },
+      {
+       "cbo": "325015",
+       "vinculos": 1
       }
      ]
     }
@@ -13007,6 +18043,36 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225125",
+       "vinculos": 4
+      },
+      {
+       "cbo": "225124",
+       "vinculos": 3
+      },
+      {
+       "cbo": "225250",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225225",
+       "vinculos": 2
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225280",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225151",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -13034,6 +18100,12 @@
        "horas_ambulatoriais": 50,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223405",
+       "vinculos": 3
       }
      ]
     }
@@ -13063,6 +18135,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223405",
+       "vinculos": 2
+      }
      ]
     }
    },
@@ -13090,6 +18168,12 @@
        "horas_ambulatoriais": 10,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225120",
+       "vinculos": 1
       }
      ]
     }
@@ -13168,6 +18252,40 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515105",
+       "vinculos": 2
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 2
+      },
+      {
+       "cbo": "521130",
+       "vinculos": 1
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322245",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225142",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223565",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -13202,6 +18320,16 @@
        "horas_ambulatoriais": 20,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "422105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225135",
+       "vinculos": 1
       }
      ]
     }
@@ -13245,6 +18373,20 @@
        "horas_hospitalares": 0,
        "horas_outras": 20
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225140",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -13272,6 +18414,12 @@
        "horas_ambulatoriais": 44,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "251510",
+       "vinculos": 1
       }
      ]
     }
@@ -13315,6 +18463,20 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223293",
+       "vinculos": 2
+      },
+      {
+       "cbo": "322430",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322415",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -13342,6 +18504,12 @@
        "horas_ambulatoriais": 132,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223405",
+       "vinculos": 3
       }
      ]
     }
@@ -13385,6 +18553,20 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "422105",
+       "vinculos": 2
+      },
+      {
+       "cbo": "223605",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -13413,6 +18595,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "251510",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -13440,6 +18628,12 @@
        "horas_ambulatoriais": 3,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225320",
+       "vinculos": 1
       }
      ]
     }
@@ -13483,6 +18677,20 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225120",
+       "vinculos": 2
+      },
+      {
+       "cbo": "422110",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -13518,6 +18726,16 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515215",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223415",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -13546,6 +18764,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225320",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -13573,6 +18797,12 @@
        "horas_ambulatoriais": 8,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225125",
+       "vinculos": 1
       }
      ]
     }
@@ -13630,6 +18860,28 @@
        "horas_hospitalares": 0,
        "horas_outras": 40
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225315",
+       "vinculos": 3
+      },
+      {
+       "cbo": "515215",
+       "vinculos": 1
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "221205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -13679,6 +18931,24 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "324115",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225320",
+       "vinculos": 2
+      },
+      {
+       "cbo": "422110",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -13706,6 +18976,12 @@
        "horas_ambulatoriais": 40,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223236",
+       "vinculos": 1
       }
      ]
     }
@@ -13742,6 +19018,16 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223212",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223208",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -13770,6 +19056,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225270",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -13797,6 +19089,12 @@
        "horas_ambulatoriais": 12,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225270",
+       "vinculos": 1
       }
      ]
     }
@@ -13922,6 +19220,100 @@
        "horas_hospitalares": 0,
        "horas_outras": 80
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "411010",
+       "vinculos": 15
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 6
+      },
+      {
+       "cbo": "131210",
+       "vinculos": 6
+      },
+      {
+       "cbo": "352210",
+       "vinculos": 4
+      },
+      {
+       "cbo": "515120",
+       "vinculos": 2
+      },
+      {
+       "cbo": "514310",
+       "vinculos": 2
+      },
+      {
+       "cbo": "412110",
+       "vinculos": 2
+      },
+      {
+       "cbo": "142105",
+       "vinculos": 2
+      },
+      {
+       "cbo": "123105",
+       "vinculos": 2
+      },
+      {
+       "cbo": "715610",
+       "vinculos": 1
+      },
+      {
+       "cbo": "515140",
+       "vinculos": 1
+      },
+      {
+       "cbo": "422105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "413115",
+       "vinculos": 1
+      },
+      {
+       "cbo": "411005",
+       "vinculos": 1
+      },
+      {
+       "cbo": "351430",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223405",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223305",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223293",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223208",
+       "vinculos": 1
+      },
+      {
+       "cbo": "142340",
+       "vinculos": 1
+      },
+      {
+       "cbo": "131205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "111250",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -14017,6 +19409,16 @@
        "horas_hospitalares": 0,
        "horas_outras": 40
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "515140",
+       "vinculos": 61
+      },
+      {
+       "cbo": "411010",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -14044,6 +19446,12 @@
        "horas_ambulatoriais": 12,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225151",
+       "vinculos": 1
       }
      ]
     }
@@ -14073,6 +19481,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223240",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -14100,6 +19514,12 @@
        "horas_ambulatoriais": 8,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225235",
+       "vinculos": 1
       }
      ]
     }
@@ -14129,6 +19549,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223605",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -14156,6 +19582,12 @@
        "horas_ambulatoriais": 4,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225165",
+       "vinculos": 1
       }
      ]
     }
@@ -14185,6 +19617,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225220",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -14212,6 +19650,12 @@
        "horas_ambulatoriais": 4,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225220",
+       "vinculos": 1
       }
      ]
     }
@@ -14241,6 +19685,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225220",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -14268,6 +19718,12 @@
        "horas_ambulatoriais": 20,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225265",
+       "vinculos": 1
       }
      ]
     }
@@ -14297,6 +19753,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223605",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -14324,6 +19786,12 @@
        "horas_ambulatoriais": 12,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225151",
+       "vinculos": 1
       }
      ]
     }
@@ -14381,6 +19849,28 @@
        "horas_hospitalares": 0,
        "horas_outras": 40
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "411010",
+       "vinculos": 6
+      },
+      {
+       "cbo": "223405",
+       "vinculos": 5
+      },
+      {
+       "cbo": "521130",
+       "vinculos": 2
+      },
+      {
+       "cbo": "514320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "412110",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -14408,6 +19898,12 @@
        "horas_ambulatoriais": 20,
        "horas_hospitalares": 20,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223810",
+       "vinculos": 1
       }
      ]
     }
@@ -14479,6 +19975,36 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225120",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225320",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225265",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225225",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225203",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225124",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225109",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -14506,6 +20032,12 @@
        "horas_ambulatoriais": 40,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223415",
+       "vinculos": 1
       }
      ]
     }
@@ -14542,6 +20074,16 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225124",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -14570,6 +20112,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225170",
+       "vinculos": 3
+      }
      ]
     }
    },
@@ -14597,6 +20145,12 @@
        "horas_ambulatoriais": 40,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "251510",
+       "vinculos": 1
       }
      ]
     }
@@ -14640,6 +20194,20 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225220",
+       "vinculos": 2
+      },
+      {
+       "cbo": "225310",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225170",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -14667,6 +20235,12 @@
        "horas_ambulatoriais": 40,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225320",
+       "vinculos": 1
       }
      ]
     }
@@ -14696,6 +20270,12 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225250",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -14723,6 +20303,12 @@
        "horas_ambulatoriais": 8,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225270",
+       "vinculos": 1
       }
      ]
     }
@@ -14773,6 +20359,24 @@
        "horas_hospitalares": 0,
        "horas_outras": 0
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "223505",
+       "vinculos": 2
+      },
+      {
+       "cbo": "515140",
+       "vinculos": 1
+      },
+      {
+       "cbo": "322205",
+       "vinculos": 1
+      },
+      {
+       "cbo": "251605",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -14800,6 +20404,12 @@
        "horas_ambulatoriais": 20,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "225265",
+       "vinculos": 1
       }
      ]
     }
@@ -14850,6 +20460,24 @@
        "horas_hospitalares": 0,
        "horas_outras": 40
       }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "422105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "252105",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223415",
+       "vinculos": 1
+      }
      ]
     }
    },
@@ -14898,6 +20526,24 @@
        "horas_ambulatoriais": 44,
        "horas_hospitalares": 0,
        "horas_outras": 0
+      }
+     ],
+     "cbo_todos": [
+      {
+       "cbo": "322205",
+       "vinculos": 3
+      },
+      {
+       "cbo": "225125",
+       "vinculos": 1
+      },
+      {
+       "cbo": "225124",
+       "vinculos": 1
+      },
+      {
+       "cbo": "223505",
+       "vinculos": 1
       }
      ]
     }

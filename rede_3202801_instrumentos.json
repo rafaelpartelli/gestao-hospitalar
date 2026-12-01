@@ -1,0 +1,1036 @@
+{
+ "gerado_em": "2026-12-01T11:15:34-03:00",
+ "municipio": {
+  "cod": "3202801",
+  "nome": "Itapemirim"
+ },
+ "secao": {
+  "fonte": "DigiSUS Gestor, acesso publico (transparencia/downloads)",
+  "status_fonte": "Em teste",
+  "coletado_em": "2026-12-01T11:12:11-03:00",
+  "fases": [
+   {
+    "fase": "2026 a 2029",
+    "periodo": "2026 a 2029",
+    "projetos": [
+     {
+      "instrumento": "1º RDQA",
+      "ano": "2026",
+      "situacao": "Em Análise no Conselho de Saúde",
+      "ultima_ocorrencia": "2026-09-23",
+      "documentos": [
+       {
+        "titulo": "1_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/2c1a2aa808459f866343c7ff4d0bec7e.pdf",
+        "emissao": "2026-09-23"
+       },
+       {
+        "titulo": "1_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/39b5a762be4dc692b670e159c746533c.pdf",
+        "emissao": "2026-08-11"
+       }
+      ]
+     },
+     {
+      "instrumento": "2º RDQA",
+      "ano": "2026",
+      "situacao": "Em Análise no Conselho de Saúde",
+      "ultima_ocorrencia": "2026-11-23",
+      "documentos": [
+       {
+        "titulo": "2_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/dbe6520795e3ce3404c5562f41a6005e.pdf",
+        "emissao": "2026-11-23"
+       }
+      ]
+     },
+     {
+      "instrumento": "3º RDQA",
+      "ano": "2026",
+      "situacao": "Não Iniciado",
+      "ultima_ocorrencia": "2026-04-07",
+      "documentos": []
+     },
+     {
+      "instrumento": "Plano de Saúde",
+      "ano": "2026",
+      "situacao": "Aprovado",
+      "ultima_ocorrencia": "2026-06-18",
+      "documentos": [
+       {
+        "titulo": "Plano de Saúde.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage//plano_saude/ES/MUN/320280/2026/27556edeefc0f65f1ced7b74a3a103ca.pdf",
+        "emissao": "2026-06-18"
+       },
+       {
+        "titulo": "Plano Municipal de Saúde 2026-2029 (1).pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage//plano_saude/ES/MUN/320280/2026/8398d9c3266bf3ff1ba97727aa6d3a5b.pdf",
+        "emissao": "2026-06-15"
+       },
+       {
+        "titulo": "Plano Municipal de Saúde 2026-2029 (1).pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/anexos_plano/KaTyUseBSpvjj3QlBdnA8da0A3NFYQYc2zowMrc1.pdf",
+        "emissao": "2026-06-15"
+       },
+       {
+        "titulo": "Plano de Saúde (1).pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage//plano_saude/ES/MUN/320280/2026/4f421658ffe3df841a1af2d39b9f488f.pdf",
+        "emissao": "2026-04-27"
+       },
+       {
+        "titulo": "Plano Municipal de Saúde 2026-2029 (1).pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage//plano_saude/ES/MUN/320280/2026/877a103cb509ff8208b0e80df98e1b4d.pdf",
+        "emissao": "2026-02-12"
+       },
+       {
+        "titulo": "Resolucao_nBA_004-2026_PMS_2026-2029_E_PAS_2026_assinado.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage//plano_saude/ES/MUN/320280/2026/b3683a26cadb986242a3128bc264d420.pdf",
+        "emissao": "2026-06-18"
+       }
+      ]
+     },
+     {
+      "instrumento": "Programação Anual de Saúde",
+      "ano": "2026",
+      "situacao": "Aprovado",
+      "ultima_ocorrencia": "2026-06-18",
+      "documentos": [
+       {
+        "titulo": "DOMI PMS 2026 2029 (1).pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage//pas/ES/MUN/320280/2026/c90ef0db1c4604f251ad283b219100d8.pdf",
+        "emissao": "2026-06-16"
+       },
+       {
+        "titulo": "Resolucao_nBA_004-2026_PMS_2026-2029_E_PAS_2026_assinado.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage//pas/ES/MUN/320280/2026/0201c57834f2b9b067248148b3dbb165.pdf",
+        "emissao": "2026-06-18"
+       }
+      ]
+     },
+     {
+      "instrumento": "Programação Anual de Saúde",
+      "ano": "2027",
+      "situacao": "Não Iniciado",
+      "ultima_ocorrencia": "2026-06-15",
+      "documentos": []
+     },
+     {
+      "instrumento": "Programação Anual de Saúde",
+      "ano": "2028",
+      "situacao": "Não Iniciado",
+      "ultima_ocorrencia": "2026-06-15",
+      "documentos": []
+     },
+     {
+      "instrumento": "Programação Anual de Saúde",
+      "ano": "2029",
+      "situacao": "Não Iniciado",
+      "ultima_ocorrencia": "2026-06-15",
+      "documentos": []
+     },
+     {
+      "instrumento": "RAG",
+      "ano": "2026",
+      "situacao": "Não Iniciado",
+      "ultima_ocorrencia": "2026-04-07",
+      "documentos": []
+     }
+    ]
+   },
+   {
+    "fase": "2022 a 2025",
+    "periodo": "2022 a 2025",
+    "projetos": [
+     {
+      "instrumento": "1º RDQA",
+      "ano": "2022",
+      "situacao": "Em Análise no Conselho de Saúde",
+      "ultima_ocorrencia": "2025-12-31",
+      "documentos": [
+       {
+        "titulo": "1_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/3337091c30dc1aef8dfe105e9fa89ef3.pdf",
+        "emissao": "2025-12-31"
+       },
+       {
+        "titulo": "",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/parecer/Gxs6D2941ayQyr2vcG3vKyL8nVKSME8VY3YHMRAv.pdf",
+        "emissao": "2025-04-11"
+       },
+       {
+        "titulo": "1_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/db7c6b61978f87fd8e78943d56d98066.pdf",
+        "emissao": "2023-03-22"
+       }
+      ]
+     },
+     {
+      "instrumento": "1º RDQA",
+      "ano": "2023",
+      "situacao": "Em Análise no Conselho de Saúde",
+      "ultima_ocorrencia": "2025-03-10",
+      "documentos": [
+       {
+        "titulo": "1_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/84386d088d0d43c4337bfc55a28e6de3.pdf",
+        "emissao": "2025-03-10"
+       }
+      ]
+     },
+     {
+      "instrumento": "1º RDQA",
+      "ano": "2024",
+      "situacao": "Avaliado",
+      "ultima_ocorrencia": "2026-07-02",
+      "documentos": [
+       {
+        "titulo": "1_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/362f5aa95e16f78d4073baeb7b6ba107.pdf",
+        "emissao": "2026-07-02"
+       },
+       {
+        "titulo": "",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/parecer/DOxGJAQ3zHi5ab1wtP8r56LIotN5KvHRwPIEwES6.pdf",
+        "emissao": "2026-07-02"
+       },
+       {
+        "titulo": "1_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/13944218f71de52ab57aa1c4d5f087b1.pdf",
+        "emissao": "2026-06-29"
+       },
+       {
+        "titulo": "1_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/f88c5e794be9ead7d00eeebc2a0d8568.pdf",
+        "emissao": "2025-07-10"
+       }
+      ]
+     },
+     {
+      "instrumento": "1º RDQA",
+      "ano": "2025",
+      "situacao": "Avaliado",
+      "ultima_ocorrencia": "2026-07-02",
+      "documentos": [
+       {
+        "titulo": "1_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/55fd25f76bfb528c3d79bb2d2c6b5efd.pdf",
+        "emissao": "2026-07-02"
+       },
+       {
+        "titulo": "",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/parecer/0wwu6VhiOPqJocE763rP1Rf4FV2a2f7sgnl9lfQ1.pdf",
+        "emissao": "2026-07-02"
+       },
+       {
+        "titulo": "1_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/833983e252b94497859aa8371bab95d4.pdf",
+        "emissao": "2026-03-02"
+       }
+      ]
+     },
+     {
+      "instrumento": "2º RDQA",
+      "ano": "2022",
+      "situacao": "Em Análise no Conselho de Saúde",
+      "ultima_ocorrencia": "2025-12-31",
+      "documentos": [
+       {
+        "titulo": "2_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/fa42a9f46a0957cef9abf63ac72b81eb.pdf",
+        "emissao": "2025-12-31"
+       },
+       {
+        "titulo": "",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/parecer/pFHdNVeZTEPJvb3NEnmUZVhqWYFZSsNpnhdpsTK8.pdf",
+        "emissao": "2025-04-11"
+       },
+       {
+        "titulo": "2_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/6638ab795dea948f1a1468c9c2f42279.pdf",
+        "emissao": "2023-03-22"
+       }
+      ]
+     },
+     {
+      "instrumento": "2º RDQA",
+      "ano": "2023",
+      "situacao": "Em Análise no Conselho de Saúde",
+      "ultima_ocorrencia": "2025-03-10",
+      "documentos": []
+     },
+     {
+      "instrumento": "2º RDQA",
+      "ano": "2024",
+      "situacao": "Avaliado",
+      "ultima_ocorrencia": "2026-07-02",
+      "documentos": [
+       {
+        "titulo": "2_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/4ef3ed3ce70af44c19fa6415b6eda66d.pdf",
+        "emissao": "2026-07-02"
+       },
+       {
+        "titulo": "",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/parecer/bIv0PvXxxow0DMOD8TrU2wvRVJ2mO91onfRcWv2Q.pdf",
+        "emissao": "2026-07-02"
+       },
+       {
+        "titulo": "2_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/08387d314c5d4f58e3b4c56c8d7588e3.pdf",
+        "emissao": "2026-05-25"
+       },
+       {
+        "titulo": "2_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/4c80de1ac3faf5f7f20a696f3be12d48.pdf",
+        "emissao": "2025-07-10"
+       }
+      ]
+     },
+     {
+      "instrumento": "2º RDQA",
+      "ano": "2025",
+      "situacao": "Avaliado",
+      "ultima_ocorrencia": "2026-07-02",
+      "documentos": [
+       {
+        "titulo": "2_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/c543f5a59c12f380441015db47e233a6.pdf",
+        "emissao": "2026-07-02"
+       },
+       {
+        "titulo": "",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/parecer/UvVxBLahCeywnFGYJezkXq7DlYhpnoYxY9NUny0y.pdf",
+        "emissao": "2026-07-02"
+       },
+       {
+        "titulo": "2_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/2198c5625b57f454dd92326e2fbe273d.pdf",
+        "emissao": "2026-03-02"
+       }
+      ]
+     },
+     {
+      "instrumento": "3º RDQA",
+      "ano": "2022",
+      "situacao": "Em Análise no Conselho de Saúde",
+      "ultima_ocorrencia": "2025-12-31",
+      "documentos": [
+       {
+        "titulo": "3_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/586cad08b635b2615f89d486c086fe5e.pdf",
+        "emissao": "2025-12-31"
+       },
+       {
+        "titulo": "",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/parecer/IwdxvxCBkAbkcjMvkswWxjOgWdO8cJuMYUrJlX6b.pdf",
+        "emissao": "2025-04-11"
+       },
+       {
+        "titulo": "3_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/62b1fb4d28580f9144f5d4b0f5b2a953.pdf",
+        "emissao": "2023-03-22"
+       }
+      ]
+     },
+     {
+      "instrumento": "3º RDQA",
+      "ano": "2023",
+      "situacao": "Em Análise no Conselho de Saúde",
+      "ultima_ocorrencia": "2025-03-10",
+      "documentos": []
+     },
+     {
+      "instrumento": "3º RDQA",
+      "ano": "2024",
+      "situacao": "Avaliado",
+      "ultima_ocorrencia": "2026-07-02",
+      "documentos": [
+       {
+        "titulo": "3_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/88f5a2146a6c1903a9895db5ccee3040.pdf",
+        "emissao": "2026-07-02"
+       },
+       {
+        "titulo": "",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/parecer/0TwuLBZk1iF1idVULKdRLxjMbGOlAonNig7J2WcN.pdf",
+        "emissao": "2026-07-02"
+       },
+       {
+        "titulo": "3_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/57035da7254451234c120e844f20af84.pdf",
+        "emissao": "2026-05-25"
+       },
+       {
+        "titulo": "3_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/d8b1e96324e2e25e3e13a759e4652f80.pdf",
+        "emissao": "2025-07-10"
+       }
+      ]
+     },
+     {
+      "instrumento": "3º RDQA",
+      "ano": "2025",
+      "situacao": "Avaliado",
+      "ultima_ocorrencia": "2026-07-02",
+      "documentos": [
+       {
+        "titulo": "3_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/0424f0a011c2c5e7dac3e32a9f3be17b.pdf",
+        "emissao": "2026-07-02"
+       },
+       {
+        "titulo": "",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/parecer/q3xjTnt6RwQ0w4qNFnNWaDp6pg7tulnobPsNPxP7.pdf",
+        "emissao": "2026-07-02"
+       },
+       {
+        "titulo": "3_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/152059fee6cfa274d9528832a75f6394.pdf",
+        "emissao": "2026-03-09"
+       }
+      ]
+     },
+     {
+      "instrumento": "Plano de Saúde",
+      "ano": "2022",
+      "situacao": "Aprovado",
+      "ultima_ocorrencia": "2025-05-28",
+      "documentos": [
+       {
+        "titulo": "PMS ITAPEMIRIM 2022-2025.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/finalizar_plano/9cb4320f159a1749f215d68538c9773e.pdf",
+        "emissao": "2025-05-28"
+       },
+       {
+        "titulo": "PS ITAPEMIRIM - 2022-2025 ATUAL.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/finalizar_plano/83032caf5faf39028f5c2fb7bede9d17.pdf",
+        "emissao": "2021-09-01"
+       },
+       {
+        "titulo": "PS ITAPEMIRIM - 2022-2025 ATUAL.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/justificativa/b696cdf3ca70ef3d233a1336415c8461.pdf",
+        "emissao": "2021-09-01"
+       },
+       {
+        "titulo": "PS ITAPEMIRIM 2022-2025.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/finalizar_plano/d9db6536bc09d593aaee2d734e4c8eb3.pdf",
+        "emissao": "2021-08-31"
+       },
+       {
+        "titulo": "DOMI-PIUMA-ES.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/finalizar_plano/eafbdfee9ed3aa8d7951ab571eedb069.pdf",
+        "emissao": "2021-08-31"
+       },
+       {
+        "titulo": "Resolução nº 002-2022 Plano Municipal assinada (1).pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/finalizar_plano/a0f8a573d547e11c254e52176694aed7.pdf",
+        "emissao": "2025-05-28"
+       }
+      ]
+     },
+     {
+      "instrumento": "Programação Anual de Saúde",
+      "ano": "2022",
+      "situacao": "Aprovado",
+      "ultima_ocorrencia": "2023-01-10",
+      "documentos": [
+       {
+        "titulo": "PROGRAMAÇÃO ANUAL DE SAÚDE 2022 2025.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/finalizar_pas/424a12fb9ee9e47d78c799bcc2ab5f6d.pdf",
+        "emissao": "2023-01-10"
+       },
+       {
+        "titulo": "Resolução nº 002-2022 Plano Municipal assinada (1).pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/finalizar_pas/3d53910fb8919b4e32353c76d2cda636.pdf",
+        "emissao": "2023-01-10"
+       }
+      ]
+     },
+     {
+      "instrumento": "Programação Anual de Saúde",
+      "ano": "2023",
+      "situacao": "Aprovado",
+      "ultima_ocorrencia": "2024-08-09",
+      "documentos": [
+       {
+        "titulo": "PAS 2023.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage//fb97f71b5f9244668290cbf35b1f9295.pdf",
+        "emissao": "2024-08-09"
+       },
+       {
+        "titulo": "Resolução PAS 2023.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage//faace1f177391f59a96239fd454734da.pdf",
+        "emissao": "2024-08-09"
+       }
+      ]
+     },
+     {
+      "instrumento": "Programação Anual de Saúde",
+      "ano": "2024",
+      "situacao": "Aprovado",
+      "ultima_ocorrencia": "2025-03-10",
+      "documentos": [
+       {
+        "titulo": "PAS 2024.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage//5a30d6a10e19d16ec22201bb2d30f7a3.pdf",
+        "emissao": "2025-03-10"
+       },
+       {
+        "titulo": "Resolução PAS 2024.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage//de04b7084c7aaf041d592925160d20b4.pdf",
+        "emissao": "2025-03-10"
+       }
+      ]
+     },
+     {
+      "instrumento": "Programação Anual de Saúde",
+      "ano": "2025",
+      "situacao": "Aprovado",
+      "ultima_ocorrencia": "2025-09-10",
+      "documentos": [
+       {
+        "titulo": "PAS 2025.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage//ef0737d5e02d1f8b4606248ccbc3c60f.pdf",
+        "emissao": "2025-09-10"
+       },
+       {
+        "titulo": "Resolucao_nBA_001-2025_PAS_2025_assinado.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage//81e1b55c0a8faf60d0c6e8ec348e72a7.pdf",
+        "emissao": "2025-09-10"
+       }
+      ]
+     },
+     {
+      "instrumento": "RAG",
+      "ano": "2022",
+      "situacao": "Em Análise no Conselho de Saúde",
+      "ultima_ocorrencia": "2025-12-31",
+      "documentos": [
+       {
+        "titulo": "rag_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320280/6db6cda48c8122dfd64e2e300590fd38.pdf",
+        "emissao": "2025-12-31"
+       },
+       {
+        "titulo": "",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/parecer/dJezAp65xdH84eySZB6x60FCpcymcsxGvPKwvcQQ.pdf",
+        "emissao": "2025-04-11"
+       },
+       {
+        "titulo": "rag_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320280/8b872dfd633e9b6085702fc9cd405998.pdf",
+        "emissao": "2023-03-22"
+       }
+      ]
+     },
+     {
+      "instrumento": "RAG",
+      "ano": "2023",
+      "situacao": "Em Análise no Conselho de Saúde",
+      "ultima_ocorrencia": "2024-11-19",
+      "documentos": [
+       {
+        "titulo": "rag_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320280/5c5aba2ced288da7ac262d2bad5a41b2.pdf",
+        "emissao": "2024-11-19"
+       }
+      ]
+     },
+     {
+      "instrumento": "RAG",
+      "ano": "2024",
+      "situacao": "Aprovado com Ressalvas",
+      "ultima_ocorrencia": "2026-07-02",
+      "documentos": [
+       {
+        "titulo": "rag_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320280/46f6e49eb237cc5026fc1f0cc8c10672.pdf",
+        "emissao": "2026-07-02"
+       },
+       {
+        "titulo": "",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/parecer/fjqT9O4opsCTtvIH1RCqTa0J7lRy6rreFIgpeOjt.pdf",
+        "emissao": "2026-07-02"
+       },
+       {
+        "titulo": "rag_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320280/7efe61fa5ede1ab250567a6e888096c7.pdf",
+        "emissao": "2025-07-10"
+       }
+      ]
+     },
+     {
+      "instrumento": "RAG",
+      "ano": "2025",
+      "situacao": "Em Análise no Conselho de Saúde",
+      "ultima_ocorrencia": "2026-03-30",
+      "documentos": [
+       {
+        "titulo": "rag_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320280/18bcd910ef6ef9ced62be182060f0b0f.pdf",
+        "emissao": "2026-03-30"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "fase": "2018 a 2021",
+    "periodo": "2018 a 2021",
+    "projetos": [
+     {
+      "instrumento": "1º RDQA",
+      "ano": "2018",
+      "situacao": "Avaliado",
+      "ultima_ocorrencia": "2025-04-10",
+      "documentos": [
+       {
+        "titulo": "1_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/fc75e33698373fcd01e2beba0b0af48f.pdf",
+        "emissao": "2025-04-10"
+       },
+       {
+        "titulo": "",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/parecer/NQYPQrOuvt2tQ7SM3HZZyijF9aL6Ze6v6iY1ho78.pdf",
+        "emissao": "2025-04-10"
+       },
+       {
+        "titulo": "1_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/05b64fca8d99b547f41bd42eca79391e.pdf",
+        "emissao": "2023-01-04"
+       }
+      ]
+     },
+     {
+      "instrumento": "1º RDQA",
+      "ano": "2019",
+      "situacao": "Em Análise no Conselho de Saúde",
+      "ultima_ocorrencia": "2023-01-04",
+      "documentos": [
+       {
+        "titulo": "1_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/5baaf139db2507c43522beab7f65cd1c.pdf",
+        "emissao": "2023-01-04"
+       }
+      ]
+     },
+     {
+      "instrumento": "1º RDQA",
+      "ano": "2020",
+      "situacao": "Em Análise no Conselho de Saúde",
+      "ultima_ocorrencia": "2023-04-12",
+      "documentos": [
+       {
+        "titulo": "1_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/b923d4c6654efc393ff945f2d15745af.pdf",
+        "emissao": "2023-04-12"
+       }
+      ]
+     },
+     {
+      "instrumento": "1º RDQA",
+      "ano": "2021",
+      "situacao": "Avaliado",
+      "ultima_ocorrencia": "2025-04-10",
+      "documentos": [
+       {
+        "titulo": "1_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/cec5dc0a1390604492da4c14fa21361a.pdf",
+        "emissao": "2025-04-10"
+       },
+       {
+        "titulo": "",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/parecer/e936QPuVSc2Wvcm2n35UsCdbBK4twXY4s8F0pZT4.pdf",
+        "emissao": "2025-04-10"
+       },
+       {
+        "titulo": "1_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/8a1ade5905528ce5c962d1d08409f21d.pdf",
+        "emissao": "2023-04-04"
+       }
+      ]
+     },
+     {
+      "instrumento": "2º RDQA",
+      "ano": "2018",
+      "situacao": "Avaliado",
+      "ultima_ocorrencia": "2025-04-10",
+      "documentos": [
+       {
+        "titulo": "2_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/280c7796d3d7ef1964d76266d3889fec.pdf",
+        "emissao": "2025-04-10"
+       },
+       {
+        "titulo": "",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/parecer/QiPHtpV2XaYvGJr8xG2jBjp5Qe2bJFuCcHYKmutf.pdf",
+        "emissao": "2025-04-10"
+       },
+       {
+        "titulo": "2_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/06894af8c095dd9f953b3cf190d7b790.pdf",
+        "emissao": "2023-01-04"
+       }
+      ]
+     },
+     {
+      "instrumento": "2º RDQA",
+      "ano": "2019",
+      "situacao": "Em Análise no Conselho de Saúde",
+      "ultima_ocorrencia": "2023-01-04",
+      "documentos": [
+       {
+        "titulo": "2_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/4aee9d3290862bd11da5e0e158dba119.pdf",
+        "emissao": "2023-01-04"
+       }
+      ]
+     },
+     {
+      "instrumento": "2º RDQA",
+      "ano": "2020",
+      "situacao": "Em Análise no Conselho de Saúde",
+      "ultima_ocorrencia": "2023-04-12",
+      "documentos": [
+       {
+        "titulo": "2_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/8f91df0746d677c78f65648fae13caa4.pdf",
+        "emissao": "2023-04-12"
+       }
+      ]
+     },
+     {
+      "instrumento": "2º RDQA",
+      "ano": "2021",
+      "situacao": "Avaliado",
+      "ultima_ocorrencia": "2025-04-10",
+      "documentos": [
+       {
+        "titulo": "2_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/3361643b448c12bff96747d7ce841eea.pdf",
+        "emissao": "2025-04-10"
+       },
+       {
+        "titulo": "",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/parecer/W98pyiluR8d5GA28R5mvqi0bulDu5gxl58BzeZDW.pdf",
+        "emissao": "2025-04-10"
+       },
+       {
+        "titulo": "2_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/d317186bf4a3ab187cf8ccd4d52a14e5.pdf",
+        "emissao": "2023-04-04"
+       }
+      ]
+     },
+     {
+      "instrumento": "3º RDQA",
+      "ano": "2018",
+      "situacao": "Avaliado",
+      "ultima_ocorrencia": "2025-04-10",
+      "documentos": [
+       {
+        "titulo": "3_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/3cf477882f7f0c0a690da4046170b444.pdf",
+        "emissao": "2025-04-10"
+       },
+       {
+        "titulo": "",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/parecer/71cq1Itx16yiqlNitsGe3luSuRNPf2Wp2RAsZLWT.pdf",
+        "emissao": "2025-04-10"
+       },
+       {
+        "titulo": "3_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/5a7686a057a63ba5bd7390aa9241068b.pdf",
+        "emissao": "2023-01-04"
+       },
+       {
+        "titulo": "Resolução nº 001-2019..pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/consideracoes_plano/1prXzK8Srzzq6yB4rV6i4a66t9OaCkGgKHneETfD.pdf",
+        "emissao": "2025-04-10"
+       }
+      ]
+     },
+     {
+      "instrumento": "3º RDQA",
+      "ano": "2019",
+      "situacao": "Em Análise no Conselho de Saúde",
+      "ultima_ocorrencia": "2023-01-04",
+      "documentos": [
+       {
+        "titulo": "3_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/491ceb7ed19a10702d5705ef8876a679.pdf",
+        "emissao": "2023-01-04"
+       }
+      ]
+     },
+     {
+      "instrumento": "3º RDQA",
+      "ano": "2020",
+      "situacao": "Em Análise no Conselho de Saúde",
+      "ultima_ocorrencia": "2023-04-12",
+      "documentos": [
+       {
+        "titulo": "3_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/83eedb864800834beeb7a848c8d61b55.pdf",
+        "emissao": "2023-04-12"
+       }
+      ]
+     },
+     {
+      "instrumento": "3º RDQA",
+      "ano": "2021",
+      "situacao": "Avaliado",
+      "ultima_ocorrencia": "2025-04-10",
+      "documentos": [
+       {
+        "titulo": "3_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/2f05d670d427ffa7479f5d59f3b7a710.pdf",
+        "emissao": "2025-04-10"
+       },
+       {
+        "titulo": "",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/parecer/rKTciEW7zR0Lm6sUhMAHoI4UM5EpB9hDADyqZxwI.pdf",
+        "emissao": "2025-04-10"
+       },
+       {
+        "titulo": "3_rdaq_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rdaq/320280/9355862a18a17764da6f858a856f0edc.pdf",
+        "emissao": "2023-04-04"
+       }
+      ]
+     },
+     {
+      "instrumento": "Pactuação",
+      "ano": "2018",
+      "situacao": "Homologado pelo Gestor Estadual",
+      "ultima_ocorrencia": "2022-11-18",
+      "documentos": [
+       {
+        "titulo": "Resolução nº 001-2018 - SISPACTO.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/resolucao_parecer_conselho/AdA3VPjNCk4S6iTCZmqhwKOYwQomYwjG3jXpnltu.pdf",
+        "emissao": "2022-11-16"
+       }
+      ]
+     },
+     {
+      "instrumento": "Pactuação",
+      "ano": "2019",
+      "situacao": "Homologado pelo Gestor Estadual",
+      "ultima_ocorrencia": "2020-03-25",
+      "documentos": [
+       {
+        "titulo": "Resolução 02 CMS.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/resolucao_parecer_conselho/Resolução 02 CMS.pdf",
+        "emissao": "2020-03-23"
+       }
+      ]
+     },
+     {
+      "instrumento": "Pactuação",
+      "ano": "2020",
+      "situacao": "Homologado pelo Gestor Estadual",
+      "ultima_ocorrencia": "2023-03-09",
+      "documentos": [
+       {
+        "titulo": "Resolução indicadores 2020-2021.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/resolucao_parecer_conselho/jzbH8QcGwt5HdN5XMIDnGFhVEPlKSWZ2ZZDaZtuo.pdf",
+        "emissao": "2023-03-08"
+       }
+      ]
+     },
+     {
+      "instrumento": "Pactuação",
+      "ano": "2021",
+      "situacao": "Homologado pelo Gestor Estadual",
+      "ultima_ocorrencia": "2023-03-09",
+      "documentos": [
+       {
+        "titulo": "Resolução indicadores 2020-2021.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/resolucao_parecer_conselho/36aBbCzgFONhH0Uzk9MDQ5jbG8sYMcpcPfVTQsv5.pdf",
+        "emissao": "2023-03-08"
+       }
+      ]
+     },
+     {
+      "instrumento": "Plano de Saúde",
+      "ano": "2019",
+      "situacao": "Aprovado",
+      "ultima_ocorrencia": "2020-02-20",
+      "documentos": [
+       {
+        "titulo": "Alterações Plano Municipal de Saúde DIGISUS.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/finalizar_plano/394dfd2b76c512d4d0957e91f4ee9839.pdf",
+        "emissao": "2020-02-20"
+       },
+       {
+        "titulo": "PMS 2018-2021 Itapemirim.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/finalizar_plano/a1315dff5a26257aad21baa92b0a1899.pdf",
+        "emissao": "2020-02-20"
+       },
+       {
+        "titulo": "Alterações Plano Municipal de Saúde DIGISUS.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/finalizar_plano/70c1ae11c7cb814c9754a2b4600405c5.pdf",
+        "emissao": "2020-02-20"
+       },
+       {
+        "titulo": "PMS 2018-2021 Itapemirim.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/finalizar_plano/41f7f2b5a5a471a5caab4f8bbc293814.pdf",
+        "emissao": "2020-02-20"
+       },
+       {
+        "titulo": "Resolução Plano e Programação.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/finalizar_plano/63c3c9e28ddab7bc0da1a56ff01afaa0.pdf",
+        "emissao": "2020-02-20"
+       }
+      ]
+     },
+     {
+      "instrumento": "Programação Anual de Saúde",
+      "ano": "2018",
+      "situacao": "Aprovado",
+      "ultima_ocorrencia": "2020-02-27",
+      "documentos": [
+       {
+        "titulo": "Relatário Anual de Gestão 2018.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/finalizar_pas/e485420e99ad913bc2d19f311c0a8dfa.pdf",
+        "emissao": "2020-02-27"
+       },
+       {
+        "titulo": "Resolução Plano e Programação.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/finalizar_pas/e016045093f15c879968e6cf5ed9f5d9.pdf",
+        "emissao": "2020-02-27"
+       }
+      ]
+     },
+     {
+      "instrumento": "Programação Anual de Saúde",
+      "ano": "2019",
+      "situacao": "Aprovado",
+      "ultima_ocorrencia": "2021-05-28",
+      "documentos": [
+       {
+        "titulo": "programacao_anual_saude_2021.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/finalizar_pas/57a608ab48b89dec9c9edefc198751a8.pdf",
+        "emissao": "2022-03-14"
+       },
+       {
+        "titulo": "programacao_anual_saude_2021.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/finalizar_pas/0b9e4f80a664bcb09c16f56c933b49b2.pdf",
+        "emissao": "2022-03-14"
+       },
+       {
+        "titulo": "PAS 2019.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/finalizar_pas/706546e741dcafcf7f34192c8068d5d9.pdf",
+        "emissao": "2020-03-05"
+       },
+       {
+        "titulo": "Resolução nº 003-2018 Programação Anual (2).pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/finalizar_pas/6e5fd4a6ac5b9d11a64ea8b4ca104292.pdf",
+        "emissao": "2020-03-05"
+       }
+      ]
+     },
+     {
+      "instrumento": "Programação Anual de Saúde",
+      "ano": "2020",
+      "situacao": "Em Análise no Conselho de Saúde",
+      "ultima_ocorrencia": "2021-07-13",
+      "documentos": []
+     },
+     {
+      "instrumento": "Programação Anual de Saúde",
+      "ano": "2021",
+      "situacao": "Em Análise no Conselho de Saúde",
+      "ultima_ocorrencia": "2022-03-14",
+      "documentos": [
+       {
+        "titulo": "programacao_anual_saude_2021.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/anexos_programacao/HZSUXjOCCBjVZMKXv0r5IKwvYjSdIauMPUz2gYV3.pdf",
+        "emissao": "2022-03-14"
+       }
+      ]
+     },
+     {
+      "instrumento": "RAG",
+      "ano": "2018",
+      "situacao": "Aprovado com Ressalvas",
+      "ultima_ocorrencia": "2025-04-10",
+      "documentos": [
+       {
+        "titulo": "rag_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320280/225f55f361561c9bb3d23a5e4d2ca51f.pdf",
+        "emissao": "2025-04-10"
+       },
+       {
+        "titulo": "",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/parecer/W0dLZZWwwIKsGANjs9qEbhSb1EXhtIHf6Qa0SlyN.pdf",
+        "emissao": "2025-04-10"
+       },
+       {
+        "titulo": "rag_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320280/5f59f1d86cdc382187e634dc09d405f5.pdf",
+        "emissao": "2023-01-04"
+       },
+       {
+        "titulo": "Resolução nº 003-2019 - RAG.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/consideracoes_plano/88qJ9s3zNBpOVgPyVp5uBZWt0bXtVO6z68NOGLYK.pdf",
+        "emissao": "2025-04-10"
+       }
+      ]
+     },
+     {
+      "instrumento": "RAG",
+      "ano": "2019",
+      "situacao": "Em Análise no Conselho de Saúde",
+      "ultima_ocorrencia": "2020-03-30",
+      "documentos": [
+       {
+        "titulo": "rag_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320280/fee5491bc27767258da1e67826194df7.pdf",
+        "emissao": "2021-03-30"
+       }
+      ]
+     },
+     {
+      "instrumento": "RAG",
+      "ano": "2020",
+      "situacao": "Em Análise no Conselho de Saúde",
+      "ultima_ocorrencia": "2023-04-12",
+      "documentos": [
+       {
+        "titulo": "rag_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320280/a8794c73d3b46d8878a9c45ca4c17495.pdf",
+        "emissao": "2023-04-12"
+       }
+      ]
+     },
+     {
+      "instrumento": "RAG",
+      "ano": "2021",
+      "situacao": "Aprovado com Ressalvas",
+      "ultima_ocorrencia": "2026-07-03",
+      "documentos": [
+       {
+        "titulo": "rag_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320280/28915eb967ca8a2ea57b337cc12c92ae.pdf",
+        "emissao": "2026-07-03"
+       },
+       {
+        "titulo": "",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/parecer/PjqOMF4uwrUQ6Fx4Yr1nkwtxoPyUorbX3EhCwcaZ.pdf",
+        "emissao": "2026-07-03"
+       },
+       {
+        "titulo": "rag_.pdf",
+        "link": "https://digisusgmp.saude.gov.br/storage/relatorio/rag/320280/05edf87a2752590610d41cddf08b2800.pdf",
+        "emissao": "2023-07-27"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "avisos": [],
+  "obs": "Situacao e datas como publicadas no DigiSUS. Meta so entra na plataforma com fonte e ano."
+ }
+}

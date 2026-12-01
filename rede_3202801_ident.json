@@ -1,0 +1,17 @@
+{
+ "gerado_em": "2026-12-01T11:15:34-03:00",
+ "municipio": {
+  "cod": "3202801",
+  "nome": "Itapemirim"
+ },
+ "secao": {
+  "fonte": "Wikipedia em portugues (nao oficial)",
+  "status_fonte": "Em teste",
+  "coletado_em": "2026-12-01T11:12:11-03:00",
+  "titulo": "Itapemirim",
+  "link": "https://pt.wikipedia.org/wiki/Itapemirim",
+  "licenca": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br)",
+  "texto": "Itapemirim é um município brasileiro no litoral sul do estado do Espírito Santo, Região Sudeste do país. Localiza-se a sul da capital estadual, distando desta cerca de 120 km. Ocupa uma área de aproximadamente 550 km², sendo que 11 km² estão em área urbana, e sua população foi estimada em 44 020 habitantes em 2025.",
+  "aviso": "Texto da Wikipedia, de edicao aberta. Conferir com o IBGE antes de usar em documento oficial. Citar a fonte e a licenca."
+ }
+}

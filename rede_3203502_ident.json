@@ -1,0 +1,17 @@
+{
+ "gerado_em": "2026-12-01T11:15:37-03:00",
+ "municipio": {
+  "cod": "3203502",
+  "nome": "Montanha"
+ },
+ "secao": {
+  "fonte": "Wikipedia em portugues (nao oficial)",
+  "status_fonte": "Em teste",
+  "coletado_em": "2026-12-01T11:12:41-03:00",
+  "titulo": "Montanha (Espírito Santo)",
+  "link": "https://pt.wikipedia.org/wiki/Montanha_(Esp%C3%ADrito_Santo)",
+  "licenca": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br)",
+  "texto": "Montanha é um município brasileiro no estado do Espírito Santo, Região Sudeste do país. Localiza-se no norte capixaba, estando situado a cerca de 330 km da capital estadual. Ocupa uma área de aproximadamente 1 100 km², sendo que 4 km² estão em área urbana, e sua população foi estimada em 19 830 habitantes em 2025. Apresentando uma altitude de 180 metros, o município localiza-se na latitude 18° 07' 33\" S e longitude 40° 21' 46\" W. A colonização do território do atual município de Montanha teve início por volta de 1949, quando madeireiros, procedentes da Bahia, internando-se nas matas virgens da região, à procura de madeiras para o comércio, acamparam às margens do córrego Montanha. Surgiu pequeno povoado que, mais tarde, recebeu nos nomes de Comercinho da Palha e posteriormente Governador Jones dos Santos Neves.",
+  "aviso": "Texto da Wikipedia, de edicao aberta. Conferir com o IBGE antes de usar em documento oficial. Citar a fonte e a licenca."
+ }
+}
