@@ -53,12 +53,7 @@ def montar(banco, cod, tab=None):
                 r = con.execute("SELECT regsaude, COUNT(*) FROM st WHERE codufmun=? AND competen=? AND regsaude IS NOT NULL AND TRIM(regsaude)<>'' GROUP BY regsaude ORDER BY COUNT(*) DESC", (c6, comp)).fetchone()
                 if r:
                     cod_r = str(r[0]).strip()
-                    nome_r = ""
-                    t = ((tab or {}).get("tabelas") or {}).get("regiao_saude")
-                    if isinstance(t, dict):
-                        for k in dict.fromkeys([cod_r, cod_r.lstrip("0"), cod_r.zfill(5), cod_r.zfill(6)]):
-                            if t.get(k):
-                                nome_r = str(t[k]).strip(); break
+                    nome_r = ""  # nome nao ligado: a tabela auxiliar do TAB_CNES traz so macrorregioes do pais, nao as regionais de saude do estado
                     regiao = {"codigo": cod_r, "nome": nome_r or None, "competencia": comp, "fonte": "CNES (DATASUS), campo REGSAUDE"}
             for c, t, n, ea, v in con.execute(f"SELECT DISTINCT cnes, tp_unid, {nj}, {esf}, {vs} FROM st WHERE codufmun=? AND competen=?", (c6, comp)):
                 f = ficha(c)
