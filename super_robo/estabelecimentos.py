@@ -31,7 +31,7 @@ def publico(nat_jur, esfera):
     return None
 
 
-def montar(banco, cod):
+def montar(banco, cod, tab=None):
     """Devolve {'fonte', 'estabelecimentos': [{cnes, tipo_unidade, sih, sia, ciha, profissionais}]} ou {'situacao': ...}."""
     c6 = cod[:6]
     try:
@@ -40,15 +40,30 @@ def montar(banco, cod):
         return {"situacao": "A confirmar: base SQLite nao encontrada"}
     try:
         e = {}
+        regiao = None
         def ficha(c):
-            return e.setdefault(c, {"cnes": c, "tipo_unidade": None, "natureza_juridica": None, "gestao_publica": None, "sih": [], "sia": {"por_mes": [], "principais_procedimentos": []}, "ciha": [], "profissionais": None})
+            return e.setdefault(c, {"cnes": c, "tipo_unidade": None, "natureza_juridica": None, "gestao_publica": None, "vinculo_sus": None, "sih": [], "sia": {"por_mes": [], "principais_procedimentos": []}, "ciha": [], "profissionais": None})
         if _tem(con, "st"):
             comp = con.execute("SELECT MAX(competen) FROM st WHERE codufmun=?", (c6,)).fetchone()[0]
             cols = {r[1] for r in con.execute("PRAGMA table_info(st)")}
             esf = "esfera_a" if "esfera_a" in cols else "NULL"
             nj = "nat_jur" if "nat_jur" in cols else "NULL"
-            for c, t, n, ea in con.execute(f"SELECT DISTINCT cnes, tp_unid, {nj}, {esf} FROM st WHERE codufmun=? AND competen=?", (c6, comp)):
+            vs = "vinc_sus" if "vinc_sus" in cols else "NULL"
+            if "regsaude" in cols:
+                r = con.execute("SELECT regsaude, COUNT(*) FROM st WHERE codufmun=? AND competen=? AND regsaude IS NOT NULL AND TRIM(regsaude)<>'' GROUP BY regsaude ORDER BY COUNT(*) DESC", (c6, comp)).fetchone()
+                if r:
+                    cod_r = str(r[0]).strip()
+                    nome_r = ""
+                    t = ((tab or {}).get("tabelas") or {}).get("regiao_saude")
+                    if isinstance(t, dict):
+                        for k in dict.fromkeys([cod_r, cod_r.lstrip("0"), cod_r.zfill(5), cod_r.zfill(6)]):
+                            if t.get(k):
+                                nome_r = str(t[k]).strip(); break
+                    regiao = {"codigo": cod_r, "nome": nome_r or None, "competencia": comp, "fonte": "CNES (DATASUS), campo REGSAUDE"}
+            for c, t, n, ea, v in con.execute(f"SELECT DISTINCT cnes, tp_unid, {nj}, {esf}, {vs} FROM st WHERE codufmun=? AND competen=?", (c6, comp)):
                 f = ficha(c)
+                if str(v or "").strip() in ("0", "1"):
+                    f["vinculo_sus"] = str(v).strip() == "1"
                 f["tipo_unidade"] = t
                 f["natureza_juridica"] = str(n).strip() if n not in (None, "") else None
                 f["gestao_publica"] = publico(n, ea)
@@ -90,7 +105,7 @@ def montar(banco, cod):
         lista.sort(key=lambda f: (-peso(f), f["cnes"]))
         if not lista:
             return {"situacao": "A confirmar: sem producao ou profissionais por estabelecimento na base"}
-        return {"fonte": "SIH, SIA (aprovado), CIHA e CNES PF, agregados por CNES na base local", "total": len(lista), "truncado": len(lista) > MAX_ESTAB,
-                "obs": "Contagem de vinculos, nao de pessoas. Sem nome de profissional ou qualquer dado de identificacao. gestao_publica: natureza juridica do grupo 1 (administracao publica) no CNES; null quando o CNES nao informa.", "estabelecimentos": lista[:MAX_ESTAB]}
+        return {"fonte": "SIH, SIA (aprovado), CIHA e CNES PF, agregados por CNES na base local", "regiao_saude": regiao, "total": len(lista), "truncado": len(lista) > MAX_ESTAB,
+                "obs": "Contagem de vinculos, nao de pessoas. Sem nome de profissional ou qualquer dado de identificacao. vinculo_sus: campo VINC_SUS do CNES (estabelecimento atende o SUS), null quando nao informado. gestao_publica: natureza juridica do grupo 1 (administracao publica) no CNES; null quando o CNES nao informa.", "estabelecimentos": lista[:MAX_ESTAB]}
     finally:
         con.close()

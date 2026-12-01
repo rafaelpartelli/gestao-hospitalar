@@ -91,6 +91,33 @@ def extrair(zip_path, tamanho):
             if b is None:
                 saida["ausentes"].append(nome); continue
             saida["tabelas"][chave] = [l.strip() for l in b.decode("latin-1").splitlines() if rx.search(l)]
+        # CBO (nome das ocupacoes): procura no zip um arquivo cbo*.cnv ou cbo*.dbf (o nome varia por versao do TAB_CNES)
+        cbo = {}
+        for i in z.namelist():
+            base = i.rsplit("/", 1)[-1].lower()
+            if re.fullmatch(r"cbo[^/]*\.(cnv|dbf)", base) and "grupo" not in base:
+                try:
+                    dados = z.read(i)
+                    cbo.update(parse_cnv(dados.decode("latin-1")) if base.endswith(".cnv") else tabela_dbf(dados))
+                except Exception:
+                    saida["ausentes"].append(i + " (ilegivel)")
+        reg = {}
+        for i in z.namelist():
+            base = i.rsplit("/", 1)[-1].lower()
+            if re.fullmatch(r"(reg[^/]*saude|regiao[^/]*|regsaude[^/]*)\.(cnv|dbf)", base):
+                try:
+                    dados = z.read(i)
+                    reg.update(parse_cnv(dados.decode("latin-1")) if base.endswith(".cnv") else tabela_dbf(dados))
+                except Exception:
+                    saida["ausentes"].append(i + " (ilegivel)")
+        if reg:
+            saida["tabelas"]["regiao_saude"] = reg
+        else:
+            saida["ausentes"].append("tabela de regiao de saude")
+        if cbo:
+            saida["tabelas"]["cbo"] = cbo
+        else:
+            saida["ausentes"].append("tabela de CBO (cbo*.cnv ou cbo*.dbf)")
     return saida
 
 
