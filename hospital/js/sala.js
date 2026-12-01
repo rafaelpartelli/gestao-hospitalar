@@ -77,6 +77,7 @@ export function abaSala() {
     const arq = item ? await carregar(DS + 'rede_' + item.cod + '_estab.json') : null;
     if (!arq) { selo.textContent = 'Município fora da lista do robô.'; aviso0('Este município ainda não está na lista do robô (hoje: municípios piloto do ES). Os dados abaixo ficam em branco até a coleta cobrir o território. Você pode preencher as etapas da trilha manualmente, com fonte e data.'); return; }
     E.dados = arq; E.rede = await carregar(DS + 'rede_' + item.cod + '.json');
+    const cn = await carregar(DS + 'rede_' + item.cod + '_cnes.json'), dcbo = cn && cn.secao && cn.secao.profissionais_cadastro && cn.secao.profissionais_cadastro.descricao_cbo; E.cboDesc = dcbo && typeof dcbo === 'object' ? dcbo : null;
     const sec = arq.secao || {};
     const lp = listaPub(arq), lista = lp.lista.slice().sort((a, b) => (nomeEst(a.cnes) || 'zzz' + a.cnes).localeCompare(nomeEst(b.cnes) || 'zzz' + b.cnes, 'pt-BR'));
     lista.forEach(f => selEst.append(el('option', {value: f.cnes}, rotuloEst(f))));
@@ -130,6 +131,29 @@ export function abaSala() {
     const si = el('select', {'aria-label': 'Indicador mensal'}, opcoes.map(([v, t]) => el('option', {value: v}, t))), fig = el('div', {class: 'sl-graf'}), pf = () => { limpar(fig); fig.append(barrasMes(meses, si.value, rotulo)); };
     si.addEventListener('change', pf); pf();
     return el('div', null, el('label', {class: 'rd-rot-sel'}, 'Indicador ', si), fig);
+  };
+  // Indicador unico que redesenha as barras mensais e a rosca; com mais de uma unidade, caixa para escolher a unidade
+  const painelInd = (lista, opcoes, ler, chave, campos, rotulo) => {
+    const ops = opcoes.filter(([k]) => lista.some(f => arr(ler(f)).some(x => num(x[k]))));
+    if (!ops.length) return el('p', {class: 'rd-peq'}, 'Sem valores para os indicadores desta seção.');
+    const si = el('select', {'aria-label': 'Indicador de ' + rotulo}, ops.map(([v, t]) => el('option', {value: v}, t)));
+    const su = lista.length > 1 ? el('select', {'aria-label': 'Unidade de ' + rotulo}, [el('option', {value: ''}, 'Todas as unidades')].concat(lista.map(f => el('option', {value: f.cnes}, (nomeEst(f.cnes) || 'Sem nome público') + ' (CNES ' + f.cnes + ')')))) : null;
+    const esq = el('div', {class: 'sl-graf'}), dir = el('div');
+    const pf = () => {
+      const un = su && su.value ? lista.filter(f => f.cnes === su.value) : lista, k = si.value, t = (ops.find(([v]) => v === k) || [])[1] || '';
+      const din = /valor/.test(k), fm = din ? brl : inteiro, fc = din ? brlc : inteiro;
+      const meses = agrupaMes(un, ler, chave, campos);
+      limpar(esq); limpar(dir);
+      if (!meses.length) { esq.append(el('p', {class: 'rd-peq'}, 'Sem meses na base.')); return; }
+      esq.append(barrasMes(meses, k, rotulo));
+      let fatias, sub;
+      if (un.length > 1) { fatias = topOutros(un.map(f => ({rot: nomeEst(f.cnes) || 'CNES ' + f.cnes, v: soma(ler(f), x => x[k])})), 5); sub = 'por estabelecimento'; }
+      else { fatias = meses.map(m => ({rot: String(m[chave]), v: num(m[k]) ? m[k] : 0})).filter(f => f.v > 0); sub = 'por mês'; }
+      const tot = fatias.reduce((a, f) => a + f.v, 0);
+      dir.append(subt(t + ': participação ' + sub, donut(fatias, fc(tot), t.toLowerCase(), fc, rotulo + ': ' + t + ' ' + sub)));
+    };
+    si.addEventListener('change', pf); if (su) su.addEventListener('change', pf); pf();
+    return el('div', null, el('div', {class: 'sl-ind'}, el('label', {class: 'rd-rot-sel'}, 'Indicador ', si), su ? el('label', {class: 'rd-rot-sel'}, 'Unidade ', su) : null), painel2(subt('Mês a mês', esq), dir));
   };
 
   function pintar() {
@@ -187,19 +211,29 @@ export function abaSala() {
     const busca = el('input', {type: 'search', class: 'rd-busca', placeholder: 'Buscar estabelecimento ou CNES', 'aria-label': 'Buscar estabelecimento ou CNES'}), tbRk = el('div');
     const pintaRk = () => { limpar(tbRk); const q = busca.value.trim().toLowerCase(); tbRk.append(tabela(['#', 'Estabelecimento', 'Valor aprovado (SIH + SIA)'], rk.map((f, i) => [i + 1, f]).filter(([, f]) => !q || (nomeEst(f.cnes) || '').toLowerCase().includes(q) || f.cnes.includes(q)).map(([i, f]) => [String(i), nome(f), brl(peso(f))]), [0, 2])); };
     busca.addEventListener('input', pintaRk); pintaRk();
+    const selRk = el('select', {'aria-label': 'Valor ou quantitativo'}, [['valor', 'Valor aprovado (SIH + SIA)'], ['aih', 'Quantitativo: AIH aprovadas'], ['sia', 'Quantitativo: procedimentos ambulatoriais aprovados']].map(([v, t]) => el('option', {value: v}, t))), gRk = el('div');
+    const pintaGRk = () => {
+      const m = selRk.value, medida = f => m === 'aih' ? soma(f.sih, x => x.aih) : m === 'sia' ? soma((f.sia || {}).por_mes, x => x.quantidade_aprovada) : peso(f);
+      const fm = m === 'valor' ? brlc : inteiro, ord = todos.filter(f => medida(f) > 0).sort((a, b) => medida(b) - medida(a));
+      limpar(gRk);
+      if (!ord.length) { gRk.append(el('p', {class: 'rd-peq'}, 'Sem dado para este indicador.')); return; }
+      const tot = ord.reduce((t, f) => t + medida(f), 0);
+      const fatias = m === 'valor' ? [{rot: 'Internações (SIH)', v: soma(sel, f => soma(f.sih, x => x.valor_total))}, {rot: 'Ambulatório (SIA)', v: soma(sel, f => soma((f.sia || {}).por_mes, x => x.valor_aprovado))}].filter(f => f.v > 0) : topOutros(ord.map(f => ({rot: nomeEst(f.cnes) || 'CNES ' + f.cnes, v: medida(f)})), 5);
+      gRk.append(painel2(subt('Dez maiores', barrasH(ord.slice(0, 10).map(f => ({nome: nomeEst(f.cnes) || 'Sem nome público', sub: 'CNES ' + f.cnes + ' · ' + tipoTxt(f.tipo_unidade), v: medida(f)})), fm)),
+        subt(m === 'valor' ? 'Composição do valor aprovado' : 'Participação por estabelecimento', donut(fatias, fm(tot), m === 'valor' ? 'valor aprovado' : 'quantidade', fm, 'Participação no indicador escolhido'))));
+    };
+    selRk.addEventListener('change', pintaGRk); pintaGRk();
     corpo.append(bloco('sl-ranking', 'Estabelecimentos públicos: valor aprovado', 'Soma do valor aprovado no SIH (internações) e no SIA (ambulatório). O gráfico de barras mostra os dez maiores e a rosca mostra de onde vem o valor.',
-      rk.length ? painel2(subt('Dez maiores por valor aprovado', barrasH(rk.slice(0, 10).map(f => ({nome: nomeEst(f.cnes) || 'Sem nome público', sub: 'CNES ' + f.cnes + ' · ' + tipoTxt(f.tipo_unidade), v: peso(f)})), brlc)),
-        subt('Composição do valor aprovado', donut([{rot: 'Internações (SIH)', v: soma(sel, f => soma(f.sih, x => x.valor_total))}, {rot: 'Ambulatório (SIA)', v: soma(sel, f => soma((f.sia || {}).por_mes, x => x.valor_aprovado))}].filter(f => f.v > 0), brlc(soma(sel, peso)), 'valor aprovado', brlc, 'Composição do valor aprovado entre internações e ambulatório')))
+      rk.length ? el('div', null, el('label', {class: 'rd-rot-sel'}, 'Mostrar ', selRk), gRk)
         : el('p', {class: 'rd-peq'}, 'Sem valor aprovado na base para os estabelecimentos de gestão pública.'),
-      tab('Ver todos em tabela, com busca', el('div', null, busca, tbRk)), fonte('SIH/SUS e SIA/SUS via DATASUS.')));
+            tab('Ver todos em tabela, com busca', el('div', null, busca, tbRk)), fonte('SIH/SUS e SIA/SUS via DATASUS.')));
 
     // 3. internacoes
     const hosp = sel.filter(f => arr(f.sih).length);
     const secI = bloco('sl-internacoes', 'Internações (SIH)', 'AIH aprovadas por mês e por estabelecimento. A rejeição vem do arquivo ER, em quantidade de AIH (base: AIH rejeitadas ÷ AIH aprovadas e rejeitadas). Valor rejeitado e não processadas ficam em branco, porque a fonte não traz R$.');
     if (hosp.length) {
-      secI.append(painel2(subt('AIH aprovadas e valor, mês a mês', comSeletor(mesesSih, [['aih', 'AIH aprovadas'], ['valor_total', 'Valor total']], 'Internações por mês')),
-        temRej && aih + rej > 0 ? subt('AIH aprovadas e rejeitadas', donut([{rot: 'Aprovadas', v: aih}, {rot: 'Rejeitadas', v: rej}].filter(f => f.v > 0), pct(rej / (aih + rej) * 100), 'de rejeição', inteiro, 'AIH aprovadas e rejeitadas'))
-          : subt('Valor das internações por estabelecimento', donut(topOutros(hosp.map(f => ({rot: nomeEst(f.cnes) || 'CNES ' + f.cnes, v: soma(f.sih, x => x.valor_total)})), 5), brlc(vsih), 'valor total SIH', brlc, 'Valor das internações por estabelecimento'))));
+      secI.append(painelInd(hosp, [['aih', 'AIH aprovadas'], ['valor_total', 'Valor total'], ['obitos', 'Óbitos'], ['dias_permanencia', 'Dias de permanência']], f => f.sih, 'competencia', ['aih', 'valor_total', 'obitos', 'dias_permanencia'], 'Internações por mês'));
+      if (temRej && aih + rej > 0) secI.append(subt('AIH aprovadas e rejeitadas', donut([{rot: 'Aprovadas', v: aih}, {rot: 'Rejeitadas', v: rej}].filter(f => f.v > 0), pct(rej / (aih + rej) * 100), 'de rejeição', inteiro, 'AIH aprovadas e rejeitadas')));
       if (hosp.length > 1) secI.append(subt('Média por AIH por estabelecimento', barrasH(hosp.filter(f => soma(f.sih, x => x.aih) > 0).map(f => ({nome: nomeEst(f.cnes) || 'Sem nome público', sub: 'CNES ' + f.cnes, v: soma(f.sih, x => x.valor_total) / soma(f.sih, x => x.aih)})).sort((a, b) => b.v - a.v), brl)));
       secI.append(tab('Ver em tabela', tabela(['Estabelecimento', 'AIH aprovadas', 'Valor total', 'Média por AIH', 'Óbitos', 'Permanência média (dias)', 'AIH rejeitadas', '% de rejeição'], hosp.map(f => { const s = f.sih, a = soma(s, x => x.aih), v = soma(s, x => x.valor_total), r = soma(s, x => x.rejeitadas), tem = arr(s).some(x => num(x.rejeitadas)); return [nome(f), inteiro(a), brl(v), media(v, a) == null ? 'sem dado' : brl(media(v, a)), inteiro(soma(s, x => x.obitos)), media(soma(s, x => x.dias_permanencia), a) == null ? 'sem dado' : decimal(media(soma(s, x => x.dias_permanencia), a), 1), tem ? inteiro(r) : 'sem dado', tem && a + r > 0 ? pct(r / (a + r) * 100) : 'sem dado']; }), [1, 2, 3, 4, 5, 6, 7])));
     } else secI.append(el('p', {class: 'rd-peq'}, 'Nenhum estabelecimento de gestão pública com internação (SIH) na base.'));
@@ -210,8 +244,7 @@ export function abaSala() {
     const amb = sel.filter(f => arr((f.sia || {}).por_mes).length), mesesSia = agrupaMes(sel, f => (f.sia || {}).por_mes, 'mes_processamento', ['quantidade_aprovada', 'valor_aprovado']);
     const secA = bloco('sl-ambulatorio', 'Ambulatório (SIA)', 'Produção ambulatorial aprovada por mês e por estabelecimento.');
     if (amb.length) {
-      secA.append(painel2(subt('Produção aprovada, mês a mês', comSeletor(mesesSia, [['valor_aprovado', 'Valor aprovado'], ['quantidade_aprovada', 'Quantidade aprovada']], 'Produção ambulatorial por mês')),
-        subt('Valor aprovado por estabelecimento', donut(topOutros(amb.map(f => ({rot: nomeEst(f.cnes) || 'CNES ' + f.cnes, v: soma(f.sia.por_mes, x => x.valor_aprovado)})), 5), brlc(vsia), 'valor aprovado SIA', brlc, 'Valor ambulatorial por estabelecimento'))));
+      secA.append(painelInd(amb, [['valor_aprovado', 'Valor aprovado'], ['quantidade_aprovada', 'Quantidade aprovada']], f => (f.sia || {}).por_mes, 'mes_processamento', ['quantidade_aprovada', 'valor_aprovado'], 'Produção ambulatorial por mês'));
       if (um && arr(um.sia.principais_procedimentos).length) secA.append(subt('Principais procedimentos (código SIGTAP), por valor aprovado', barrasH(um.sia.principais_procedimentos.map(x => ({nome: String(x.procedimento), sub: inteiro(x.quantidade_aprovada) + ' aprovados', v: x.valor_aprovado})), brlc)));
       secA.append(tab('Ver em tabela', tabela(['Estabelecimento', 'Quantidade aprovada', 'Valor aprovado', 'Competências'], amb.map(f => [nome(f), inteiro(soma(f.sia.por_mes, x => x.quantidade_aprovada)), brl(soma(f.sia.por_mes, x => x.valor_aprovado)), ate(f.sia.por_mes)]), [1, 2])));
     } else secA.append(el('p', {class: 'rd-peq'}, 'Nenhum estabelecimento de gestão pública com produção ambulatorial (SIA) na base.'));
@@ -222,8 +255,8 @@ export function abaSala() {
     const ci = sel.filter(f => arr(f.ciha).length), mesesCi = agrupaMes(sel, f => f.ciha, 'competencia', ['registros', 'quantidade_procedimentos']);
     const secC = bloco('sl-ciha', 'CIHA (Comunicação de Internação Hospitalar e Ambulatorial)', 'Registros de estabelecimentos que não faturam pelo SIH.');
     if (ci.length) {
-      secC.append(painel2(subt('Registros por mês', comSeletor(mesesCi, [['registros', 'Registros'], ['quantidade_procedimentos', 'Procedimentos']], 'CIHA por mês')),
-        subt('Registros por estabelecimento', barrasH(ci.map(f => ({nome: nomeEst(f.cnes) || 'Sem nome público', sub: 'CNES ' + f.cnes, v: soma(f.ciha, x => x.registros)})).sort((a, b) => b.v - a.v), inteiro))));
+      secC.append(painelInd(ci, [['registros', 'Registros'], ['quantidade_procedimentos', 'Procedimentos'], ['dias_permanencia', 'Dias de permanência'], ['obitos', 'Óbitos']], f => f.ciha, 'competencia', ['registros', 'quantidade_procedimentos', 'dias_permanencia', 'obitos'], 'CIHA por mês'));
+      secC.append(subt('Registros por estabelecimento', barrasH(ci.map(f => ({nome: nomeEst(f.cnes) || 'Sem nome público', sub: 'CNES ' + f.cnes, v: soma(f.ciha, x => x.registros)})).sort((a, b) => b.v - a.v), inteiro)));
       secC.append(tab('Ver em tabela', tabela(['Estabelecimento', 'Registros', 'Procedimentos', 'Dias de permanência', 'Óbitos', 'Competências'], ci.map(f => [nome(f), inteiro(soma(f.ciha, x => x.registros)), inteiro(soma(f.ciha, x => x.quantidade_procedimentos)), inteiro(soma(f.ciha, x => x.dias_permanencia)), inteiro(soma(f.ciha, x => x.obitos)), ate(f.ciha)]), [1, 2, 3, 4])));
     } else secC.append(el('p', {class: 'rd-peq'}, 'Nenhum estabelecimento de gestão pública com CIHA na base. Isso é esperado quando todos faturam pelo SIH.'));
     secC.append(fonte('CIHA, via DATASUS.'));
@@ -237,6 +270,19 @@ export function abaSala() {
       secP.append(painel2(um && arr(um.profissionais.principais_cbo).length ? subt('Principais CBO (ocupações), em vínculos', barrasH(um.profissionais.principais_cbo.map(x => ({nome: 'CBO ' + x.cbo, v: x.vinculos})), inteiro))
         : subt('Vínculos por estabelecimento', barrasH(pr.map(f => ({nome: nomeEst(f.cnes) || 'Sem nome público', sub: 'CNES ' + f.cnes, v: f.profissionais.vinculos || 0})).sort((a, b) => b.v - a.v).slice(0, 10), inteiro)),
         subt('Carga horária semanal', donut([{rot: 'Ambulatoriais', v: ha}, {rot: 'Hospitalares', v: hh}, {rot: 'Outras', v: ho}].filter(f => f.v > 0), inteiro(ha + hh + ho), 'horas por semana', inteiro, 'Carga horária semanal por tipo'))));
+      const cboMap = {};
+      pr.forEach(f => arr(arr(f.profissionais.cbo_todos).length ? f.profissionais.cbo_todos : f.profissionais.principais_cbo).forEach(c => { cboMap[c.cbo] = (cboMap[c.cbo] || 0) + (num(c.vinculos) ? c.vinculos : 0); }));
+      const cboL = Object.entries(cboMap).map(([c, v]) => ({cbo: c, v})).sort((a, b) => b.v - a.v), somaCbo = cboL.reduce((t, x) => t + x.v, 0), totV = soma(pr, f => f.profissionais.vinculos);
+      const completo = pr.every(f => arr(f.profissionais.cbo_todos).length), dsc = c => (E.cboDesc && E.cboDesc[c]) || '[PREENCHER: descrição na tabela CBO oficial]';
+      if (cboL.length) {
+        secP.append(subt('CBO (ocupações) em vínculos: ' + (um ? rotu(um) : 'estabelecimentos públicos'), painel2(
+          barrasH(cboL.slice(0, 12).map(x => ({nome: 'CBO ' + x.cbo, sub: dsc(x.cbo), v: x.v})), inteiro),
+          donut(topOutros(cboL.map(x => ({rot: 'CBO ' + x.cbo, v: x.v})), 6), inteiro(somaCbo), 'vínculos por CBO', inteiro, 'Vínculos por CBO'))));
+        secP.append(cartao('CBO igual ao quantitativo de profissionais', 'A soma dos vínculos de todos os CBO deve fechar com o total de vínculos do CNES.',
+          el('div', {class: 'rd-kpis'}, kpi('pessoas', 'azul', 'Vínculos somados por CBO', inteiro(somaCbo), inteiro(cboL.length) + ' CBO'), kpi('pessoas', 'azul', 'Total de vínculos (CNES)', inteiro(totV)),
+            kpi('grafico', completo && somaCbo === totV ? 'verde' : 'verm', 'Diferença', inteiro(totV - somaCbo), completo ? (somaCbo === totV ? 'A soma dos CBO fecha com o total.' : 'Conferir a coleta.') : 'Lista parcial (8 maiores por estabelecimento). Rode o robô atualizado para trazer todos os CBO.'))));
+      }
+      secP.append(tab('Lotação: vínculos e principais CBO por estabelecimento', tabela(['Estabelecimento (onde está lotado)', 'Vínculos', 'Principais CBO (vínculos)'], pr.map(f => [nome(f), inteiro(f.profissionais.vinculos), arr(f.profissionais.principais_cbo).slice(0, 3).map(c => 'CBO ' + c.cbo + ' (' + inteiro(c.vinculos) + ')').join(', ') || 'sem dado']), [1])));
       secP.append(tab('Ver em tabela', tabela(['Estabelecimento', 'Vínculos', 'Horas ambulatoriais', 'Horas hospitalares', 'Outras horas', 'Competência'], pr.map(f => { const q = f.profissionais; return [nome(f), inteiro(q.vinculos), inteiro(q.horas_ambulatoriais), inteiro(q.horas_hospitalares), inteiro(q.horas_outras), String(q.competencia || '').replace(/^(\d{4})(\d{2})$/, '$2/$1')]; }), [1, 2, 3, 4])));
     } else secP.append(el('p', {class: 'rd-peq'}, 'Nenhum estabelecimento de gestão pública com profissionais na base.'));
     secP.append(fonte('CNES, profissionais (arquivo PF), via DATASUS.'));

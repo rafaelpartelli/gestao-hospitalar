@@ -69,9 +69,11 @@ def montar(banco, cod):
             comp = _comp_pf(con, c6)
             if comp:
                 for c, n, a, h, o in con.execute("SELECT cnes, SUM(n_linhas), SUM(hora_amb), SUM(horahosp), SUM(horaoutr) FROM pf WHERE codufmun=? AND competen=? GROUP BY cnes", (c6, comp)):
-                    ficha(c)["profissionais"] = {"competencia": comp, "vinculos": n, "horas_ambulatoriais": a, "horas_hospitalares": h, "horas_outras": o, "principais_cbo": []}
+                    ficha(c)["profissionais"] = {"competencia": comp, "vinculos": n, "horas_ambulatoriais": a, "horas_hospitalares": h, "horas_outras": o, "principais_cbo": [], "cbo_todos": []}
                 for c, b, n, a, h, o in con.execute("SELECT cnes, cbo, SUM(n_linhas), SUM(hora_amb), SUM(horahosp), SUM(horaoutr) FROM pf WHERE codufmun=? AND competen=? GROUP BY cnes, cbo ORDER BY cnes, SUM(n_linhas) DESC", (c6, comp)):
                     p = ficha(c)["profissionais"]
+                    if p:
+                        p["cbo_todos"].append({"cbo": b, "vinculos": n})
                     if p and len(p["principais_cbo"]) < TOP_CBO:
                         p["principais_cbo"].append({"cbo": b, "vinculos": n, "horas_ambulatoriais": a, "horas_hospitalares": h, "horas_outras": o})
         if _tem(con, "er") and e:

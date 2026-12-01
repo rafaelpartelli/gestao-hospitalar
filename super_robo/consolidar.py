@@ -23,6 +23,7 @@ import cnes_secoes as S
 import hospitais as HOSP
 import exportar_site as SITE
 import estabelecimentos as ESTAB
+import extras as EXTRAS
 
 _TAB = []
 
@@ -267,7 +268,7 @@ def montar(cfg, m, terr):
             "habilitacoes": S.lista_hab(BANCO, cod[:6], "hb", "HB", "habilitacao cadastrada", tabelas_cnes(), S.desc_habilitacao),
             "leitos_por_tipo": S.leitos_por_tipo(BANCO, cod[:6], tabelas_cnes()),
             "equipamentos_cadastro": S.equipamentos(BANCO, cod[:6], tabelas_cnes()),
-            "profissionais_cadastro": S.profissionais(BANCO, cod[:6]),
+            "profissionais_cadastro": S.profissionais(BANCO, cod[:6], tabelas_cnes()),
             "servicos_especializados": S.servicos(BANCO, cod[:6], tabelas_cnes()),
             "equipes_cadastro": S.equipes(BANCO, cod[:6], tabelas_cnes()),
             "incentivos": S.lista_hab(BANCO, cod[:6], "inc", "IN", "incentivo cadastrado", tabelas_cnes(), S.desc_incentivo),
@@ -303,6 +304,20 @@ def main(argv):
         if alvo and m["cod"] != alvo:
             continue
         d = montar(cfg, m, terr)
+        if "--sem-rede" not in argv:  # Wikipedia e DigiSUS (fontes publicas); falha vira [PREENCHER], nunca dado inventado
+            # Atualizacao a cada 15 dias: reaproveita a coleta anterior enquanto estiver recente (use --forcar-externos para refazer)
+            ant = {}
+            try:
+                with open(os.path.join(SAIDA, f"{m['cod']}.json"), encoding="utf-8") as a_:
+                    ant = (json.load(a_).get("secoes") or {})
+            except Exception:
+                ant = {}
+            for chave, fazer in (("instrumentos_gestao", lambda: EXTRAS.instrumentos(m["cod"], cfg.get("uf", "ES"), d["gerado_em"])),
+                                 ("identificacao", lambda: EXTRAS.identificacao_wikipedia(m["nome"], agora=d["gerado_em"]))):
+                if "--forcar-externos" not in argv and EXTRAS.recente(ant.get(chave), d["gerado_em"]):
+                    d["secoes"][chave] = ant[chave]
+                else:
+                    d["secoes"][chave] = fazer()
         with open(os.path.join(SAIDA, f"{m['cod']}.json"), "w", encoding="utf-8") as a:
             json.dump(d, a, ensure_ascii=False, indent=1)
         indice.append({"cod": m["cod"], "nome": m["nome"], "pendencias": len(d["pendencias"]), "gerado_em": d["gerado_em"]})

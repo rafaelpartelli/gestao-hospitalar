@@ -79,7 +79,7 @@ class Dossie(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         prepara()
-        C.main([])
+        C.main(["--sem-rede"])
         cls.d = json.load(open(os.path.join(C.SAIDA, f"{MONT}.json")))
 
     def test_municipio_e_populacao(self):

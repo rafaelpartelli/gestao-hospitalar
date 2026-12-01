@@ -186,3 +186,5 @@
 .rede.sala .rd-rosca-t{font-size:6.5px}
 .rede.sala .rd-rot-sel{flex-wrap:wrap}
 .rede.sala .rd-rot-sel select{flex:1 1 140px;min-width:0}
+.rede.sala .sl-ind{display:flex;flex-wrap:wrap;gap:8px 16px;margin:0 0 10px}
+.rede.sala .sl-ind .rd-rot-sel{flex:1 1 220px;max-width:420px;margin:0}

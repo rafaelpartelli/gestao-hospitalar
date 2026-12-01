@@ -22,7 +22,7 @@ def _gravar(pasta, nome, obj):
     return True
 
 
-SECOES_SITE = {"producao": "producao", "cnes": "cnes", "financeiro": "financeiro", "recursos": "recursos", "territorio": "territorio_saude", "estab": "estabelecimentos_producao"}
+SECOES_SITE = {"producao": "producao", "cnes": "cnes", "financeiro": "financeiro", "recursos": "recursos", "territorio": "territorio_saude", "estab": "estabelecimentos_producao", "instrumentos": "instrumentos_gestao", "ident": "identificacao"}
 
 
 def exportar(dossie, saida):

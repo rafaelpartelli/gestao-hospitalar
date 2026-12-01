@@ -22,8 +22,8 @@ async function preencher(api) {
   const S = api.S(), m = S.mun;
   if (!m || !/^\d{7}$/.test(String(m.id))) { return { msg: '' }; }
   const cod = String(m.id);
-  const [estab, nomes, cnes, rec, terr, prod] = await Promise.all([get(`rede_${cod}_estab.json`), get('rede_nomes_cnes.json'), get(`rede_${cod}_cnes.json`), get(`rede_${cod}_recursos.json`), get(`rede_${cod}_territorio.json`), get(`rede_${cod}_producao.json`)]);
-  if (!estab && !cnes && !rec && !terr && !prod) return { msg: 'Este município ainda não está na lista do robô (hoje: municípios piloto do ES). Preencha as etapas manualmente, com fonte e data.' };
+  const [estab, nomes, cnes, rec, terr, prod, ident, instr] = await Promise.all([get(`rede_${cod}_estab.json`), get('rede_nomes_cnes.json'), get(`rede_${cod}_cnes.json`), get(`rede_${cod}_recursos.json`), get(`rede_${cod}_territorio.json`), get(`rede_${cod}_producao.json`), get(`rede_${cod}_ident.json`), get(`rede_${cod}_instrumentos.json`)]);
+  if (!estab && !cnes && !rec && !terr && !prod && !ident && !instr) return { msg: 'Este município ainda não está na lista do robô (hoje: municípios piloto do ES). Preencha as etapas manualmente, com fonte e data.' };
   const nome = (nomes && nomes.nomes) || {};
   const coleta = dia((estab || cnes || rec || prod || {}).gerado_em) || api.hoje();
   const ctx = { fonte: '', coleta: coleta, resp: ROBO };
@@ -38,6 +38,23 @@ async function preencher(api) {
     if (!S.unidades.some(u => u.cnes === e.cnes)) { S.unidades.push({ cnes: e.cnes, tipo: tipoUn(e.tipo_unidade), desc: ehNome(nome[e.cnes]) ? String(nome[e.cnes]).slice(0, 80) : '', _auto: cod }); nUn++; }
     else { const u = S.unidades.find(x => x.cnes === e.cnes); if (u._auto && !u.desc && ehNome(nome[e.cnes])) u.desc = String(nome[e.cnes]).slice(0, 80); }
   });
+
+  // etapa 1: resumo do municipio (Wikipedia, texto livre CC BY-SA 4.0, nao oficial). Nao sobrescreve texto digitado pelo gestor.
+  const idt = ident && ident.secao;
+  if (idt && typeof idt.texto === 'string' && idt.texto && (!S.ident.resumo || S.ident._autoResumo === cod)) {
+    const nota = ' (Fonte: Wikipédia, ' + String(idt.licenca || 'CC BY-SA 4.0') + ', ' + String(idt.link || '') + ', coletado em ' + (dia(idt.coletado_em) || coleta) + '. Texto não oficial: conferir com o IBGE.)';
+    S.ident.resumo = (idt.texto.slice(0, Math.max(0, 1200 - nota.length)) + nota).slice(0, 1200); S.ident._autoResumo = cod;
+  }
+
+  // etapa 2: instrumentos de gestao (DigiSUS, acesso publico). Somente o que o DigiSUS publica; sem meta.
+  const IN = t => { t = String(t || ''); const q = /([123])\s*[ºo°]?\s*quadrimestre/i.exec(t); const r2 = /([123])\s*[ºo°]\s*RDQA/i.exec(t) || q; if (/RDQA|quadrimestral/i.test(t)) return r2 ? 'RDQA ' + r2[1] + 'º quadrimestre' : ''; if (/relat[óo]rio anual|RAG/i.test(t)) return 'RAG (Relatório Anual de Gestão)'; if (/programa[çc][ãa]o anual|\bPAS\b/i.test(t)) return 'Programação Anual de Saúde'; if (/plano (municipal|estadual)? ?de sa[úu]de|\bPMS\b|\bPES\b/i.test(t)) return 'Plano de Saúde'; return ''; };
+  const ST = t => /aprovad/i.test(String(t || '')) ? 'Aprovado pelo Conselho' : /elabora/i.test(String(t || '')) ? 'Em elaboração' : /avaliad/i.test(String(t || '')) ? 'Elaborado' : 'A verificar';
+  const ins = instr && instr.secao; let nIns = 0;
+  arr(ins && ins.fases).slice(0, 1).forEach(f => arr(f.projetos).forEach(p => {
+    const nome2 = IN(p.instrumento); if (!nome2 || !arr(p.documentos).length) return;
+    const doc = arr(p.documentos)[0];
+    add('2.instr', { instrumento: nome2, periodo: /^Plano/.test(nome2) ? String(f.periodo || '') : String(p.ano || ''), status: ST(p.situacao), link: doc && /^https:\/\/digisusgmp\.saude\.gov\.br\//.test(String(doc.link)) ? doc.link : '', meta: '', metaFonte: '', metaAno: '', analise: '', resp: ROBO, fonte: 'DigiSUS (acesso público)', coleta: coleta }); nIns++;
+  }));
 
   // etapa 1: IDHM (Atlas, via IBGE Cidades), so se a API confirmar o nome do indicador
   try {
@@ -56,9 +73,9 @@ async function preencher(api) {
     arr(e.sia && e.sia.por_mes).forEach(x => add('3.amb', Object.assign({ unidade: e.cnes, comp: x.mes_processamento, qtd: num(x.quantidade_aprovada), val: num(x.valor_aprovado), obs: 'Somente produção aprovada (quantidade aprovada).' }, ctx, { fonte: 'SIA/SUS (DATASUS)' })));
     arr(e.ciha).forEach(x => add('3.ciha', Object.assign({ unidade: e.cnes, comp: x.competencia, qtd: num(x.registros), obs: 'CIHA, sem valor financeiro.' }, ctx, { fonte: 'CIHA (DATASUS)' })));
     const p = e.profissionais;
-    if (p) arr(p.principais_cbo).forEach(c => {
+    if (p) arr(arr(p.cbo_todos).length ? p.cbo_todos : p.principais_cbo).forEach(c => {
       const h = (Number(c.horas_ambulatoriais) || 0) + (Number(c.horas_hospitalares) || 0) + (Number(c.horas_outras) || 0);
-      if (/^\d{6}$/.test(String(c.cbo))) add('4.prof', Object.assign({ unidade: e.cnes, comp: comp6(p.competencia), cbo: String(c.cbo), qtd: num(c.vinculos), ch: c.vinculos ? Math.round(h / c.vinculos * 10) / 10 : '', vinculo: '', lotacao: '', obs: 'Vínculos do CNES (não é número de pessoas). Carga horária é a média por vínculo. Vínculo e lotação: lançar.' }, ctx, { fonte: 'CNES' }));
+      if (/^\d{6}$/.test(String(c.cbo))) add('4.prof', Object.assign({ unidade: e.cnes, comp: comp6(p.competencia), cbo: String(c.cbo), qtd: num(c.vinculos), ch: c.vinculos && h ? Math.round(h / c.vinculos * 10) / 10 : '', vinculo: '', lotacao: '', obs: 'Vínculos do CNES (não é número de pessoas). Carga horária é a média por vínculo. Vínculo e lotação: lançar.' }, ctx, { fonte: 'CNES' }));
     });
   });
 
@@ -90,7 +107,7 @@ async function preencher(api) {
   }
 
   // troca os automaticos antigos do municipio pelos novos; os manuais ficam
-  ['3.hosp', '3.amb', '3.ciha', '4.prof', '5.em', '6.prog', '7.eq', '8.vig'].forEach(k => {
+  ['2.instr', '3.hosp', '3.amb', '3.ciha', '4.prof', '5.em', '6.prog', '7.eq', '8.vig'].forEach(k => {
     const antigos = arr(S.dados[k]).filter(e => !(e._auto === cod));
     S.dados[k] = antigos.concat(novos[k] || []);
   });
