@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-01T13:22:26-03:00",
+ "gerado_em": "2026-12-01T13:33:12-03:00",
  "municipio": {
   "cod": "3203908",
   "nome": "Nova Venécia"
@@ -8,7 +8,7 @@
   "fonte": "SIH, SIA (aprovado), CIHA e CNES PF, agregados por CNES na base local",
   "regiao_saude": {
    "codigo": "004",
-   "nome": "Região Sul",
+   "nome": null,
    "competencia": "202610",
    "fonte": "CNES (DATASUS), campo REGSAUDE"
   },
