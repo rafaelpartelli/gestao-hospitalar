@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-01T11:15:36-03:00",
+ "gerado_em": "2026-12-01T13:22:22-03:00",
  "municipio": {
   "cod": "3203320",
   "nome": "Marataízes",
@@ -7,11 +7,10 @@
    "valor": 45953,
    "fonte": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/entes",
    "coletado_em": "2026-11-04T11:54:18-03:00",
-   "defasagem_dias": 26
+   "defasagem_dias": 27
   }
  },
  "pendencias": [
-  "cnes.leitos.valores: [PREENCHER: municipio sem registro em leitos.json]",
-  "cnes.profissionais_cadastro.descricao_cbo: [PREENCHER: descricao das ocupacoes (tabela CBO nao carregada em tabelas_cnes.json, chave cbo)]"
+  "cnes.leitos.valores: [PREENCHER: municipio sem registro em leitos.json]"
  ]
 }
