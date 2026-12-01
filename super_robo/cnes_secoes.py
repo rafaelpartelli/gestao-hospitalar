@@ -219,7 +219,7 @@ def equipamentos(banco, c6, tab):
         con.close()
 
 
-def profissionais(banco, c6):
+def profissionais(banco, c6, tab=None):
     """Vinculos profissionais e horas por CBO e por CNES. Um profissional com mais de um vinculo conta mais de uma vez."""
     con = _abrir(banco)
     if con is None:
@@ -239,10 +239,24 @@ def profissionais(banco, c6):
                    "GROUP BY cbo ORDER BY SUM(n_linhas) DESC LIMIT ?", (c6, comp, TOP_CBO))]
         por_cnes = [{"cnes": c, "vinculos": n} for c, n in con.execute(
             "SELECT cnes, SUM(n_linhas) FROM pf WHERE codufmun=? AND competen=? GROUP BY cnes ORDER BY SUM(n_linhas) DESC LIMIT ?", (c6, comp, TOP_CNES))]
-        return {**base, "vinculos": tot[0], "horas_ambulatoriais": tot[1], "horas_hospitalares": tot[2], "horas_outras": tot[3], "estabelecimentos": tot[4],
-                "principais_cbo": cbo, "principais_estabelecimentos": por_cnes,
-                "obs": "Contagem de vinculos, nao de pessoas. Sem qualquer dado de identificacao dos profissionais.",
-                "descricao_cbo": pend("descricao das ocupacoes (tabela CBO nao carregada)")}
+        # Todos os CBO do municipio (a soma fecha com o total de vinculos) e lotacao: CBO por CNES, somente agregados.
+        cbo_tab = _T(tab).get("cbo") if tab else None
+        desc = {}
+        todos = []
+        for c, n in con.execute("SELECT cbo, SUM(n_linhas) FROM pf WHERE codufmun=? AND competen=? GROUP BY cbo ORDER BY SUM(n_linhas) DESC, cbo", (c6, comp)):
+            todos.append({"cbo": c, "vinculos": n})
+            d = _buscar(cbo_tab, c) if cbo_tab else ""
+            if d:
+                desc[c] = d
+        lotacao = {}
+        for cn, c, n in con.execute("SELECT cnes, cbo, SUM(n_linhas) FROM pf WHERE codufmun=? AND competen=? GROUP BY cnes, cbo ORDER BY cnes, SUM(n_linhas) DESC, cbo", (c6, comp)):
+            lotacao.setdefault(cn, []).append({"cbo": c, "vinculos": n})
+        out = {**base, "vinculos": tot[0], "horas_ambulatoriais": tot[1], "horas_hospitalares": tot[2], "horas_outras": tot[3], "estabelecimentos": tot[4],
+               "principais_cbo": cbo, "principais_estabelecimentos": por_cnes,
+               "cbo_todos": todos, "soma_cbo_todos": sum(x["vinculos"] or 0 for x in todos), "cbo_por_cnes": lotacao,
+               "obs": "Contagem de vinculos, nao de pessoas. Sem qualquer dado de identificacao dos profissionais."}
+        out["descricao_cbo"] = desc if desc else pend("descricao das ocupacoes (tabela CBO nao carregada em tabelas_cnes.json, chave cbo)")
+        return out
     finally:
         con.close()
 
@@ -327,7 +341,9 @@ def estabelecimentos(banco, c6, tab):
                          "urgencia": d["urgemerg"], "atendimento_ambulatorial": d["atendamb"], "centro_cirurgico": d["centrcir"],
                          "centro_obstetrico": d["centrobs"], "centro_neonatal": d["centrneo"], "atendimento_hospitalar": d["atendhos"],
                          "acreditacao": d["av_acred"], "classe_avaliacao": d["clasaval"], "instalacoes": instal})
-        out = {**base, "total": total, "por_tipo_unidade": por_tipo, "vinculo_sus_codigos": vinc, "com_leito_cadastrado": hosp,
+        lista = [{"cnes": c, "tipo_unidade": t, "natureza": nt, "natureza_juridica": nj, "esfera": ea, "vinculo_sus": vs} for c, t, nt, nj, ea, vs in con.execute(
+            "SELECT cnes, MAX(tp_unid), MAX(natureza), MAX(nat_jur), MAX(esfera_a), MAX(vinc_sus) FROM st WHERE codufmun=? AND competen=? GROUP BY cnes ORDER BY cnes", (c6, comp))]
+        out = {**base, "total": total, "por_tipo_unidade": por_tipo, "lista_estabelecimentos": lista, "vinculo_sus_codigos": vinc, "com_leito_cadastrado": hosp,
                "obs": "Tipo de unidade, natureza e indicadores em codigo do CNES (S e N, 1 e 0 como vieram do arquivo). Sem CNPJ, endereco, banco, alvara ou contrato."}
         return out
     finally:
