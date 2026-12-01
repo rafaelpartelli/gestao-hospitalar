@@ -1,12 +1,12 @@
 {
- "gerado_em": "2026-11-30T21:21:04-03:00",
+ "gerado_em": "2026-12-01T02:34:56-03:00",
  "regra": "Status calculado pelo robo a cada rodada. Ativa so com coleta registrada dentro do prazo.",
  "resumo": {
   "Ativa": 21,
   "Em teste": 0,
-  "Manual": 6,
+  "Manual": 5,
   "Bloqueada": 3,
-  "A confirmar": 3,
+  "A confirmar": 4,
   "Descartada": 2
  },
  "fontes": [
@@ -30,7 +30,7 @@
    "limite": "",
    "status": "Ativa",
    "ultimo_teste": "2026-11-23T23:06:11-03:00",
-   "resultado": "Coleta automatica de 23/11/2026, 6 dia(s) atras (prazo 45 dias)."
+   "resultado": "Coleta automatica de 23/11/2026, 7 dia(s) atras (prazo 45 dias)."
   },
   {
    "id": "ciha",
@@ -63,7 +63,7 @@
    "limite": "",
    "status": "Ativa",
    "ultimo_teste": "2026-11-18T22:14:20-03:00",
-   "resultado": "Coleta automatica de 18/11/2026, 11 dia(s) atras (prazo 45 dias)."
+   "resultado": "Coleta automatica de 18/11/2026, 12 dia(s) atras (prazo 45 dias)."
   },
   {
    "id": "cnes_rede",
@@ -127,9 +127,9 @@
    "uso": "Conferencia e validacao",
    "coletor": "sem coletor automatico",
    "limite": "Sem API direta",
-   "status": "Manual",
-   "ultimo_teste": "2026-11-30T21:20:50-03:00",
-   "resultado": "Pagina responde (HTTP 200). Sem coletor automatico, lancamento manual."
+   "status": "A confirmar",
+   "ultimo_teste": "2026-12-01T02:34:35-03:00",
+   "resultado": "Sem resposta no teste (robots.txt: URLError)."
   },
   {
    "id": "sigtap",
@@ -139,7 +139,7 @@
    "coletor": "sem coletor automatico",
    "limite": "Atualizacao mensal por competencia",
    "status": "A confirmar",
-   "ultimo_teste": "2026-11-30T21:20:59-03:00",
+   "ultimo_teste": "2026-12-01T02:34:55-03:00",
    "resultado": "Sem resposta no teste (robots.txt: URLError)."
   },
   {
@@ -183,7 +183,7 @@
    "coletor": "sem coletor automatico",
    "limite": "Endpoint por conjunto a confirmar",
    "status": "Manual",
-   "ultimo_teste": "2026-11-30T21:21:03-03:00",
+   "ultimo_teste": "2026-12-01T02:34:55-03:00",
    "resultado": "Pagina responde (HTTP 200). Sem coletor automatico, lancamento manual."
   },
   {
@@ -282,7 +282,7 @@
    "coletor": "sem coletor automatico",
    "limite": "",
    "status": "A confirmar",
-   "ultimo_teste": "2026-11-30T21:21:04-03:00",
+   "ultimo_teste": "2026-12-01T02:34:56-03:00",
    "resultado": "Sem resposta no teste (robots.txt: URLError)."
   },
   {
@@ -293,8 +293,8 @@
    "coletor": "sem coletor automatico",
    "limite": "Endpoint por consulta a confirmar",
    "status": "A confirmar",
-   "ultimo_teste": "2026-11-30T21:21:04-03:00",
-   "resultado": "Sem resposta no teste (ConnectionResetError)."
+   "ultimo_teste": "2026-12-01T02:34:56-03:00",
+   "resultado": "Sem resposta no teste (robots.txt: ConnectionResetError)."
   },
   {
    "id": "ans",

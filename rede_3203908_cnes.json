@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-29T22:43:43-03:00",
+ "gerado_em": "2026-11-30T21:50:44-03:00",
  "municipio": {
   "cod": "3203908",
   "nome": "Nova Venécia"
@@ -7,8 +7,8 @@
  "secao": {
   "leitos": {
    "fonte": "CNES, Leitos SUS (Dados Abertos do SUS, Ministério da Saúde)",
-   "coletado_em": "2026-11-23T22:10:41-03:00",
-   "defasagem_dias": 6,
+   "coletado_em": "2026-11-30T04:11:33-03:00",
+   "defasagem_dias": 0,
    "competencia": "202610",
    "valores": {
     "EST": 1,
@@ -23,8 +23,8 @@
   },
   "equipes": {
    "fonte": "CNES, arquivos EP do FTP do DATASUS (Ministério da Saúde)",
-   "coletado_em": "2026-11-23T22:10:52-03:00",
-   "defasagem_dias": 6,
+   "coletado_em": "2026-11-30T04:12:46-03:00",
+   "defasagem_dias": 0,
    "competencia": "2610",
    "valores": {
     "71": 16,
@@ -41,9 +41,9 @@
   },
   "equipamentos": {
    "fonte": "CNES, arquivos EQ do FTP do DATASUS (Ministério da Saúde)",
-   "coletado_em": "2026-11-09T10:55:50-03:00",
-   "defasagem_dias": 20,
-   "competencia": "2609",
+   "coletado_em": "2026-11-30T04:14:11-03:00",
+   "defasagem_dias": 0,
+   "competencia": "2610",
    "valores": {
     "4": [
      20,
@@ -51,9 +51,9 @@
      11
     ],
     "7": [
-     138,
-     111,
-     63
+     139,
+     112,
+     64
     ],
     "1": [
      75,
@@ -70,20 +70,20 @@
      6,
      3
     ],
-    "8": [
-     13,
-     13,
-     8
-    ],
     "3": [
      31,
      31,
      27
     ],
+    "8": [
+     13,
+     13,
+     8
+    ],
     "6": [
-     23,
-     21,
-     2
+     33,
+     31,
+     12
     ],
     "9": [
      1,
@@ -109,8 +109,8 @@
   },
   "profissionais": {
    "fonte": "CNES, arquivos PF do FTP do DATASUS (Ministério da Saúde)",
-   "coletado_em": "2026-11-23T22:15:19-03:00",
-   "defasagem_dias": 6,
+   "coletado_em": "2026-11-30T04:18:36-03:00",
+   "defasagem_dias": 0,
    "competencia": "2610",
    "valores": {
     "Médicos": [
@@ -203,8 +203,8 @@
   },
   "rede": {
    "fonte": "CNES, Dados Abertos do SUS (Ministerio da Saude)",
-   "coletado_em": "2026-11-23T22:10:38-03:00",
-   "defasagem_dias": 6,
+   "coletado_em": "2026-11-30T04:11:31-03:00",
+   "defasagem_dias": 0,
    "valores": {
     "total": 159,
     "ativos": 146,

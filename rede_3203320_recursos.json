@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-29T22:43:37-03:00",
+ "gerado_em": "2026-11-30T21:50:41-03:00",
  "municipio": {
   "cod": "3203320",
   "nome": "Marataízes"
@@ -7,7 +7,7 @@
  "secao": {
   "fns_investsus": {
    "fonte": "Radar de Recursos (partelli.pro), dados do InvestSUS/FNS",
-   "coletado_em": "2026-11-29T03:12:08-03:00",
+   "coletado_em": "2026-11-30T03:53:44-03:00",
    "defasagem_dias": 0,
    "valores": {
     "fb": 18906189,
@@ -64,7 +64,7 @@
     "REESTRUTURAÇÃO DOS SERVIÇOS EM SAÚDE - FUNDO RIO DOCE"
    ],
    "meta": {
-    "extracao": "28/11/2026 16:04",
+    "extracao": "29/11/2026 22:51",
     "saldoData": "30/09/2026",
     "anoFaf": 2026,
     "anoEm": 2026
@@ -72,7 +72,7 @@
   },
   "transferencias_uniao_saude": {
    "fonte": "Portal da Transparência da União, transferências, função Saúde (código 10)",
-   "coletado_em": "2026-11-29T03:12:37-03:00",
+   "coletado_em": "2026-11-30T03:54:16-03:00",
    "defasagem_dias": 0,
    "meses": [
     "202608",
@@ -89,8 +89,8 @@
    "fonte": "Radar de Recursos (partelli.pro/fundo), a partir dos Paineis InvestSUS/FNS",
    "status_fonte": "Em teste",
    "ano_da_proposta": 2026,
-   "extracao_investsus": "28/11/2026 16:04",
-   "coletado_em": "2026-11-29T03:12:08-03:00",
+   "extracao_investsus": "29/11/2026 22:51",
+   "coletado_em": "2026-11-30T03:53:44-03:00",
    "defasagem_dias": 0,
    "propostas": 9,
    "proposto_rs": 9334872,

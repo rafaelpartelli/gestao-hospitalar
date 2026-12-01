@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-29T22:43:37-03:00",
+ "gerado_em": "2026-11-30T21:50:41-03:00",
  "municipio": {
   "cod": "3203320",
   "nome": "Marataízes"
@@ -7,15 +7,15 @@
  "secao": {
   "leitos": {
    "fonte": "CNES, Leitos SUS (Dados Abertos do SUS, Ministério da Saúde)",
-   "coletado_em": "2026-11-23T22:10:41-03:00",
-   "defasagem_dias": 6,
+   "coletado_em": "2026-11-30T04:11:33-03:00",
+   "defasagem_dias": 0,
    "competencia": "202610",
    "valores": "[PREENCHER: municipio sem registro em leitos.json]"
   },
   "equipes": {
    "fonte": "CNES, arquivos EP do FTP do DATASUS (Ministério da Saúde)",
-   "coletado_em": "2026-11-23T22:10:52-03:00",
-   "defasagem_dias": 6,
+   "coletado_em": "2026-11-30T04:12:46-03:00",
+   "defasagem_dias": 0,
    "competencia": "2610",
    "valores": {
     "70": 18,
@@ -32,24 +32,19 @@
   },
   "equipamentos": {
    "fonte": "CNES, arquivos EQ do FTP do DATASUS (Ministério da Saúde)",
-   "coletado_em": "2026-11-09T10:55:50-03:00",
-   "defasagem_dias": 20,
-   "competencia": "2609",
+   "coletado_em": "2026-11-30T04:14:11-03:00",
+   "defasagem_dias": 0,
+   "competencia": "2610",
    "valores": {
-    "5": [
-     43,
-     43,
-     32
-    ],
-    "1": [
-     34,
-     33,
-     11
-    ],
     "7": [
      77,
      76,
      56
+    ],
+    "5": [
+     43,
+     43,
+     32
     ],
     "4": [
      10,
@@ -60,6 +55,11 @@
      32,
      32,
      12
+    ],
+    "1": [
+     34,
+     33,
+     11
     ],
     "3": [
      22,
@@ -95,8 +95,8 @@
   },
   "profissionais": {
    "fonte": "CNES, arquivos PF do FTP do DATASUS (Ministério da Saúde)",
-   "coletado_em": "2026-11-23T22:15:19-03:00",
-   "defasagem_dias": 6,
+   "coletado_em": "2026-11-30T04:18:36-03:00",
+   "defasagem_dias": 0,
    "competencia": "2610",
    "valores": {
     "Técnicos e auxiliares de enfermagem": [
@@ -189,8 +189,8 @@
   },
   "rede": {
    "fonte": "CNES, Dados Abertos do SUS (Ministerio da Saude)",
-   "coletado_em": "2026-11-23T22:10:38-03:00",
-   "defasagem_dias": 6,
+   "coletado_em": "2026-11-30T04:11:31-03:00",
+   "defasagem_dias": 0,
    "valores": {
     "total": 133,
     "ativos": 119,
